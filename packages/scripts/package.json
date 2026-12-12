@@ -1,0 +1,15 @@
+{
+    "name": "@evir/tidy-game-scripts",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build:assets": "tsx src/build-assets.script.ts",
+        "compile": "virmator compile",
+        "test": "exit 0;",
+        "test:update": "exit 0;"
+    },
+    "dependencies": {
+        "@augment-vir/common": "^32.8.1",
+        "tidy-game": "*"
+    }
+}

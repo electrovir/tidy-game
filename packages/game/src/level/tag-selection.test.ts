@@ -1,0 +1,128 @@
+import {assert, assertWrap} from '@augment-vir/assert';
+import {createArray, SeededRandom} from '@augment-vir/common';
+import {describe, it} from '@augment-vir/test';
+import {ItemSize, type CatalogItem} from '../data/catalog.js';
+import {BucketTag} from './bucket-tag.js';
+import {selectTagsAndItems} from './tag-selection.js';
+
+function createItems({
+    theme,
+    tag,
+    count,
+}: Readonly<{theme: string; tag: BucketTag; count: number}>) {
+    return createArray(count, (index): CatalogItem => {
+        return {
+            id: `${theme}/${tag}-${index}`,
+            name: `${tag} ${index}`,
+            size: ItemSize.Small,
+            tags: [tag],
+            aspect: 1,
+            mask: [1],
+        };
+    });
+}
+
+const kitchenItems = [
+    BucketTag.Fruit,
+    BucketTag.Bread,
+    BucketTag.Cheese,
+].flatMap((tag) => {
+    return createItems({
+        theme: 'kitchen',
+        tag,
+        count: 6,
+    });
+});
+
+const fantasyItems = [
+    BucketTag.Potion,
+    BucketTag.Wand,
+].flatMap((tag) => {
+    return createItems({
+        theme: 'fantasy',
+        tag,
+        count: 6,
+    });
+});
+
+describe(selectTagsAndItems.name, () => {
+    it('mixes house style tags with room tags and gives every item exactly its tag', () => {
+        const picked = selectTagsAndItems({
+            catalogItems: [
+                ...kitchenItems,
+                ...fantasyItems,
+            ],
+            roomId: 'house/kitchen',
+            houseId: 'highcastle',
+            itemCountPerTag: [
+                3,
+                3,
+                3,
+                3,
+            ],
+            random: SeededRandom.fromSeed('mixed'),
+        });
+
+        const tags = assertWrap.isDefined(picked).map(({tag}) => tag);
+        assert.isLengthExactly(tags, 4);
+        assert.deepEquals(
+            tags
+                .filter((tag) => {
+                    return [
+                        BucketTag.Potion,
+                        BucketTag.Wand,
+                    ].includes(tag);
+                })
+                .toSorted(),
+            [
+                BucketTag.Potion,
+                BucketTag.Wand,
+            ],
+        );
+        picked?.forEach(({tag, items}) => {
+            assert.isLengthExactly(items, 3);
+            items.forEach((item) => assert.deepEquals(item.tags, [tag]));
+        });
+    });
+
+    it('falls back to room tags when the house has too few tags to alternate', () => {
+        const picked = selectTagsAndItems({
+            catalogItems: [
+                ...kitchenItems,
+                ...createItems({
+                    theme: 'fantasy',
+                    tag: BucketTag.Potion,
+                    count: 6,
+                }),
+            ],
+            roomId: 'house/kitchen',
+            houseId: 'highcastle',
+            itemCountPerTag: [
+                3,
+                3,
+                3,
+                3,
+            ],
+            random: SeededRandom.fromSeed('few-house-tags'),
+        });
+
+        assert.deepEquals(picked?.map(({tag}) => tag).toSorted(), [
+            BucketTag.Bread,
+            BucketTag.Cheese,
+            BucketTag.Fruit,
+            BucketTag.Potion,
+        ]);
+    });
+
+    it('returns nothing when the room has too few items', () => {
+        assert.isUndefined(
+            selectTagsAndItems({
+                catalogItems: kitchenItems,
+                roomId: 'house/kitchen',
+                houseId: 'house',
+                itemCountPerTag: createArray(8, () => 5),
+                random: SeededRandom.fromSeed('too-few'),
+            }),
+        );
+    });
+});

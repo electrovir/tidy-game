@@ -1,0 +1,9 @@
+{
+    "compilerOptions": {
+        "composite": true,
+        "types": [
+            "node"
+        ]
+    },
+    "extends": "@virmator/compile/configs/tsconfig.base.json"
+}
