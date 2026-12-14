@@ -1,5 +1,5 @@
 import {assertWrap, checkWrap} from '@augment-vir/assert';
-import {getObjectTypedEntries} from '@augment-vir/common';
+import {getObjectTypedEntries, getObjectTypedValues} from '@augment-vir/common';
 import {type CatalogHouse, type CatalogItem, type CatalogRoom} from '../data/catalog.js';
 
 /** The item art sets. Each is the first path segment of a catalog item's id. */
@@ -207,7 +207,10 @@ export function getItemTheme(itemId: CatalogItem['id']) {
     return checkWrap.isEnumValue(folder, ItemTheme);
 }
 
-/** Item themes a room uses: those for its kind of room, then those for its house's style. */
+/**
+ * Item themes a room uses: those for its kind of room, then those for its house's style.
+ * `otherHouseThemes` are the themes of every other house style, which never belong in the room.
+ */
 export function getRoomItemThemes({
     roomId,
     houseId,
@@ -215,8 +218,12 @@ export function getRoomItemThemes({
     roomId: CatalogRoom['id'];
     houseId: CatalogHouse['id'];
 }>) {
+    const houseThemes = houseStyleThemes[getHouseStyle(houseId)];
     return {
         roomThemes: roomKindThemes[getRoomKind(roomId)],
-        houseThemes: houseStyleThemes[getHouseStyle(houseId)],
+        houseThemes,
+        otherHouseThemes: getObjectTypedValues(houseStyleThemes)
+            .flat()
+            .filter((theme) => !houseThemes.includes(theme)),
     };
 }

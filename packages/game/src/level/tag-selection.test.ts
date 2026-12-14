@@ -114,6 +114,30 @@ describe(selectTagsAndItems.name, () => {
         ]);
     });
 
+    it("does not borrow another house style's items", () => {
+        assert.isUndefined(
+            selectTagsAndItems({
+                catalogItems: [
+                    ...kitchenItems,
+                    ...createItems({
+                        theme: 'scifi',
+                        tag: BucketTag.Robot,
+                        count: 6,
+                    }),
+                    ...createItems({
+                        theme: 'halloween',
+                        tag: BucketTag.Toy,
+                        count: 6,
+                    }),
+                ],
+                roomId: 'house/kitchen',
+                houseId: 'andromeda',
+                itemCountPerTag: createArray(5, () => 3),
+                random: SeededRandom.fromSeed('other-house-style'),
+            }),
+        );
+    });
+
     it('returns nothing when the room has too few items', () => {
         assert.isUndefined(
             selectTagsAndItems({

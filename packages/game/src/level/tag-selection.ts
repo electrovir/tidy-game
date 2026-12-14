@@ -274,11 +274,17 @@ export function selectTagsAndItems({
     itemCountPerTag: ReadonlyArray<number>;
     random: SeededRandom;
 }>) {
-    const {roomThemes, houseThemes} = getRoomItemThemes({
+    const {roomThemes, houseThemes, otherHouseThemes} = getRoomItemThemes({
         roomId,
         houseId,
     });
-    const eligible = catalogItems.filter((item) => !bucketContainerItemIds.includes(item.id));
+    const eligible = catalogItems.filter((item) => {
+        const theme = getItemTheme(item.id);
+        return (
+            !bucketContainerItemIds.includes(item.id) &&
+            !otherHouseThemes.some((itemTheme) => itemTheme === theme)
+        );
+    });
     const pool = eligible.filter((item) => {
         const theme = getItemTheme(item.id);
         return [
