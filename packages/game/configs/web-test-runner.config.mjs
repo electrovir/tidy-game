@@ -1,4 +1,5 @@
 import {defineConfig} from '@virmator/test/configs/web-test-runner.config.base.mjs';
+import {convertDuration} from 'date-vir';
 import {build} from 'esbuild';
 import {dirname} from 'path';
 import {fileURLToPath, pathToFileURL} from 'url';
@@ -16,6 +17,18 @@ const baseConfig = defineConfig({
 /** @type {import('@web/test-runner').TestRunnerConfig} */
 const webTestRunnerConfig = {
     ...baseConfig,
+    /**
+     * Every `tidy-play` render generates its level by simulating many plays, which outlasts the
+     * default limit on GitHub's runners.
+     */
+    testsFinishTimeout: convertDuration(
+        {
+            minutes: 10,
+        },
+        {
+            milliseconds: true,
+        },
+    ).milliseconds,
     plugins: [
         {
             name: 'browser-bundled-dependencies',
