@@ -125,7 +125,13 @@ const houseStyleBucketTags: Record<HouseStyle, ReadonlyArray<BucketTag>> = {
         BucketTag.Candle,
         BucketTag.Candy,
     ],
-    [HouseStyle.Scifi]: [],
+    [HouseStyle.Scifi]: [
+        BucketTag.Robot,
+        BucketTag.Alien,
+        BucketTag.Spaceship,
+        BucketTag.Planet,
+        BucketTag.Electronics,
+    ],
 };
 
 /**

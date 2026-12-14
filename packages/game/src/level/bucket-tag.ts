@@ -4,6 +4,7 @@
  * glance, so it is never in doubt which bucket an item goes in.
  */
 export enum BucketTag {
+    Alien = 'alien',
     Appliance = 'appliance',
     Armor = 'armor',
     Bag = 'bag',
@@ -44,13 +45,16 @@ export enum BucketTag {
     Ornament = 'ornament',
     Pasta = 'pasta',
     Pillow = 'pillow',
+    Planet = 'planet',
     Plush = 'plush',
     Potion = 'potion',
     Potted = 'potted',
     Pumpkin = 'pumpkin',
+    Robot = 'robot',
     Seafood = 'seafood',
     Seed = 'seed',
     Skeleton = 'skeleton',
+    Spaceship = 'spaceship',
     Sports = 'sports',
     Stationery = 'stationery',
     Tableware = 'tableware',
@@ -64,6 +68,7 @@ export enum BucketTag {
 
 /** What each bucket says it wants. */
 export const bucketTagLabels: Record<BucketTag, string> = {
+    [BucketTag.Alien]: 'Aliens',
     [BucketTag.Appliance]: 'Appliances',
     [BucketTag.Armor]: 'Armor',
     [BucketTag.Bag]: 'Bags',
@@ -104,13 +109,16 @@ export const bucketTagLabels: Record<BucketTag, string> = {
     [BucketTag.Ornament]: 'Ornaments',
     [BucketTag.Pasta]: 'Pasta',
     [BucketTag.Pillow]: 'Pillows',
+    [BucketTag.Planet]: 'Planets',
     [BucketTag.Plush]: 'Plushies',
     [BucketTag.Potion]: 'Potions',
     [BucketTag.Potted]: 'Potted Plants',
     [BucketTag.Pumpkin]: 'Pumpkins',
+    [BucketTag.Robot]: 'Robots',
     [BucketTag.Seafood]: 'Seafood',
     [BucketTag.Seed]: 'Seeds & Nuts',
     [BucketTag.Skeleton]: 'Skeletons',
+    [BucketTag.Spaceship]: 'Spaceships',
     [BucketTag.Sports]: 'Sports Gear',
     [BucketTag.Stationery]: 'Stationery',
     [BucketTag.Tableware]: 'Dishes',
@@ -199,6 +207,10 @@ const lookalikeGroups: ReadonlyArray<ReadonlyArray<BucketTag>> = [
         BucketTag.Electronics,
         BucketTag.Clock,
         BucketTag.Appliance,
+    ],
+    [
+        BucketTag.Spaceship,
+        BucketTag.Vehicle,
     ],
 ];
 

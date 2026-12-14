@@ -33,6 +33,7 @@ const celebrationDuration = {
 } as const satisfies AnyDuration;
 
 const containers: Record<BucketTag, BucketContainer> = {
+    [BucketTag.Alien]: BucketContainer.Beach,
     [BucketTag.Appliance]: BucketContainer.Crate,
     [BucketTag.Armor]: BucketContainer.Pail,
     [BucketTag.Bag]: BucketContainer.Hamper,
@@ -73,13 +74,16 @@ const containers: Record<BucketTag, BucketContainer> = {
     [BucketTag.Ornament]: BucketContainer.Knit,
     [BucketTag.Pasta]: BucketContainer.Bread,
     [BucketTag.Pillow]: BucketContainer.Knit,
+    [BucketTag.Planet]: BucketContainer.Pail,
     [BucketTag.Plush]: BucketContainer.Knit,
     [BucketTag.Potion]: BucketContainer.Barrel,
     [BucketTag.Potted]: BucketContainer.Barrel,
     [BucketTag.Pumpkin]: BucketContainer.Pumpkin,
+    [BucketTag.Robot]: BucketContainer.Crate,
     [BucketTag.Seafood]: BucketContainer.Pail,
     [BucketTag.Seed]: BucketContainer.Barrel,
     [BucketTag.Skeleton]: BucketContainer.Pumpkin,
+    [BucketTag.Spaceship]: BucketContainer.Crate,
     [BucketTag.Sports]: BucketContainer.Beach,
     [BucketTag.Stationery]: BucketContainer.Beach,
     [BucketTag.Tableware]: BucketContainer.Crate,
