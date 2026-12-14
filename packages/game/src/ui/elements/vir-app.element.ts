@@ -74,17 +74,16 @@ export const VirApp = defineElement()({
             loadError: undefined as string | undefined,
             saveFailed: false,
             install: undefined as (() => Promise<void>) | undefined,
-            router: new SpaRouter<
-                ReadonlyArray<string>,
-                ValidSearchBase | undefined,
-                string | undefined
-            >({
+            router: new SpaRouter<ReadonlyArray<string>, ValidSearchBase | undefined, undefined>({
                 basePath: gitHubPagesBasePath,
                 sanitizeRoute(route) {
-                    return route;
+                    return {
+                        ...route,
+                        hash: undefined,
+                    };
                 },
             }),
-            route: '',
+            paths: [] as ReadonlyArray<string>,
             cursorEngine: new AnthaEngine({
                 mods: [
                     createAnthaReadRawInputMod(),
@@ -122,18 +121,14 @@ export const VirApp = defineElement()({
                 });
             },
         );
-        state.router.listen(true, ({hash}) => {
+        state.router.listen(true, ({paths}) => {
             return updateState({
-                route: hash || '',
+                paths,
             });
         });
         function goBack() {
-            const [
-                house,
-                ...room
-            ] = state.route.split('/');
             state.router.setRoute({
-                hash: room.length ? house : undefined,
+                paths: state.paths.length > 1 ? state.paths.slice(0, 1) : [],
             });
         }
         function offerInstall(event: Event) {
@@ -185,7 +180,7 @@ export const VirApp = defineElement()({
         const [
             houseId,
             ...roomPath
-        ] = state.route.split('/');
+        ] = state.paths;
         const selectedHouse = getHouseGroups({
             catalog,
             progress,
@@ -216,7 +211,9 @@ export const VirApp = defineElement()({
                     })}
                         ${listen(TidyHouseList.events.houseSelected, (event) => {
                             state.router.setRoute({
-                                hash: event.detail,
+                                paths: [
+                                    event.detail,
+                                ],
                             });
                         })}
                     ></${TidyHouseList}>
@@ -232,7 +229,10 @@ export const VirApp = defineElement()({
                         ${listen(TidyFloorPlan.events.back, requestGoBack)}
                         ${listen(TidyFloorPlan.events.roomSelected, (event) => {
                             state.router.setRoute({
-                                hash: `${house.id}/${event.detail}`,
+                                paths: [
+                                    house.id,
+                                    ...event.detail.split('/'),
+                                ],
                             });
                         })}
                     ></${TidyFloorPlan}>

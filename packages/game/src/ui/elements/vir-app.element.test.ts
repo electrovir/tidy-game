@@ -50,8 +50,8 @@ async function saveProgress(progress: Readonly<Progress>) {
     await db.set.progress(progress);
 }
 
-async function renderApp(hash = '') {
-    history.replaceState(undefined, '', `/${hash && '#'}${hash}`);
+async function renderApp(path = '') {
+    history.replaceState(undefined, '', `/${path}`);
     return await testWeb.renderElement(VirApp);
 }
 
@@ -114,7 +114,7 @@ describe(VirApp.tagName, () => {
             )
             .click();
         await waitUntil.isTrue(() => !!getScreen(app).play);
-        assert.strictEquals(location.hash, '#one/a/1');
+        assert.strictEquals(location.pathname, '/one/a/1');
 
         globalThis.dispatchEvent(new GoBackEvent());
         await waitUntil.isTrue(() => !!getScreen(app).floorPlan);
@@ -124,13 +124,31 @@ describe(VirApp.tagName, () => {
         assert.isNull(getScreen(app).floorPlan);
     });
 
-    it('opens a floor plan directly from the URL hash and ignores locked or unknown rooms', async () => {
+    it('opens a floor plan directly from the URL path and ignores locked or unknown rooms', async () => {
         stubCatalog();
         const app = await renderApp('one/missing');
 
         await waitUntil.isTrue(() => !!getScreen(app).floorPlan);
 
         assert.isNull(getScreen(app).play);
+    });
+
+    it('drops a hash from the URL', async () => {
+        stubCatalog();
+        const app = await renderApp('one#one/a/1');
+
+        await waitUntil.isTrue(() => !!getScreen(app).floorPlan);
+
+        assert.deepEquals(
+            {
+                pathname: location.pathname,
+                hash: location.hash,
+            },
+            {
+                pathname: '/one',
+                hash: '',
+            },
+        );
     });
 
     it('opens a room and goes back to its floor plan', async () => {
@@ -261,11 +279,11 @@ describe(VirApp.tagName, () => {
 
         assert.deepEquals(
             {
-                hash: location.hash,
+                pathname: location.pathname,
                 isPrevented: installEvent.defaultPrevented,
             },
             {
-                hash: '#one',
+                pathname: '/one',
                 isPrevented: false,
             },
         );
