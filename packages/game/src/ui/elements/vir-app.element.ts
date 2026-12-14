@@ -5,7 +5,7 @@ import {assertWrap, check} from '@augment-vir/assert';
 import {extractErrorMessage} from '@augment-vir/common';
 import {css, defineElement, html, keyed, listen, type HtmlInterpolation} from 'element-vir';
 import {SpaRouter, type ValidSearchBase} from 'spa-router-vir';
-import {loadCatalog, type Catalog} from '../../data/catalog.js';
+import {gitHubPagesBasePath, loadCatalog, type Catalog} from '../../data/catalog.js';
 import {
     getHouseGroups,
     getRoomStages,
@@ -79,7 +79,7 @@ export const VirApp = defineElement()({
                 ValidSearchBase | undefined,
                 string | undefined
             >({
-                basePath: 'tidy-game',
+                basePath: gitHubPagesBasePath,
                 sanitizeRoute(route) {
                     return route;
                 },

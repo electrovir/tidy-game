@@ -4,6 +4,7 @@ import {
     getItemImageUrl,
     getRoomImageUrl,
     getRoomThumbnailUrl,
+    gitHubPagesBasePath,
     ItemSize,
     loadCatalog,
     type Catalog,
@@ -49,19 +50,36 @@ const validCatalog: Catalog = {
     ],
 };
 
-it('points image urls at the generated asset folders', () => {
-    assert.deepEquals(
-        [
-            getItemImageUrl('kitchen/apple'),
-            getRoomImageUrl('kitchen/galley'),
-            getRoomThumbnailUrl('kitchen/galley'),
-        ],
-        [
-            './generated/items/kitchen/apple.webp',
-            './generated/rooms/kitchen/galley.webp',
-            './generated/rooms/kitchen/galley.thumb.webp',
-        ],
-    );
+function getImageUrls() {
+    return [
+        getItemImageUrl('kitchen/apple'),
+        getRoomImageUrl('kitchen/galley'),
+        getRoomThumbnailUrl('kitchen/galley'),
+    ];
+}
+
+describe('image urls', () => {
+    it('point at the generated asset folders', () => {
+        assert.deepEquals(getImageUrls(), [
+            '/generated/items/kitchen/apple.webp',
+            '/generated/rooms/kitchen/galley.webp',
+            '/generated/rooms/kitchen/galley.thumb.webp',
+        ]);
+    });
+
+    it('start with the GitHub Pages base path when served under it', () => {
+        const originalUrl = globalThis.location.href;
+        globalThis.history.replaceState(undefined, '', `/${gitHubPagesBasePath}`);
+        try {
+            assert.deepEquals(getImageUrls(), [
+                '/tidy-game/generated/items/kitchen/apple.webp',
+                '/tidy-game/generated/rooms/kitchen/galley.webp',
+                '/tidy-game/generated/rooms/kitchen/galley.thumb.webp',
+            ]);
+        } finally {
+            globalThis.history.replaceState(undefined, '', originalUrl);
+        }
+    });
 });
 
 describe(loadCatalog.name, () => {

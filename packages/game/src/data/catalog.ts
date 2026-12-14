@@ -77,20 +77,29 @@ export enum BucketContainer {
 }
 export const bucketContainerItemIds: ReadonlyArray<string> = getObjectTypedValues(BucketContainer);
 
+/** The path GitHub Pages serves the game under. The router and every asset URL start with it. */
+export const gitHubPagesBasePath = 'tidy-game';
+
+function getGeneratedUrl(path: string) {
+    return globalThis.location.pathname.startsWith(`/${gitHubPagesBasePath}`)
+        ? `/${gitHubPagesBasePath}/generated/${path}`
+        : `/generated/${path}`;
+}
+
 export function getItemImageUrl(itemId: CatalogItem['id']) {
-    return `./generated/items/${itemId}.webp`;
+    return getGeneratedUrl(`items/${itemId}.webp`);
 }
 
 export function getRoomImageUrl(roomId: CatalogRoom['id']) {
-    return `./generated/rooms/${roomId}.webp`;
+    return getGeneratedUrl(`rooms/${roomId}.webp`);
 }
 
 export function getRoomThumbnailUrl(roomId: CatalogRoom['id']) {
-    return `./generated/rooms/${roomId}.thumb.webp`;
+    return getGeneratedUrl(`rooms/${roomId}.thumb.webp`);
 }
 
 export async function loadCatalog() {
-    const response = await fetch('./generated/catalog.json');
+    const response = await fetch(getGeneratedUrl('catalog.json'));
     if (!response.ok) {
         throw new Error(
             `Failed to load the asset catalog (${response.status}). Run \`npm run build:assets\` first.`,
