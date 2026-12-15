@@ -1,5 +1,5 @@
 import {assert} from '@augment-vir/assert';
-import {createArray, omitObjectKeys} from '@augment-vir/common';
+import {createArray, omitObjectKeys, selectFrom} from '@augment-vir/common';
 import {describe, it} from '@augment-vir/test';
 import {calculateRelativeDate, createUtcFullDate} from 'date-vir';
 import {HouseStyle} from '../level/room-theme.js';
@@ -14,7 +14,7 @@ import {type Progress} from './progress.js';
 const now = createUtcFullDate('2025-03-04T10:00:00.000Z');
 
 const testRoom = {
-    houseId: 'house',
+    houseId: 'andromeda',
     roomId: 'test/kitchen',
 };
 
@@ -22,18 +22,20 @@ function collect({
     progress,
     creatureId,
     count,
-    houseStyle = HouseStyle.Scifi,
+    houseId = testRoom.houseId,
 }: Readonly<{
     progress: Readonly<Progress>;
     creatureId: string;
     count: number;
-    houseStyle?: HouseStyle;
+    houseId?: string;
 }>) {
     return createArray(count, () => creatureId).reduce((collected, catalogItemId) => {
         return recordCreatureCollect({
             progress: collected,
-            houseStyle,
-            level: testRoom,
+            level: {
+                ...testRoom,
+                houseId,
+            },
             item: {
                 /** A new hidden creature each time, since one hidden creature counts only once. */
                 id: (collected.companions || []).flatMap((companion) => companion.collectedKeys)
@@ -82,9 +84,7 @@ describe(getCompanion.name, () => {
                 collects: [],
                 creatureId: undefined,
                 collectsNeeded: 5,
-                rest: {
-                    minutes: 0,
-                },
+                restMinutes: 0,
 
                 canHelp: false,
             },
@@ -96,7 +96,7 @@ describe(getCompanion.name, () => {
             progress: collected,
             creatureId: 'fantasy/dragon',
             count: 9,
-            houseStyle: HouseStyle.Fantasy,
+            houseId: 'highcastle',
         });
         assert.deepEquals(
             getCompanion({
@@ -119,9 +119,7 @@ describe(getCompanion.name, () => {
                 ],
                 creatureId: 'scifi/whale',
                 collectsNeeded: 2,
-                rest: {
-                    minutes: 0,
-                },
+                restMinutes: 0,
 
                 canHelp: false,
             },
@@ -141,9 +139,7 @@ describe(getCompanion.name, () => {
             {
                 creatureId: 'scifi/slug',
                 collectsNeeded: 3,
-                rest: {
-                    minutes: 0,
-                },
+                restMinutes: 0,
 
                 canHelp: false,
             },
@@ -175,11 +171,10 @@ describe(getCompanion.name, () => {
                     minutes: 60,
                 },
             ].map((offset) => {
-                const {rest, canHelp} = summarize(helped, calculateRelativeDate(now, offset));
-                return {
-                    restMinutes: rest.minutes,
-                    canHelp,
-                };
+                return selectFrom(summarize(helped, calculateRelativeDate(now, offset)), {
+                    restMinutes: true,
+                    canHelp: true,
+                });
             }),
             [
                 {
@@ -202,7 +197,6 @@ describe(getCompanion.name, () => {
         function collectHidden(progress: Readonly<Progress>, roomId: string) {
             return recordCreatureCollect({
                 progress,
-                houseStyle: HouseStyle.Scifi,
                 level: {
                     ...testRoom,
                     roomId,
@@ -247,7 +241,7 @@ describe(getCompanion.name, () => {
                 }),
                 creatureId: 'scifi/whale',
                 count: 5,
-                houseStyle: HouseStyle.Fantasy,
+                houseId: 'highcastle',
             }),
             houseStyle: HouseStyle.Scifi,
             now,
@@ -267,17 +261,13 @@ describe(getCompanion.name, () => {
                 {
                     creatureId: 'scifi/slug',
                     collectsNeeded: 0,
-                    rest: {
-                        minutes: 60,
-                    },
+                    restMinutes: 60,
                     canHelp: false,
                 },
                 {
                     creatureId: 'scifi/whale',
                     collectsNeeded: 0,
-                    rest: {
-                        minutes: 0,
-                    },
+                    restMinutes: 0,
                     canHelp: true,
                 },
             ],

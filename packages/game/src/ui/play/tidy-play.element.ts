@@ -758,7 +758,6 @@ export const TidyPlay = defineElement<{
                 collectedCreature
                     ? recordCreatureCollect({
                           progress,
-                          houseStyle,
                           level: state.level,
                           item: collectedCreature,
                       })
@@ -784,9 +783,9 @@ export const TidyPlay = defineElement<{
         }
         function restart() {
             const playState = createPlayState(state.level);
-            showHint(undefined);
             updateState({
                 playState,
+                hintedItemId: undefined,
             });
             state.engine.state.roomScene = {
                 level: state.level,
@@ -1040,7 +1039,7 @@ export const TidyPlay = defineElement<{
                 ? 'Help!'
                 : companion.collectsNeeded
                   ? `${companion.collectsNeeded} more`
-                  : `${companion.rest.minutes} min`
+                  : `${companion.restMinutes} min`
             : '';
 
         function renderItemImage(itemId: LevelItem['id']) {
@@ -1105,7 +1104,7 @@ export const TidyPlay = defineElement<{
                                   <h2>Companions</h2>
                                   <p>
                                       ${companion.collects.length
-                                          ? 'Collect enough of a creature and it points out a good move once an hour.'
+                                          ? 'Collect enough of a creature and it points out a good move now and then.'
                                           : 'Tap a creature in a room to collect it.'}
                                   </p>
                                   <div class="creatures">
@@ -1142,8 +1141,8 @@ export const TidyPlay = defineElement<{
                                                       <small>
                                                           ${collect.collectsNeeded
                                                               ? `${collect.collectsNeeded} more to help`
-                                                              : companion.rest.minutes
-                                                                ? `Resting for ${companion.rest.minutes} min`
+                                                              : companion.restMinutes
+                                                                ? `Resting for ${companion.restMinutes} min`
                                                                 : ''}
                                                       </small>
                                                   </span>

@@ -886,11 +886,17 @@ describe(TidyPlay.tagName, () => {
                     : item;
             }),
         };
+        await play.updateComplete;
+        const leftBefore = normalizedText(play.shadowRoot.querySelector('.top-bar span'));
 
         await tapRoomItem(play, creature.id);
 
         assert.deepEquals(
             {
+                left: [
+                    leftBefore,
+                    normalizedText(play.shadowRoot.querySelector('.top-bar span')),
+                ],
                 companions: progressEvents.at(-1)?.companions,
                 tray: play.instanceState.playState.buckets.tray,
                 moves: getMoves(play),
@@ -907,6 +913,10 @@ describe(TidyPlay.tagName, () => {
                         ],
                         collectedKeys: [`${level.houseId}|${level.roomId}|${creature.id}`],
                     },
+                ],
+                left: [
+                    `${level.items.length - 1} left`,
+                    `${level.items.length - 1} left`,
                 ],
                 tray: [],
                 moves: [creature.id],

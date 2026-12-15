@@ -8,7 +8,7 @@ import {
     type FullDate,
 } from 'date-vir';
 import {type Level, type LevelItem} from '../level/level.js';
-import {type HouseStyle} from '../level/room-theme.js';
+import {getHouseStyle, type HouseStyle} from '../level/room-theme.js';
 import {type CatalogItem} from './catalog.js';
 import {getRoomKey, type Progress} from './progress.js';
 
@@ -50,35 +50,33 @@ export function getCompanion({
         collects.find((collect) => collect.creatureId === stored?.selectedCreatureId) ||
         collects[0];
     const collectsNeeded = current?.collectsNeeded ?? helpCollectCount;
-    const rest = {
-        minutes: stored?.lastHelpedAt
-            ? Math.max(
-                  0,
-                  Math.ceil(
-                      diffDates(
-                          {
-                              start: now,
-                              end: calculateRelativeDate(
-                                  createUtcFullDate(stored.lastHelpedAt),
-                                  restDuration,
-                              ),
-                          },
-                          {
-                              minutes: true,
-                          },
-                      ).minutes,
-                  ),
-              )
-            : 0,
-    };
+    const restMinutes = stored?.lastHelpedAt
+        ? Math.max(
+              0,
+              Math.ceil(
+                  diffDates(
+                      {
+                          start: now,
+                          end: calculateRelativeDate(
+                              createUtcFullDate(stored.lastHelpedAt),
+                              restDuration,
+                          ),
+                      },
+                      {
+                          minutes: true,
+                      },
+                  ).minutes,
+              ),
+          )
+        : 0;
 
     return {
         collects,
         creatureId: current?.creatureId,
         collectsNeeded,
         /** How long until the companion can help again, in whole minutes. */
-        rest,
-        canHelp: !!current && !collectsNeeded && !rest.minutes,
+        restMinutes,
+        canHelp: !!current && !collectsNeeded && !restMinutes,
     };
 }
 
@@ -110,19 +108,17 @@ function updateCompanion({
 /** Counts a creature hidden in a room. Each hidden creature counts only once, ever. */
 export function recordCreatureCollect({
     progress,
-    houseStyle,
     level,
     item,
 }: Readonly<{
     progress: Readonly<Progress>;
-    houseStyle: HouseStyle;
     level: Readonly<SelectFrom<Level, {houseId: true; roomId: true}>>;
     item: Readonly<SelectFrom<LevelItem, {id: true; catalogItemId: true}>>;
 }>) {
     const key = `${getRoomKey(level)}|${item.id}`;
     return updateCompanion({
         progress,
-        houseStyle,
+        houseStyle: getHouseStyle(level.houseId),
         update(companion) {
             if (companion.collectedKeys.includes(key)) {
                 return companion;

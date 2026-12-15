@@ -313,9 +313,8 @@ describe(loadProgress.name, () => {
         const withCompanion = recordCompanionHelp({
             progress: recordCreatureCollect({
                 progress: saved,
-                houseStyle: HouseStyle.Scifi,
                 level: {
-                    houseId: 'house',
+                    houseId: 'andromeda',
                     roomId: 'test/kitchen',
                 },
                 item: {

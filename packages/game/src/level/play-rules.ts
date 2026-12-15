@@ -336,34 +336,24 @@ export function tapItem({
         ...playState.moves,
         itemId,
     ];
-    if (!item.tag) {
-        return {
-            playState: {
-                buckets: playState.buckets,
-                moves,
-                status: calculateStatus({
-                    level,
-                    buckets: playState.buckets,
-                    removedItemIds: moves,
-                }),
-            },
-            events: [
-                {
-                    type: PlayEventType.CreatureCollected,
-                    itemId,
-                },
-            ],
-        };
-    }
-
-    const picked = pickItem({
-        buckets: playState.buckets,
-        rules: level,
-        item: {
-            id: item.id,
-            tag: item.tag,
-        },
-    });
+    const picked = item.tag
+        ? pickItem({
+              buckets: playState.buckets,
+              rules: level,
+              item: {
+                  id: item.id,
+                  tag: item.tag,
+              },
+          })
+        : {
+              buckets: playState.buckets,
+              events: [
+                  {
+                      type: PlayEventType.CreatureCollected,
+                      itemId,
+                  } satisfies PlayEvent,
+              ],
+          };
     if (!picked) {
         return refused;
     }
