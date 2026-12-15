@@ -155,6 +155,7 @@ describe(TidyHouseList.tagName, () => {
                                     count,
                                 },
                             ],
+                            collectedKeys: [],
                             selectedCreatureId: 'garden/garden-snail',
                         },
                     ],

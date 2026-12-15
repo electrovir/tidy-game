@@ -13,6 +13,11 @@ import {type Progress} from './progress.js';
 
 const now = createUtcFullDate('2025-03-04T10:00:00.000Z');
 
+const testRoom = {
+    houseId: 'house',
+    roomId: 'test/kitchen',
+};
+
 function collect({
     progress,
     creatureId,
@@ -24,11 +29,17 @@ function collect({
     count: number;
     houseStyle?: HouseStyle;
 }>) {
-    return createArray(count, () => creatureId).reduce((collected, id) => {
+    return createArray(count, () => creatureId).reduce((collected, catalogItemId) => {
         return recordCreatureCollect({
             progress: collected,
             houseStyle,
-            creatureId: id,
+            level: testRoom,
+            item: {
+                /** A new hidden creature each time, since one hidden creature counts only once. */
+                id: (collected.companions || []).flatMap((companion) => companion.collectedKeys)
+                    .length,
+                catalogItemId,
+            },
         });
     }, progress);
 }
@@ -183,6 +194,41 @@ describe(getCompanion.name, () => {
                     restMinutes: 0,
                     canHelp: true,
                 },
+            ],
+        );
+    });
+
+    it('counts a hidden creature only once, however often it is collected', () => {
+        function collectHidden(progress: Readonly<Progress>, roomId: string) {
+            return recordCreatureCollect({
+                progress,
+                houseStyle: HouseStyle.Scifi,
+                level: {
+                    ...testRoom,
+                    roomId,
+                },
+                item: {
+                    id: 0,
+                    catalogItemId: 'scifi/slug',
+                },
+            });
+        }
+        const twice = collectHidden(collectHidden(emptyProgress, 'test/kitchen'), 'test/kitchen');
+
+        assert.deepEquals(
+            [
+                twice,
+                collectHidden(twice, 'test/attic'),
+            ].map((progress) => {
+                return getCompanion({
+                    progress,
+                    houseStyle: HouseStyle.Scifi,
+                    now,
+                }).collects.map((collect) => collect.count);
+            }),
+            [
+                [1],
+                [2],
             ],
         );
     });

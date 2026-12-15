@@ -256,6 +256,7 @@ it('records a won room once and drops its saved moves', () => {
                     count: 1,
                 },
             ],
+            collectedKeys: ['house|test/kitchen|0'],
         },
     ];
     assert.deepEquals(
@@ -313,7 +314,14 @@ describe(loadProgress.name, () => {
             progress: recordCreatureCollect({
                 progress: saved,
                 houseStyle: HouseStyle.Scifi,
-                creatureId: 'scifi/slug',
+                level: {
+                    houseId: 'house',
+                    roomId: 'test/kitchen',
+                },
+                item: {
+                    id: 0,
+                    catalogItemId: 'scifi/slug',
+                },
             }),
             houseStyle: HouseStyle.Scifi,
             now: createUtcFullDate('2025-03-04T10:00:00.000Z'),

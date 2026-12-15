@@ -345,6 +345,7 @@ function withCollects(robinCount: number, snailCount = 1): Readonly<Progress> {
                         count: robinCount,
                     },
                 ],
+                collectedKeys: [],
             },
         ],
     };
@@ -904,6 +905,7 @@ describe(TidyPlay.tagName, () => {
                                 count: 1,
                             },
                         ],
+                        collectedKeys: [`${level.houseId}|${level.roomId}|${creature.id}`],
                     },
                 ],
                 tray: [],

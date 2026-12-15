@@ -1,3 +1,4 @@
+import {type SelectFrom} from '@augment-vir/common';
 import {
     calculateRelativeDate,
     createUtcFullDate,
@@ -6,9 +7,10 @@ import {
     type AnyDuration,
     type FullDate,
 } from 'date-vir';
+import {type Level, type LevelItem} from '../level/level.js';
 import {type HouseStyle} from '../level/room-theme.js';
 import {type CatalogItem} from './catalog.js';
-import {type Progress} from './progress.js';
+import {getRoomKey, type Progress} from './progress.js';
 
 /** How many of one creature the player must collect before it helps. */
 const helpCollectCount = 5;
@@ -98,35 +100,50 @@ function updateCompanion({
                 companions.find((companion) => companion.houseStyle === houseStyle) || {
                     houseStyle,
                     collects: [],
+                    collectedKeys: [],
                 },
             ),
         ],
     };
 }
 
+/** Counts a creature hidden in a room. Each hidden creature counts only once, ever. */
 export function recordCreatureCollect({
     progress,
     houseStyle,
-    creatureId,
+    level,
+    item,
 }: Readonly<{
     progress: Readonly<Progress>;
     houseStyle: HouseStyle;
-    creatureId: CatalogItem['id'];
+    level: Readonly<SelectFrom<Level, {houseId: true; roomId: true}>>;
+    item: Readonly<SelectFrom<LevelItem, {id: true; catalogItemId: true}>>;
 }>) {
+    const key = `${getRoomKey(level)}|${item.id}`;
     return updateCompanion({
         progress,
         houseStyle,
         update(companion) {
+            if (companion.collectedKeys.includes(key)) {
+                return companion;
+            }
             const count =
-                companion.collects.find((collect) => collect.creatureId === creatureId)?.count || 0;
+                companion.collects.find((collect) => collect.creatureId === item.catalogItemId)
+                    ?.count || 0;
             return {
                 ...companion,
                 collects: [
-                    ...companion.collects.filter((collect) => collect.creatureId !== creatureId),
+                    ...companion.collects.filter((collect) => {
+                        return collect.creatureId !== item.catalogItemId;
+                    }),
                     {
-                        creatureId,
+                        creatureId: item.catalogItemId,
                         count: count + 1,
                     },
+                ],
+                collectedKeys: [
+                    ...companion.collectedKeys,
+                    key,
                 ],
             };
         },

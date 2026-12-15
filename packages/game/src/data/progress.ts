@@ -30,6 +30,11 @@ const progressShape = defineShape({
                         count: 0,
                     },
                 ],
+                /**
+                 * Each collected hidden creature as `<room key>|<level item id>`, so collecting it
+                 * again in a restarted or replayed room adds nothing.
+                 */
+                collectedKeys: [''],
                 /** The creature the player chose. Without one, the most collected creature shows. */
                 selectedCreatureId: optionalShape('', {
                     alsoUndefined: true,
@@ -66,7 +71,7 @@ export async function loadProgress() {
     } satisfies Progress;
 }
 
-function getRoomKey({
+export function getRoomKey({
     houseId,
     roomId,
 }: Readonly<{houseId: CatalogHouse['id']; roomId: CatalogRoom['id']}>) {

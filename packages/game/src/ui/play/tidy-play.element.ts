@@ -4,12 +4,7 @@ import {assertWrap} from '@augment-vir/assert';
 import {awaitedForEach, createArray, type MaybePromise, type SelectFrom} from '@augment-vir/common';
 import {getNowInUtcTimezone, type AnyDuration} from 'date-vir';
 import {css, defineElement, defineElementEvent, html, listen, nothing} from 'element-vir';
-import {
-    BucketContainer,
-    getItemImageUrl,
-    type Catalog,
-    type CatalogItem,
-} from '../../data/catalog.js';
+import {BucketContainer, getItemImageUrl, type Catalog} from '../../data/catalog.js';
 import {
     getCompanion,
     recordCompanionHelp,
@@ -752,7 +747,7 @@ export const TidyPlay = defineElement<{
 
         function save(
             playState: Readonly<PlayState>,
-            collectedCreatureId?: CatalogItem['id'] | undefined,
+            collectedCreature?: Readonly<LevelItem> | undefined,
         ) {
             const progress = recordRoom({
                 progress: inputs.progress,
@@ -760,11 +755,12 @@ export const TidyPlay = defineElement<{
                 playState,
             });
             changeProgress(
-                collectedCreatureId
+                collectedCreature
                     ? recordCreatureCollect({
                           progress,
                           houseStyle,
-                          creatureId: collectedCreatureId,
+                          level: state.level,
+                          item: collectedCreature,
                       })
                     : progress,
             );
@@ -901,7 +897,7 @@ export const TidyPlay = defineElement<{
                 removedItemIds: result.playState.moves,
                 refusal: undefined,
             };
-            save(result.playState, isCreatureItem(tapped) ? tapped.catalogItemId : undefined);
+            save(result.playState, isCreatureItem(tapped) ? tapped : undefined);
             const bucketElements = [...hud.querySelectorAll<HTMLElement>('.bucket')];
 
             async function showBuckets(event: Readonly<Extract<PlayEvent, {buckets: unknown}>>) {
