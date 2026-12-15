@@ -4,7 +4,7 @@ import {describe, it} from '@augment-vir/test';
 import {ItemSize, type Catalog} from '../data/catalog.js';
 import {BucketTag} from './bucket-tag.js';
 import {generateLevel, roomPlayArea} from './generate-level.js';
-import {type Level} from './level.js';
+import {isCreatureItem, type Level} from './level.js';
 import {createPlayState, PlayEventType, PlayStatus, tapItem} from './play-rules.js';
 
 const testTags = [
@@ -129,6 +129,52 @@ describe(generateLevel.name, () => {
         });
     });
 
+    it('hides loose creatures that the winning order collects without using a bucket', () => {
+        const level = generateLevel({
+            catalog: {
+                ...testCatalog,
+                /** Without a surface, a creature lands on top of another. */
+                rooms: testCatalog.rooms.map((room) => {
+                    return {
+                        ...room,
+                        surfaces: [],
+                    };
+                }),
+                items: [
+                    ...testCatalog.items,
+                    ...createArray(5, (index) => {
+                        return {
+                            id: `garden/creature-${index}`,
+                            name: `Creature ${index}`,
+                            size: ItemSize.Large,
+                            tags: [
+                                BucketTag.Bird,
+                                'living-creature',
+                            ],
+                            aspect: 1,
+                            mask: createArray(32, () => -1),
+                        };
+                    }),
+                ],
+            },
+            houseIndex: 1,
+            roomIndex: 0,
+        });
+        const creatures = level.items.filter(isCreatureItem);
+
+        assert.isLengthExactly(creatures, 4);
+        assert.isTrue(
+            level.items.every((item) => {
+                return isCreatureItem(item) === item.catalogItemId.startsWith('garden/creature-');
+            }),
+        );
+        /** The winning order must also hold when one creature hides another. */
+        assert.isTrue(creatures.some((creature) => creature.coveredBy.length));
+        const end = playIntendedOrder(level);
+        assert.strictEquals(end.status, PlayStatus.Won);
+        assert.isTrue(creatures.every((creature) => end.moves.includes(creature.id)));
+    });
+
     it('builds the same level for the same room', () => {
         assert.deepEquals(
             generateLevel({
@@ -150,7 +196,7 @@ describe(generateLevel.name, () => {
                     catalogTags.filter((tag) => {
                         return level.bucketQueue.some((queued) => queued.tag === tag);
                     }),
-                    [item.tag],
+                    [assertWrap.isDefined(item.tag)],
                 );
             });
         });

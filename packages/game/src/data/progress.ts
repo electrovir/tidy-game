@@ -1,9 +1,10 @@
-import {getObjectTypedValues, groupArrayBy} from '@augment-vir/common';
+import {getObjectTypedEntries, groupArrayBy} from '@augment-vir/common';
+import {utcIsoStringShape} from 'date-vir';
 import {LocalDbClient} from 'local-db-client';
-import {defineShape} from 'object-shape-tester';
+import {defineShape, enumShape, optionalShape} from 'object-shape-tester';
 import {type Level} from '../level/level.js';
-import {PlayStatus, createPlayState, tapItem, type PlayState} from '../level/play-rules.js';
-import {getHouseStyle} from '../level/room-theme.js';
+import {createPlayState, PlayStatus, tapItem, type PlayState} from '../level/play-rules.js';
+import {getHouseStyle, HouseStyle} from '../level/room-theme.js';
 import {type Catalog, type CatalogHouse, type CatalogRoom} from './catalog.js';
 
 const progressShape = defineShape({
@@ -15,6 +16,33 @@ const progressShape = defineShape({
             moves: [0],
         },
     ],
+    /**
+     * The creatures collected in each house style. Optional because the database drops a stored
+     * value that fails this shape, which would erase progress saved without this key.
+     */
+    companions: optionalShape(
+        [
+            {
+                houseStyle: enumShape(HouseStyle),
+                collects: [
+                    {
+                        creatureId: '',
+                        count: 0,
+                    },
+                ],
+                /** The creature the player chose. Without one, the most collected creature shows. */
+                selectedCreatureId: optionalShape('', {
+                    alsoUndefined: true,
+                }),
+                lastHelpedAt: optionalShape(utcIsoStringShape(), {
+                    alsoUndefined: true,
+                }),
+            },
+        ],
+        {
+            alsoUndefined: true,
+        },
+    ),
 });
 export type Progress = typeof progressShape.runtimeType;
 export const progressDb = LocalDbClient.createClient(
@@ -97,6 +125,7 @@ export function recordRoom({
     const key = getRoomKey(level);
     const sessions = progress.sessions.filter((session) => session.key !== key);
     return {
+        ...progress,
         finishedRooms:
             playState.status === PlayStatus.Won && !progress.finishedRooms.includes(key)
                 ? [
@@ -151,15 +180,24 @@ export function getHouseGroups({
         };
     });
     const groups = groupArrayBy(houses, ({house}) => getHouseStyle(house.id));
-    return getObjectTypedValues(groups).map((group) => {
-        return group.map((entry, index) => {
-            const previous = group[index - 1];
+    return getObjectTypedEntries(groups).map(
+        ([
+            houseStyle,
+            group,
+        ]) => {
             return {
-                ...entry,
-                isUnlocked: !previous || previous.finishedCount === previous.house.roomIds.length,
+                houseStyle,
+                houses: group.map((entry, index) => {
+                    const previous = group[index - 1];
+                    return {
+                        ...entry,
+                        isUnlocked:
+                            !previous || previous.finishedCount === previous.house.roomIds.length,
+                    };
+                }),
             };
-        });
-    });
+        },
+    );
 }
 
 export function getRoomStages({

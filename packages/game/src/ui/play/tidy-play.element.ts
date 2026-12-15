@@ -2,15 +2,28 @@ import {AnthaEngine, AnthaUi} from '@antha/engine';
 import {createAnthaGraphics2dMod} from '@antha/graphics-2d';
 import {assertWrap} from '@augment-vir/assert';
 import {awaitedForEach, createArray, type MaybePromise, type SelectFrom} from '@augment-vir/common';
-import {type AnyDuration} from 'date-vir';
+import {getNowInUtcTimezone, type AnyDuration} from 'date-vir';
 import {css, defineElement, defineElementEvent, html, listen, nothing} from 'element-vir';
-import {BucketContainer, getItemImageUrl, type Catalog} from '../../data/catalog.js';
+import {
+    BucketContainer,
+    getItemImageUrl,
+    type Catalog,
+    type CatalogItem,
+} from '../../data/catalog.js';
+import {
+    getCompanion,
+    recordCompanionHelp,
+    recordCreatureCollect,
+    selectCompanion,
+} from '../../data/companion.js';
 import {recordRoom, resumeRoom, type Progress} from '../../data/progress.js';
 import {BucketTag, bucketTagLabels} from '../../level/bucket-tag.js';
 import {generateLevel} from '../../level/generate-level.js';
-import {getIdLabel, type LevelItem} from '../../level/level.js';
+import {getIdLabel, isCreatureItem, type LevelItem} from '../../level/level.js';
 import {
     createPlayState,
+    findHelpfulItem,
+    fitsOpenBucket,
     getOpenTags,
     isItemFree,
     PlayEventType,
@@ -19,6 +32,7 @@ import {
     type PlayEvent,
     type PlayState,
 } from '../../level/play-rules.js';
+import {getHouseStyle} from '../../level/room-theme.js';
 import {buttonStyles} from '../tidy-styles.js';
 import {
     createRoomGesture,
@@ -33,7 +47,6 @@ const celebrationDuration = {
 } as const satisfies AnyDuration;
 
 const containers: Record<BucketTag, BucketContainer> = {
-    [BucketTag.Alien]: BucketContainer.Beach,
     [BucketTag.Appliance]: BucketContainer.Crate,
     [BucketTag.Armor]: BucketContainer.Pail,
     [BucketTag.Bag]: BucketContainer.Hamper,
@@ -132,6 +145,11 @@ const rims = {
 
 const flyDuration = {
     milliseconds: 300,
+} as const satisfies AnyDuration;
+
+/** How long the companion must be held before its picker opens. */
+const longPressDuration = {
+    milliseconds: 450,
 } as const satisfies AnyDuration;
 
 type Rect = SelectFrom<DOMRect, {left: true; top: true; width: true; height: true}>;
@@ -376,7 +394,100 @@ export const TidyPlay = defineElement<{
             text-overflow: ellipsis;
         }
 
+        .companion {
+            flex-grow: 1;
+            flex-basis: 0;
+            min-width: 0;
+            padding: 2px;
+            box-shadow: none;
+            background: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2px;
+            font-size: 12px;
+            font-weight: bold;
+            touch-action: manipulation;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-touch-callout: none;
+
+            & img,
+            & .unknown {
+                width: 100%;
+                max-width: 52px;
+                aspect-ratio: 1;
+                object-fit: contain;
+                pointer-events: none;
+            }
+            & .unknown {
+                box-sizing: border-box;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border: 2px dashed #8a6f58;
+                border-radius: 50%;
+                color: #8a6f58;
+                font-size: 22px;
+            }
+            &.asleep img {
+                filter: brightness(0) invert(1) opacity(0.35);
+            }
+            &.ready img {
+                animation: glow 1.4s ease-in-out infinite alternate;
+            }
+        }
+
+        @keyframes glow {
+            from {
+                filter: drop-shadow(0 0 2px #ffe066);
+            }
+            to {
+                filter: drop-shadow(0 0 9px #ffe066) brightness(1.15);
+            }
+        }
+
+        .creatures {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            max-height: 50vh;
+            overflow-y: auto;
+            align-self: stretch;
+
+            & button {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                padding: 6px 12px;
+                text-align: start;
+
+                & img {
+                    width: 44px;
+                    height: 44px;
+                    object-fit: contain;
+                    &.silhouette {
+                        filter: brightness(0) opacity(0.45);
+                    }
+                }
+                & .name {
+                    flex-grow: 1;
+                    display: flex;
+                    flex-direction: column;
+                }
+                & small {
+                    font-weight: normal;
+                }
+            }
+        }
+
         .cell {
+            &.hinted {
+                animation: glow 0.7s ease-in-out infinite alternate;
+                background: rgba(255, 224, 102, 0.35);
+            }
             padding: 0;
             box-shadow: none;
             &:disabled {
@@ -544,6 +655,13 @@ export const TidyPlay = defineElement<{
                 max-width: 62px;
                 aspect-ratio: 1.35;
             }
+            .companion {
+                font-size: 11px;
+                & img,
+                & .unknown {
+                    max-width: 40px;
+                }
+            }
             .plate {
                 font-size: 11px;
                 bottom: 0;
@@ -604,6 +722,7 @@ export const TidyPlay = defineElement<{
                     level,
                     removedItemIds: playState.moves,
                     refusal: undefined,
+                    hintedItemId: undefined,
                 },
             },
         });
@@ -613,22 +732,63 @@ export const TidyPlay = defineElement<{
             engine,
             gesture: createRoomGesture(),
             busy: false,
+            /** The item the companion is pointing at, until the next move. */
+            hintedItemId: undefined as LevelItem['id'] | undefined,
+            isCompanionPickerOpen: false,
+            /** The running long press on the companion, and whether it already opened the picker. */
+            companionPress: {
+                timeout: undefined as ReturnType<typeof setTimeout> | undefined,
+                didOpenPicker: false,
+            },
         };
     },
     render({inputs, state, updateState, dispatch, events, host}) {
-        function save(playState: Readonly<PlayState>) {
+        const houseStyle = getHouseStyle(state.level.houseId);
+        const companion = getCompanion({
+            progress: inputs.progress,
+            houseStyle,
+            now: getNowInUtcTimezone(),
+        });
+
+        function save(
+            playState: Readonly<PlayState>,
+            collectedCreatureId?: CatalogItem['id'] | undefined,
+        ) {
+            const progress = recordRoom({
+                progress: inputs.progress,
+                level: state.level,
+                playState,
+            });
+            changeProgress(
+                collectedCreatureId
+                    ? recordCreatureCollect({
+                          progress,
+                          houseStyle,
+                          creatureId: collectedCreatureId,
+                      })
+                    : progress,
+            );
+        }
+        function changeProgress(progress: Readonly<Progress>) {
             dispatch(
                 new events.progressChanged({
-                    detail: recordRoom({
-                        progress: inputs.progress,
-                        level: state.level,
-                        playState,
-                    }),
+                    detail: progress,
                 }),
             );
         }
+        /** Points at an item, in the room and in the tray, or at nothing. */
+        function showHint(hintedItemId: LevelItem['id'] | undefined) {
+            updateState({
+                hintedItemId,
+            });
+            state.engine.state.roomScene = {
+                ...assertWrap.isDefined(state.engine.state.roomScene),
+                hintedItemId,
+            };
+        }
         function restart() {
             const playState = createPlayState(state.level);
+            showHint(undefined);
             updateState({
                 playState,
             });
@@ -636,6 +796,7 @@ export const TidyPlay = defineElement<{
                 level: state.level,
                 removedItemIds: [],
                 refusal: undefined,
+                hintedItemId: undefined,
             };
             save(playState);
         }
@@ -685,8 +846,9 @@ export const TidyPlay = defineElement<{
                         removedItemIds: state.playState.moves,
                         itemId: tapped.id,
                     }) &&
-                    (buckets.tray.length < state.level.trayCapacity ||
-                        openTags.includes(tapped.tag));
+                    (isCreatureItem(tapped) ||
+                        buckets.tray.length < state.level.trayCapacity ||
+                        fitsOpenBucket(openTags, tapped));
                 roomElement.style.cursor = clickable ? 'pointer' : '';
             }
         }
@@ -730,6 +892,7 @@ export const TidyPlay = defineElement<{
                 return;
             }
 
+            showHint(undefined);
             updateState({
                 busy: true,
             });
@@ -738,7 +901,7 @@ export const TidyPlay = defineElement<{
                 removedItemIds: result.playState.moves,
                 refusal: undefined,
             };
-            save(result.playState);
+            save(result.playState, isCreatureItem(tapped) ? tapped.catalogItemId : undefined);
             const bucketElements = [...hud.querySelectorAll<HTMLElement>('.bucket')];
 
             async function showBuckets(event: Readonly<Extract<PlayEvent, {buckets: unknown}>>) {
@@ -807,6 +970,16 @@ export const TidyPlay = defineElement<{
                     await celebrate(assertWrap.isDefined(bucketElements[event.slotIndex]));
                 },
                 [PlayEventType.BucketArrived]: showBuckets,
+                async [PlayEventType.CreatureCollected]() {
+                    await flyItem({
+                        hud,
+                        src: getItemImageUrl(tapped.catalogItemId),
+                        from: tappedFrom,
+                        to: assertWrap
+                            .isDefined(hud.querySelector('.companion'))
+                            .getBoundingClientRect(),
+                    });
+                },
             };
 
             try {
@@ -828,7 +1001,51 @@ export const TidyPlay = defineElement<{
         }
 
         const queuedCount = buckets.queue.length;
-        const itemsLeft = state.level.items.length - new Set(state.playState.moves).size;
+        const itemsLeft = state.level.items.filter((item) => {
+            return !isCreatureItem(item) && !state.playState.moves.includes(item.id);
+        }).length;
+
+        function pointAtHelpfulItem() {
+            const itemId = findHelpfulItem({
+                level: state.level,
+                playState: state.playState,
+            });
+            const scene = assertWrap.isDefined(state.engine.state.roomScene);
+            const item = itemId == undefined ? undefined : state.level.items[itemId];
+            if (!item) {
+                return;
+            }
+            if (!buckets.tray.some((entry) => entry.id === item.id)) {
+                state.engine.state.roomScene = {
+                    ...scene,
+                    camera: {
+                        zoom: scene.camera?.zoom ?? 1,
+                        x: item.x,
+                        y: item.y - item.height / 2,
+                    },
+                };
+            }
+            showHint(item.id);
+            changeProgress(
+                recordCompanionHelp({
+                    progress: inputs.progress,
+                    houseStyle,
+                    now: getNowInUtcTimezone(),
+                }),
+            );
+        }
+
+        function stopCompanionPress() {
+            clearTimeout(state.companionPress.timeout);
+        }
+
+        const companionLabel = companion.creatureId
+            ? companion.canHelp
+                ? 'Help!'
+                : companion.collectsNeeded
+                  ? `${companion.collectsNeeded} more`
+                  : `${companion.rest.minutes} min`
+            : '';
 
         function renderItemImage(itemId: LevelItem['id']) {
             return html`
@@ -885,7 +1102,74 @@ export const TidyPlay = defineElement<{
                             </div>
                         </div>
                     `
-                  : nothing;
+                  : state.isCompanionPickerOpen
+                    ? html`
+                          <div class="overlay">
+                              <div class="dialog">
+                                  <h2>Companions</h2>
+                                  <p>
+                                      ${companion.collects.length
+                                          ? 'Collect enough of a creature and it points out a good move once an hour.'
+                                          : 'Tap a creature in a room to collect it.'}
+                                  </p>
+                                  <div class="creatures">
+                                      ${companion.collects.map((collect) => {
+                                          return html`
+                                              <button
+                                                  class=${collect.creatureId ===
+                                                  companion.creatureId
+                                                      ? 'primary'
+                                                      : ''}
+                                                  ?disabled=${!!collect.collectsNeeded}
+                                                  ${listen('click', () => {
+                                                      updateState({
+                                                          isCompanionPickerOpen: false,
+                                                      });
+                                                      changeProgress(
+                                                          selectCompanion({
+                                                              progress: inputs.progress,
+                                                              houseStyle,
+                                                              creatureId: collect.creatureId,
+                                                          }),
+                                                      );
+                                                  })}
+                                              >
+                                                  <img
+                                                      class=${collect.collectsNeeded
+                                                          ? 'silhouette'
+                                                          : ''}
+                                                      src=${getItemImageUrl(collect.creatureId)}
+                                                      alt=""
+                                                  />
+                                                  <span class="name">
+                                                      ${getIdLabel(collect.creatureId)}
+                                                      <small>
+                                                          ${collect.collectsNeeded
+                                                              ? `${collect.collectsNeeded} more to help`
+                                                              : companion.rest.minutes
+                                                                ? `Resting for ${companion.rest.minutes} min`
+                                                                : ''}
+                                                      </small>
+                                                  </span>
+                                              </button>
+                                          `;
+                                      })}
+                                  </div>
+                                  <div class="dialog-buttons">
+                                      <button
+                                          ${listen('click', () => {
+                                              updateState({
+                                                  isCompanionPickerOpen: false,
+                                              });
+                                          })}
+                                      >
+                                          Close
+                                      </button>
+                                  </div>
+                              </div>
+                          </div>
+                      `
+                    : nothing;
 
         return html`
             <div class="hud">
@@ -922,6 +1206,52 @@ export const TidyPlay = defineElement<{
                             </div>
                         `;
                     })}
+                    <button
+                        class="companion ${companion.canHelp ? 'ready' : 'asleep'}"
+                        aria-label=${companion.creatureId
+                            ? `${getIdLabel(companion.creatureId)}, your companion`
+                            : 'Companions'}
+                        ${listen('pointerdown', () => {
+                            stopCompanionPress();
+                            state.companionPress.didOpenPicker = false;
+                            state.companionPress.timeout = setTimeout(() => {
+                                state.companionPress.didOpenPicker = true;
+                                updateState({
+                                    isCompanionPickerOpen: true,
+                                });
+                            }, longPressDuration.milliseconds);
+                        })}
+                        ${listen('pointerup', stopCompanionPress)}
+                        ${listen('pointerleave', stopCompanionPress)}
+                        ${listen('pointercancel', stopCompanionPress)}
+                        ${listen('contextmenu', (event) => {
+                            event.preventDefault();
+                            stopCompanionPress();
+                            updateState({
+                                isCompanionPickerOpen: true,
+                            });
+                        })}
+                        ${listen('click', () => {
+                            if (state.companionPress.didOpenPicker) {
+                                state.companionPress.didOpenPicker = false;
+                            } else if (companion.canHelp && !state.busy) {
+                                pointAtHelpfulItem();
+                            } else {
+                                updateState({
+                                    isCompanionPickerOpen: true,
+                                });
+                            }
+                        })}
+                    >
+                        ${companion.creatureId
+                            ? html`
+                                  <img src=${getItemImageUrl(companion.creatureId)} alt="" />
+                              `
+                            : html`
+                                  <span class="unknown">?</span>
+                              `}
+                        <span>${companionLabel}</span>
+                    </button>
                 </div>
                 <div class="tray-row">
                     <span>
@@ -943,8 +1273,12 @@ export const TidyPlay = defineElement<{
                             const item = trayItem && state.level.items[trayItem.id];
                             return html`
                                 <button
-                                    class="cell"
-                                    ?disabled=${state.busy || !item || !openTags.includes(item.tag)}
+                                    class="cell ${item && item.id === state.hintedItemId
+                                        ? 'hinted'
+                                        : ''}"
+                                    ?disabled=${state.busy ||
+                                    !item ||
+                                    !fitsOpenBucket(openTags, item)}
                                     aria-label=${item
                                         ? getIdLabel(item.catalogItemId)
                                         : 'Empty tray slot'}

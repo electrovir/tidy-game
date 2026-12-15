@@ -2,6 +2,7 @@ import {assert, assertWrap} from '@augment-vir/assert';
 import {describe, it, testWeb} from '@augment-vir/test';
 import {type Catalog} from '../../data/catalog.js';
 import {type Progress} from '../../data/progress.js';
+import {HouseStyle} from '../../level/room-theme.js';
 import {TidyHouseList} from './tidy-house-list.element.js';
 
 const roomIds = [
@@ -134,6 +135,47 @@ describe(TidyHouseList.tagName, () => {
 
         assert.isNull(without.shadowRoot.querySelector('.install'));
         assert.strictEquals(installCount, 1);
+    });
+
+    it("shows a style's chosen creature only once it can help", async () => {
+        async function renderWithSnails(count: number) {
+            const list = await renderList({
+                progress: {
+                    ...emptyProgress,
+                    companions: [
+                        {
+                            houseStyle: HouseStyle.Everyday,
+                            collects: [
+                                {
+                                    creatureId: 'garden/robin',
+                                    count: 9,
+                                },
+                                {
+                                    creatureId: 'garden/garden-snail',
+                                    count,
+                                },
+                            ],
+                            selectedCreatureId: 'garden/garden-snail',
+                        },
+                    ],
+                },
+            });
+            return list.shadowRoot.querySelector('.companion');
+        }
+        const unlocked = await renderWithSnails(5);
+
+        assert.deepEquals(
+            {
+                text: unlocked?.textContent.trim(),
+                image: unlocked?.querySelector('img')?.src.includes('garden/garden-snail'),
+                locked: await renderWithSnails(2),
+            },
+            {
+                text: '',
+                image: true,
+                locked: null,
+            },
+        );
     });
 
     it('renders a house that has no rooms', async () => {

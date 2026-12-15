@@ -1,8 +1,11 @@
 import {assert} from '@augment-vir/assert';
 import {describe, it} from '@augment-vir/test';
+import {createUtcFullDate} from 'date-vir';
 import {BucketTag} from '../level/bucket-tag.js';
 import {type Level} from '../level/level.js';
 import {createPlayState, tapItem} from '../level/play-rules.js';
+import {HouseStyle} from '../level/room-theme.js';
+import {recordCompanionHelp, recordCreatureCollect} from './companion.js';
 import {
     countFinishedRooms,
     getHouseGroups,
@@ -86,14 +89,25 @@ it('unlocks only the next house of the same theme while preserving catalog indic
 
     assert.deepEquals(
         groups.map((group) => {
-            return group.filter(({isUnlocked}) => isUnlocked).map(({houseIndex}) => houseIndex);
+            return {
+                houseStyle: group.houseStyle,
+                unlocked: group.houses
+                    .filter(({isUnlocked}) => isUnlocked)
+                    .map(({houseIndex}) => houseIndex),
+            };
         }),
         [
-            [
-                0,
-                2,
-            ],
-            [1],
+            {
+                houseStyle: HouseStyle.Fantasy,
+                unlocked: [
+                    0,
+                    2,
+                ],
+            },
+            {
+                houseStyle: HouseStyle.Halloween,
+                unlocked: [1],
+            },
         ],
     );
 });
@@ -233,6 +247,28 @@ it('records a won room once and drops its saved moves', () => {
         finishedRooms: ['house|test/kitchen'],
         sessions: [],
     });
+    const companions = [
+        {
+            houseStyle: HouseStyle.Scifi,
+            collects: [
+                {
+                    creatureId: 'scifi/slug',
+                    count: 1,
+                },
+            ],
+        },
+    ];
+    assert.deepEquals(
+        recordRoom({
+            level,
+            playState: won,
+            progress: {
+                ...once,
+                companions,
+            },
+        }).companions,
+        companions,
+    );
     assert.deepEquals(
         recordRoom({
             level,
@@ -272,6 +308,18 @@ describe(loadProgress.name, () => {
         };
         await db.set.progress(saved);
         assert.deepEquals(await loadProgress(), saved);
+
+        const withCompanion = recordCompanionHelp({
+            progress: recordCreatureCollect({
+                progress: saved,
+                houseStyle: HouseStyle.Scifi,
+                creatureId: 'scifi/slug',
+            }),
+            houseStyle: HouseStyle.Scifi,
+            now: createUtcFullDate('2025-03-04T10:00:00.000Z'),
+        });
+        await db.set.progress(withCompanion);
+        assert.deepEquals(await loadProgress(), withCompanion);
         await db.clear();
     });
 });

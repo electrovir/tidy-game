@@ -45,6 +45,8 @@ export function getLevelSettings({
         bucketSizes,
         bucketCount,
         activeBucketCount: 3,
+        /** How many creatures hide in the room. */
+        creatureCount: 4,
         trayCapacity: isHard ? baseTrayCapacity - 1 : baseTrayCapacity,
         /** About how many items each pile holds. Deeper piles hide more. */
         pileDepth: (isHard ? 6 : 3) + difficulty * 6,

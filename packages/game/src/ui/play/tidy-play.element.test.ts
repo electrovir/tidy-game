@@ -2,12 +2,22 @@ import {Assets, Texture} from '@antha/graphics-2d';
 import {assert, assertWrap, waitUntil} from '@augment-vir/assert';
 import {createArray} from '@augment-vir/common';
 import {describe, it, testWeb} from '@augment-vir/test';
+import {calculateRelativeDate, getNowInUtcTimezone} from 'date-vir';
 import {ItemSize, type Catalog} from '../../data/catalog.js';
+import {recordCompanionHelp} from '../../data/companion.js';
 import {recordRoom, type Progress} from '../../data/progress.js';
 import {BucketTag} from '../../level/bucket-tag.js';
 import {generateLevel, roomPlayArea} from '../../level/generate-level.js';
 import {type LevelItem} from '../../level/level.js';
-import {createPlayState, PlayEventType, PlayStatus, tapItem} from '../../level/play-rules.js';
+import {
+    createPlayState,
+    findHelpfulItem,
+    getOpenTags,
+    PlayEventType,
+    PlayStatus,
+    tapItem,
+} from '../../level/play-rules.js';
+import {HouseStyle} from '../../level/room-theme.js';
 import {findItemAtPoint, getItemCanvasRect, getRoomLayout} from './room-layout.js';
 import {TidyPlay} from './tidy-play.element.js';
 
@@ -316,6 +326,28 @@ function getMoves(play: PlayElement) {
 
 function normalizedText(element: Element | null | undefined) {
     return (element?.textContent || '').replaceAll(/\s+/g, ' ').trim();
+}
+
+/** Progress with `robinCount` robins and one snail collected in everyday houses. */
+function withCollects(robinCount: number, snailCount = 1): Readonly<Progress> {
+    return {
+        ...emptyProgress,
+        companions: [
+            {
+                houseStyle: HouseStyle.Everyday,
+                collects: [
+                    {
+                        creatureId: 'garden/snail',
+                        count: snailCount,
+                    },
+                    {
+                        creatureId: 'garden/robin',
+                        count: robinCount,
+                    },
+                ],
+            },
+        ],
+    };
 }
 
 function getCells(play: PlayElement) {
@@ -765,8 +797,12 @@ describe(TidyPlay.tagName, () => {
             return slot ? [slot.tag] : [];
         });
         const free = level.items.filter((item) => !item.coveredBy.length);
-        const fits = assertWrap.isDefined(free.find((item) => openTags.includes(item.tag)));
-        const misfit = assertWrap.isDefined(free.find((item) => !openTags.includes(item.tag)));
+        const fits = assertWrap.isDefined(
+            free.find((item) => item.tag && openTags.includes(item.tag)),
+        );
+        const misfit = assertWrap.isDefined(
+            free.find((item) => item.tag && !openTags.includes(item.tag)),
+        );
         const trayFillers = level.items
             .filter((item) => item.coveredBy.length)
             .slice(0, level.trayCapacity);
@@ -777,7 +813,7 @@ describe(TidyPlay.tagName, () => {
                 tray: trayFillers.map(({id, tag}) => {
                     return {
                         id,
-                        tag,
+                        tag: assertWrap.isDefined(tag),
                     };
                 }),
             },
@@ -832,6 +868,315 @@ describe(TidyPlay.tagName, () => {
                 '',
                 '',
             ],
+        );
+    });
+
+    it('collects a tapped creature for the house style and leaves the tray empty', async () => {
+        const {play, progressEvents} = await renderPlay();
+        const creature = assertWrap.isDefined(level.items.find((item) => !item.coveredBy.length));
+        play.instanceState.level = {
+            ...level,
+            items: level.items.map((item) => {
+                return item.id === creature.id
+                    ? {
+                          ...item,
+                          tag: undefined,
+                      }
+                    : item;
+            }),
+        };
+
+        await tapRoomItem(play, creature.id);
+
+        assert.deepEquals(
+            {
+                companions: progressEvents.at(-1)?.companions,
+                tray: play.instanceState.playState.buckets.tray,
+                moves: getMoves(play),
+            },
+            {
+                companions: [
+                    {
+                        houseStyle: HouseStyle.Everyday,
+                        collects: [
+                            {
+                                creatureId: creature.catalogItemId,
+                                count: 1,
+                            },
+                        ],
+                    },
+                ],
+                tray: [],
+                moves: [creature.id],
+            },
+        );
+    });
+
+    it('shows the most collected creature asleep, and cannot pick one that needs more collects', async () => {
+        const {play, progressEvents} = await renderPlay({
+            progress: withCollects(3),
+        });
+        const companion = query(play, '.companion', HTMLButtonElement);
+
+        companion.dispatchEvent(
+            new MouseEvent('contextmenu', {
+                cancelable: true,
+            }),
+        );
+        await play.updateComplete;
+        const choices = [
+            ...play.shadowRoot.querySelectorAll<HTMLButtonElement>('.creatures button'),
+        ];
+        assertWrap.isDefined(choices[1]).click();
+        await play.updateComplete;
+
+        assert.deepEquals(
+            {
+                isAsleep: companion.classList.contains('asleep'),
+                shown: companion.querySelector('img')?.src.includes('garden/robin'),
+                choices: choices.map((choice) => normalizedText(choice)),
+                selected: progressEvents.at(-1)?.companions?.[0]?.selectedCreatureId,
+                isPickerOpen: !!play.shadowRoot.querySelector('.creatures'),
+            },
+            {
+                isAsleep: true,
+                shown: true,
+                choices: [
+                    'Robin 2 more to help',
+                    'Snail 4 more to help',
+                ],
+                selected: undefined,
+                isPickerOpen: true,
+            },
+        );
+    });
+
+    it('switches to another creature that can help from the right-click list', async () => {
+        const {play, progressEvents} = await renderPlay({
+            progress: withCollects(6, 5),
+        });
+
+        query(play, '.companion', HTMLButtonElement).dispatchEvent(
+            new MouseEvent('contextmenu', {
+                cancelable: true,
+            }),
+        );
+        await play.updateComplete;
+        assertWrap
+            .isDefined(play.shadowRoot.querySelectorAll<HTMLButtonElement>('.creatures button')[1])
+            .click();
+        await play.updateComplete;
+
+        assert.deepEquals(
+            {
+                selected: progressEvents.at(-1)?.companions?.[0]?.selectedCreatureId,
+                isPickerOpen: !!play.shadowRoot.querySelector('.creatures'),
+            },
+            {
+                selected: 'garden/snail',
+                isPickerOpen: false,
+            },
+        );
+    });
+
+    it('opens the creature list on a long press without asking for help', async () => {
+        const {play, progressEvents} = await renderPlay({
+            progress: withCollects(5),
+        });
+        const companion = query(play, '.companion', HTMLButtonElement);
+
+        companion.dispatchEvent(new PointerEvent('pointerdown'));
+        await waitUntil(() => play.shadowRoot.querySelector('.creatures'));
+        companion.dispatchEvent(new PointerEvent('pointerup'));
+        companion.click();
+
+        assert.deepEquals(
+            {
+                hinted: play.instanceState.hintedItemId,
+                saves: progressEvents.length,
+            },
+            {
+                hinted: undefined,
+                saves: 0,
+            },
+        );
+    });
+
+    it('points at a helpful item when a ready companion is tapped, until the next move', async () => {
+        const {play, progressEvents} = await renderPlay({
+            progress: withCollects(5),
+        });
+        const companion = query(play, '.companion', HTMLButtonElement);
+        const helpfulId = assertWrap.isDefined(
+            findHelpfulItem({
+                level,
+                playState: createPlayState(level),
+            }),
+        );
+        const wasReady = companion.classList.contains('ready');
+
+        companion.click();
+        const hinted = {
+            state: play.instanceState.hintedItemId,
+            scene: play.instanceState.engine.state.roomScene?.hintedItemId,
+            hasRested: !!progressEvents.at(-1)?.companions?.[0]?.lastHelpedAt,
+        };
+        await tapRoomItem(play, helpfulId);
+
+        assert.deepEquals(
+            {
+                wasReady,
+                hinted,
+                afterMove: play.instanceState.engine.state.roomScene?.hintedItemId,
+            },
+            {
+                wasReady: true,
+                hinted: {
+                    state: helpfulId,
+                    scene: helpfulId,
+                    hasRested: true,
+                },
+                afterMove: undefined,
+            },
+        );
+    });
+
+    it('opens the creature list instead of helping while the companion rests', async () => {
+        const {play, progressEvents} = await renderPlay({
+            progress: recordCompanionHelp({
+                progress: withCollects(5),
+                houseStyle: HouseStyle.Everyday,
+                now: calculateRelativeDate(getNowInUtcTimezone(), {
+                    minutes: -10,
+                }),
+            }),
+        });
+        const companion = query(play, '.companion', HTMLButtonElement);
+
+        companion.click();
+        await play.updateComplete;
+
+        assert.deepEquals(
+            {
+                isAsleep: companion.classList.contains('asleep'),
+                label: normalizedText(companion),
+                choices: [
+                    ...play.shadowRoot.querySelectorAll<HTMLButtonElement>('.creatures button'),
+                ].map((choice) => normalizedText(choice)),
+                hinted: play.instanceState.hintedItemId,
+                saves: progressEvents.length,
+            },
+            {
+                isAsleep: true,
+                label: '50 min',
+                choices: [
+                    'Robin Resting for 50 min',
+                    'Snail 4 more to help',
+                ],
+                hinted: undefined,
+                saves: 0,
+            },
+        );
+    });
+
+    it('points at a tray item that fits a bucket without moving the camera', async () => {
+        const trayMoves = level.intendedOrder.findIndex((_id, index) => {
+            return playIntended(index).buckets.tray.some((trayItem) => {
+                return getOpenTags(playIntended(index).buckets).includes(trayItem.tag);
+            });
+        });
+        const {play} = await renderPlay({
+            progress: {
+                ...progressAfter(trayMoves),
+                companions: withCollects(5).companions,
+            },
+        });
+        const cameraBefore = play.instanceState.engine.state.roomScene?.camera;
+
+        query(play, '.companion', HTMLButtonElement).click();
+        await play.updateComplete;
+
+        assert.deepEquals(
+            {
+                hintedCells: getCells(play).filter((cell) => cell.classList.contains('hinted'))
+                    .length,
+                isHintInTray: play.instanceState.playState.buckets.tray.some((trayItem) => {
+                    return trayItem.id === play.instanceState.hintedItemId;
+                }),
+                camera: play.instanceState.engine.state.roomScene?.camera,
+            },
+            {
+                hintedCells: 1,
+                isHintInTray: true,
+                camera: cameraBefore,
+            },
+        );
+    });
+
+    it('keeps the companion ready when there is nothing left to point at', async () => {
+        const {play, progressEvents} = await renderPlay({
+            progress: withCollects(5),
+        });
+        play.instanceState.playState = {
+            ...play.instanceState.playState,
+            status: PlayStatus.Lost,
+        };
+
+        query(play, '.companion', HTMLButtonElement).click();
+
+        assert.deepEquals(
+            {
+                hinted: play.instanceState.hintedItemId,
+                saves: progressEvents.length,
+            },
+            {
+                hinted: undefined,
+                saves: 0,
+            },
+        );
+    });
+
+    it('explains how to collect when the creature list is empty', async () => {
+        const {play} = await renderPlay();
+
+        query(play, '.companion', HTMLButtonElement).click();
+        await play.updateComplete;
+
+        assert.deepEquals(
+            {
+                explanation: normalizedText(play.shadowRoot.querySelector('.dialog p')),
+                choices: play.shadowRoot.querySelectorAll('.creatures button').length,
+            },
+            {
+                explanation: 'Tap a creature in a room to collect it.',
+                choices: 0,
+            },
+        );
+    });
+
+    it('closes the creature list without switching creatures', async () => {
+        const {play, progressEvents} = await renderPlay({
+            progress: withCollects(6, 5),
+        });
+        query(play, '.companion', HTMLButtonElement).dispatchEvent(
+            new MouseEvent('contextmenu', {
+                cancelable: true,
+            }),
+        );
+        await play.updateComplete;
+
+        query(play, '.dialog-buttons button', HTMLButtonElement).click();
+        await play.updateComplete;
+
+        assert.deepEquals(
+            {
+                isPickerOpen: !!play.shadowRoot.querySelector('.creatures'),
+                saves: progressEvents.length,
+            },
+            {
+                isPickerOpen: false,
+                saves: 0,
+            },
         );
     });
 

@@ -3,7 +3,13 @@ import {type SelectFrom} from '@augment-vir/common';
 import {describe, it} from '@augment-vir/test';
 import {BucketTag} from './bucket-tag.js';
 import {type Level, type LevelItem} from './level.js';
-import {createPlayState, PlayEventType, PlayStatus, tapItem} from './play-rules.js';
+import {
+    createPlayState,
+    findHelpfulItem,
+    PlayEventType,
+    PlayStatus,
+    tapItem,
+} from './play-rules.js';
 
 function createItem(
     item: Readonly<SelectFrom<LevelItem, {id: true; tag: true; coveredBy: true}>>,
@@ -199,4 +205,192 @@ it('keeps a matching item in a full tray until tapped and replays that tap', () 
     }).playState;
     assert.deepEquals(moved.buckets.slots[0]?.itemIds, [1]);
     assert.isLengthExactly(moved.buckets.tray, 0);
+});
+
+/** Bread 0 is free, fruit 1 sits under bread 2, and creature 3 is free. */
+const creatureLevel: Level = {
+    ...level,
+    items: [
+        createItem({
+            id: 0,
+            tag: BucketTag.Bread,
+            coveredBy: [],
+        }),
+        createItem({
+            id: 1,
+            tag: BucketTag.Fruit,
+            coveredBy: [2],
+        }),
+        createItem({
+            id: 2,
+            tag: BucketTag.Bread,
+            coveredBy: [],
+        }),
+        createItem({
+            id: 3,
+            tag: undefined,
+            coveredBy: [],
+        }),
+    ],
+    bucketQueue: [
+        {
+            tag: BucketTag.Fruit,
+            size: 1,
+        },
+        {
+            tag: BucketTag.Bread,
+            size: 1,
+        },
+    ],
+    trayCapacity: 2,
+};
+
+function tapAll(tappedLevel: Readonly<Level>, itemIds: ReadonlyArray<number>) {
+    return itemIds.reduce((playState, itemId) => {
+        return tapItem({
+            level: tappedLevel,
+            playState,
+            itemId,
+        }).playState;
+    }, createPlayState(tappedLevel));
+}
+
+describe('creatures', () => {
+    it('collects a creature without touching the buckets or the tray', () => {
+        const initial = createPlayState(creatureLevel);
+        assert.deepEquals(
+            tapItem({
+                level: creatureLevel,
+                playState: initial,
+                itemId: 3,
+            }),
+            {
+                playState: {
+                    ...initial,
+                    moves: [3],
+                },
+                events: [
+                    {
+                        type: PlayEventType.CreatureCollected,
+                        itemId: 3,
+                    },
+                ],
+            },
+        );
+    });
+
+    it('keeps the game going with a full tray while a creature can still be collected', () => {
+        const buried: Level = {
+            ...creatureLevel,
+            items: creatureLevel.items.map((item) => {
+                return item.id === 1
+                    ? {
+                          ...item,
+                          coveredBy: [3],
+                      }
+                    : item;
+            }),
+        };
+        assert.strictEquals(
+            tapAll(
+                buried,
+                [
+                    0,
+                    2,
+                ],
+            ).status,
+            PlayStatus.Playing,
+        );
+        assert.strictEquals(
+            tapAll(
+                {
+                    ...buried,
+                    items: buried.items.slice(0, 3).map((item) => {
+                        return {
+                            ...item,
+                            coveredBy: item.id === 1 ? [0] : [],
+                        };
+                    }),
+                    trayCapacity: 1,
+                },
+                [2],
+            ).status,
+            PlayStatus.Lost,
+        );
+    });
+});
+
+describe(findHelpfulItem.name, () => {
+    function findAfter(tappedLevel: Readonly<Level>, itemIds: ReadonlyArray<number>) {
+        return findHelpfulItem({
+            level: tappedLevel,
+            playState: tapAll(tappedLevel, itemIds),
+        });
+    }
+    const withoutCreature: Level = {
+        ...creatureLevel,
+        items: creatureLevel.items.slice(0, 3),
+    };
+
+    it('points at a creature before digging', () => {
+        assert.strictEquals(findAfter(creatureLevel, []), 3);
+    });
+    it('digs out an item a bucket wants when nothing fits', () => {
+        assert.strictEquals(findAfter(withoutCreature, []), 2);
+    });
+    it('digs anywhere when the item a bucket wants is more than one layer down', () => {
+        assert.strictEquals(
+            findAfter(
+                {
+                    ...level,
+                    items: [
+                        createItem({
+                            id: 0,
+                            tag: BucketTag.Fruit,
+                            coveredBy: [1],
+                        }),
+                        createItem({
+                            id: 1,
+                            tag: BucketTag.Bread,
+                            coveredBy: [2],
+                        }),
+                        createItem({
+                            id: 2,
+                            tag: BucketTag.Bread,
+                            coveredBy: [],
+                        }),
+                    ],
+                },
+                [],
+            ),
+            2,
+        );
+    });
+    it('points at an uncovered item that fits a bucket', () => {
+        assert.strictEquals(findAfter(creatureLevel, [2]), 1);
+    });
+    it('points at a tray item before a room item that fits the same bucket', () => {
+        assert.strictEquals(
+            findAfter(
+                creatureLevel,
+                [
+                    2,
+                    1,
+                ],
+            ),
+            2,
+        );
+    });
+    it('points at nothing once the game is over', () => {
+        assert.isUndefined(
+            findAfter(
+                withoutCreature,
+                [
+                    2,
+                    1,
+                    0,
+                ],
+            ),
+        );
+    });
 });

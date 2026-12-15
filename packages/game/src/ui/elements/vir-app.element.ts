@@ -185,7 +185,7 @@ export const VirApp = defineElement()({
             catalog,
             progress,
         })
-            .flat()
+            .flatMap((group) => group.houses)
             .find(({house, isUnlocked}) => isUnlocked && house.id === houseId);
         const selectedRoom =
             selectedHouse &&

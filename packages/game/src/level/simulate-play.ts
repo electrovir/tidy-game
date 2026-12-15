@@ -2,6 +2,7 @@ import {createArray, type SeededRandom} from '@augment-vir/common';
 import {type Level} from './level.js';
 import {
     createPlayState,
+    fitsOpenBucket,
     getFreeItems,
     getOpenTags,
     PlayStatus,
@@ -47,7 +48,7 @@ function playFrom({
         removedItemIds: playState.moves,
     });
     const openTags = getOpenTags(playState.buckets);
-    const fittingItems = freeItems.filter((item) => openTags.includes(item.tag));
+    const fittingItems = freeItems.filter((item) => fitsOpenBucket(openTags, item));
     const picked =
         playState.buckets.tray.find((entry) => openTags.includes(entry.tag)) ||
         randomPick(random, fittingItems.length ? fittingItems : freeItems);

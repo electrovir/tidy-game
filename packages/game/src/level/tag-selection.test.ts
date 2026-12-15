@@ -114,6 +114,33 @@ describe(selectTagsAndItems.name, () => {
         ]);
     });
 
+    it('never puts a creature in a bucket, even when it has a bucket tag', () => {
+        assert.isUndefined(
+            selectTagsAndItems({
+                catalogItems: [
+                    ...kitchenItems,
+                    ...createItems({
+                        theme: 'kitchen',
+                        tag: BucketTag.Meat,
+                        count: 6,
+                    }).map((item) => {
+                        return {
+                            ...item,
+                            tags: [
+                                ...item.tags,
+                                'living-creature',
+                            ],
+                        };
+                    }),
+                ],
+                roomId: 'house/kitchen',
+                houseId: 'cottage',
+                itemCountPerTag: createArray(4, () => 3),
+                random: SeededRandom.fromSeed('creatures'),
+            }),
+        );
+    });
+
     it("does not borrow another house style's items", () => {
         assert.isUndefined(
             selectTagsAndItems({

@@ -1,13 +1,13 @@
 import {AnthaEngine, type AnthaMod} from '@antha/engine';
 import {AnthaMockPixiMod, Assets, Texture} from '@antha/graphics-2d';
 import {assert, assertWrap, waitUntil} from '@augment-vir/assert';
-import {createArray, wait} from '@augment-vir/common';
+import {createArray, wait, type SelectFrom} from '@augment-vir/common';
 import {describe, it, testWeb} from '@augment-vir/test';
 import {defineElement, type HtmlInterpolation} from 'element-vir';
 import {getItemImageUrl, getRoomImageUrl} from '../../data/catalog.js';
 import {BucketTag} from '../../level/bucket-tag.js';
 import {type Level} from '../../level/level.js';
-import {createRoomSceneMod, type RoomSceneModState} from './room-scene.mod.js';
+import {createRoomSceneMod, type RoomSceneInput, type RoomSceneModState} from './room-scene.mod.js';
 
 const level: Readonly<Level> = {
     houseId: 'house',
@@ -114,6 +114,7 @@ function setup(inputOverrides: Partial<RoomSceneModState['roomScene']> = {}) {
                 level,
                 removedItemIds: [],
                 refusal: undefined,
+                hintedItemId: undefined,
                 ...inputOverrides,
             },
         },
@@ -167,6 +168,7 @@ describe(createRoomSceneMod.name, () => {
                     level,
                     removedItemIds: [],
                     refusal: undefined,
+                    hintedItemId: undefined,
                 },
             },
         });
@@ -261,6 +263,7 @@ describe(createRoomSceneMod.name, () => {
             level,
             removedItemIds: [0],
             refusal: undefined,
+            hintedItemId: undefined,
         };
         await engine.runSingleTick();
 
@@ -290,6 +293,7 @@ describe(createRoomSceneMod.name, () => {
                 itemId: 0,
                 atMs: performance.now() - 40,
             },
+            hintedItemId: undefined,
         };
         await engine.runSingleTick();
 
@@ -303,10 +307,64 @@ describe(createRoomSceneMod.name, () => {
                 itemId: 0,
                 atMs: performance.now() - 100_000,
             },
+            hintedItemId: undefined,
         };
         await engine.runSingleTick();
 
         assert.strictEquals(nodeFor(0).x, 300);
+    });
+
+    it('glows around the hinted item until it leaves the room', async () => {
+        stubAssets(whiteTextures);
+        const {engine, scene} = await setupBuilt();
+        const hinted = assertWrap.isDefined(level.items[2]);
+        async function glowFor(
+            input: Readonly<SelectFrom<RoomSceneInput, {hintedItemId: true; removedItemIds: true}>>,
+        ) {
+            engine.state.roomScene = {
+                level,
+                refusal: undefined,
+                ...input,
+            };
+            await engine.runSingleTick();
+            return {
+                isVisible: scene.glow.root.visible,
+                x: scene.glow.root.x,
+                y: scene.glow.root.y,
+                isHaloWider: scene.glow.halo.width > hinted.width,
+                isHaloTaller: scene.glow.halo.height > hinted.height,
+            };
+        }
+
+        assert.deepEquals(
+            await glowFor({
+                hintedItemId: hinted.id,
+                removedItemIds: [],
+            }),
+            {
+                isVisible: true,
+                x: hinted.x,
+                y: hinted.y,
+                isHaloWider: true,
+                isHaloTaller: true,
+            },
+        );
+        assert.isFalse(
+            (
+                await glowFor({
+                    hintedItemId: hinted.id,
+                    removedItemIds: [hinted.id],
+                })
+            ).isVisible,
+        );
+        assert.isFalse(
+            (
+                await glowFor({
+                    hintedItemId: undefined,
+                    removedItemIds: [],
+                })
+            ).isVisible,
+        );
     });
 
     it('replaces the old scene with the new level once it loads', async () => {
@@ -317,6 +375,7 @@ describe(createRoomSceneMod.name, () => {
             level: otherLevel,
             removedItemIds: [],
             refusal: undefined,
+            hintedItemId: undefined,
         };
         await engine.runSingleTick();
         await waitUntil(() => engine.state.builtRoomScene?.level === otherLevel);
@@ -344,6 +403,7 @@ describe(createRoomSceneMod.name, () => {
             level: otherLevel,
             removedItemIds: [],
             refusal: undefined,
+            hintedItemId: undefined,
         };
         await engine.runSingleTick();
         await waitUntil(() => engine.state.builtRoomScene?.level === otherLevel);

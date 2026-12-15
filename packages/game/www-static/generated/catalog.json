@@ -197880,7 +197880,10 @@
                 16777152,
                 8261504,
                 1572864
-            ], "name": "One eyed alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "One eyed alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.2075471698113207, "id": "scifi/three-eyed-slug", "mask": [
                 0,
                 15872,
@@ -197914,7 +197917,10 @@
                 104857536,
                 1048320,
                 0
-            ], "name": "Three eyed slug", "size": "medium", "tags": ["alien"]},
+            ], "name": "Three eyed slug", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 0.9921875, "id": "scifi/space-jellyfish", "mask": [
                 229376,
                 4192256,
@@ -197948,7 +197954,10 @@
                 16678400,
                 8158208,
                 4096
-            ], "name": "Space jellyfish", "size": "medium", "tags": ["alien"]},
+            ], "name": "Space jellyfish", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.103448275862069, "id": "scifi/robot-puppy", "mask": [
                 0,
                 16320,
@@ -198016,7 +198025,10 @@
                 536870848,
                 16776960,
                 0
-            ], "name": "Antenna snail", "size": "medium", "tags": ["alien"]},
+            ], "name": "Antenna snail", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.003921568627451, "id": "scifi/alien-egg", "mask": [
                 0,
                 1044480,
@@ -198084,7 +198096,10 @@
                 33554400,
                 6422272,
                 0
-            ], "name": "Space whale", "size": "medium", "tags": ["alien"]},
+            ], "name": "Space whale", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0987124463519313, "id": "scifi/starfish-alien", "mask": [
                 0,
                 491520,
@@ -198118,7 +198133,10 @@
                 33423856,
                 16252928,
                 0
-            ], "name": "Starfish alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Starfish alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.103448275862069, "id": "scifi/robot-bee", "mask": [
                 0,
                 507904,
@@ -201215,7 +201233,10 @@
                 1034112,
                 491520,
                 0
-            ], "name": "Mushroom cap alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Mushroom cap alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0448979591836736, "id": "scifi/elbow-noodle-alien", "mask": [
                 0,
                 15896,
@@ -201249,7 +201270,10 @@
                 1033184,
                 1015808,
                 0
-            ], "name": "Elbow noodle alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Elbow noodle alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0940170940170941, "id": "scifi/elephant-trunk-alien", "mask": [
                 0,
                 1792,
@@ -201283,7 +201307,10 @@
                 4078844,
                 4063352,
                 0
-            ], "name": "Elephant trunk alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Elephant trunk alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.2132701421800949, "id": "scifi/winged-puffball-alien", "mask": [
                 0,
                 7867904,
@@ -201317,7 +201344,10 @@
                 1023488,
                 461824,
                 0
-            ], "name": "Winged puffball alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Winged puffball alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.2075471698113207, "id": "scifi/six-legged-tortoise-alien", "mask": [
                 0,
                 2080768,
@@ -201351,7 +201381,10 @@
                 14938224,
                 122880,
                 0
-            ], "name": "Six legged tortoise alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Six legged tortoise alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0578512396694215, "id": "scifi/crown-horn-alien", "mask": [
                 0,
                 98304,
@@ -201385,7 +201418,10 @@
                 59237312,
                 245760,
                 0
-            ], "name": "Crown horn alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Crown horn alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.1851851851851851, "id": "scifi/four-armed-cyclops-alien", "mask": [
                 0,
                 7347200,
@@ -201419,7 +201455,10 @@
                 528383224,
                 3946496,
                 0
-            ], "name": "Four armed cyclops alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Four armed cyclops alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 0.87890625, "id": "scifi/flame-hair-alien", "mask": [
                 0,
                 58916864,
@@ -201453,7 +201492,10 @@
                 4130784,
                 4129728,
                 262144
-            ], "name": "Flame hair alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Flame hair alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0847457627118644, "id": "scifi/crystal-shell-alien", "mask": [
                 0,
                 983040,
@@ -201487,7 +201529,10 @@
                 254448,
                 254048,
                 32768
-            ], "name": "Crystal shell alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Crystal shell alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0448979591836736, "id": "scifi/cloud-beard-alien", "mask": [
                 0,
                 31461120,
@@ -201521,7 +201566,10 @@
                 66076416,
                 32513536,
                 0
-            ], "name": "Cloud beard alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Cloud beard alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.1906976744186046, "id": "scifi/forked-tail-alien", "mask": [
                 0,
                 3932160,
@@ -201555,7 +201603,10 @@
                 14807488,
                 61440,
                 0
-            ], "name": "Forked tail alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Forked tail alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.2248803827751196, "id": "scifi/duck-bill-alien", "mask": [
                 0,
                 3932160,
@@ -201589,7 +201640,10 @@
                 8265216,
                 3932160,
                 0
-            ], "name": "Duck bill alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Duck bill alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.248780487804878, "id": "scifi/propeller-eared-alien", "mask": [
                 0,
                 130024432,
@@ -201623,7 +201677,10 @@
                 1017600,
                 491520,
                 0
-            ], "name": "Propeller eared alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Propeller eared alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.158371040723982, "id": "scifi/plated-armadillo-alien", "mask": [
                 0,
                 2080768,
@@ -201657,7 +201714,10 @@
                 3210360,
                 31744,
                 0
-            ], "name": "Plated armadillo alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Plated armadillo alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.2018779342723005, "id": "scifi/neon-crab-alien", "mask": [
                 0,
                 3673856,
@@ -201691,7 +201751,10 @@
                 8127456,
                 3933056,
                 0
-            ], "name": "Neon crab alien", "size": "medium", "tags": ["alien"]},
+            ], "name": "Neon crab alien", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 0.953125, "id": "scifi/pocket-time-machine-gadget", "mask": [
                 0,
                 133169152,
@@ -202205,6 +202268,516 @@
                 2096640,
                 114688
             ], "name": "Dimension compass gadget", "size": "medium", "tags": ["electronics"]},
+        {"aspect": 1.0448979591836736, "id": "scifi/comet-tailed-fox-space-pet", "mask": [
+                0,
+                133169152,
+                1744306176,
+                2147352576,
+                2147421696,
+                2147454720,
+                2147471232,
+                2147479488,
+                1073741760,
+                1073741792,
+                1073741808,
+                1073741816,
+                536870908,
+                268435454,
+                134217726,
+                16777214,
+                8388607,
+                16777215,
+                16777215,
+                16777214,
+                16777214,
+                16777212,
+                16777212,
+                8388600,
+                2097136,
+                2097136,
+                2097136,
+                2097144,
+                1015792,
+                7936,
+                3840,
+                0
+            ], "name": "Comet tailed fox space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 0.94921875, "id": "scifi/astronaut-frog-space-pet", "mask": [
+                114688,
+                2096128,
+                8388352,
+                16777088,
+                33554368,
+                67108832,
+                134217712,
+                134217720,
+                268435448,
+                268435448,
+                536870908,
+                1073741820,
+                1073741820,
+                1073741820,
+                2147483644,
+                2147483640,
+                2147483640,
+                2147483632,
+                -32,
+                -32,
+                2147483616,
+                2147483632,
+                2147483640,
+                1073741816,
+                536870910,
+                67108862,
+                134217726,
+                134216956,
+                67104816,
+                32501760,
+                516096,
+                0
+            ], "name": "Astronaut frog space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 0.90234375, "id": "scifi/tiny-helmeted-hamster-space-pet", "mask": [
+                262144,
+                2031616,
+                2031616,
+                2031616,
+                2031616,
+                458752,
+                523264,
+                2097024,
+                8388576,
+                16777200,
+                33554424,
+                67108860,
+                67108860,
+                134217726,
+                268435454,
+                536870910,
+                1073741822,
+                2147483646,
+                2147483646,
+                2147483646,
+                2147483646,
+                2147483644,
+                2147483640,
+                1073741808,
+                536870896,
+                268435440,
+                134217712,
+                67108848,
+                33554416,
+                16777184,
+                2095104,
+                262144
+            ], "name": "Tiny helmeted hamster space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.103448275862069, "id": "scifi/nebula-peacock-space-pet", "mask": [
+                0,
+                8128256,
+                16516992,
+                16713712,
+                100638576,
+                536862704,
+                1073733600,
+                1073729520,
+                1073738744,
+                1073739772,
+                1073739772,
+                1073739774,
+                2147481598,
+                2147481598,
+                2147482616,
+                2147482608,
+                2147482104,
+                2147483644,
+                1073741820,
+                536870910,
+                536870910,
+                536870910,
+                536870908,
+                536870908,
+                134217724,
+                16777208,
+                16777200,
+                8388576,
+                245744,
+                8160,
+                7936,
+                0
+            ], "name": "Nebula peacock space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.1743119266055047, "id": "scifi/asteroid-hedgehog-space-pet", "mask": [
+                0,
+                245760,
+                31965184,
+                67101184,
+                67108608,
+                67108736,
+                67108800,
+                536870848,
+                1073741792,
+                1073741816,
+                1073741816,
+                1073741816,
+                1073741816,
+                2147483644,
+                2147483646,
+                2147483646,
+                2147483646,
+                2147483644,
+                2147483646,
+                2147483646,
+                2147483646,
+                2147483647,
+                2147483647,
+                2147483646,
+                1073741822,
+                268435452,
+                268435448,
+                134217720,
+                67108856,
+                8158840,
+                3685376,
+                0
+            ], "name": "Asteroid hedgehog space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.248780487804878, "id": "scifi/ringed-turtle-space-pet", "mask": [
+                0,
+                2088960,
+                524285952,
+                1073740800,
+                2147483136,
+                2147483392,
+                2147483520,
+                2147483520,
+                2147483584,
+                2147483584,
+                1073741760,
+                536870896,
+                268435448,
+                268435452,
+                268435454,
+                536870910,
+                536870910,
+                536870911,
+                536870910,
+                536870910,
+                536870910,
+                1073741820,
+                2147483644,
+                2147483640,
+                2147483640,
+                2134900728,
+                1042284536,
+                2089464,
+                2089200,
+                2080768,
+                1015808,
+                0
+            ], "name": "Ringed turtle space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.2549019607843137, "id": "scifi/moon-axolotl-space-pet", "mask": [
+                0,
+                66592512,
+                133726144,
+                268238832,
+                536477680,
+                1071906808,
+                1070596092,
+                1067450364,
+                2141192190,
+                2141192190,
+                2143289342,
+                2147483646,
+                2147483647,
+                2147483646,
+                2147483646,
+                2147483646,
+                2147483646,
+                2147483646,
+                1073741820,
+                1073741820,
+                536870904,
+                268435440,
+                268435424,
+                134217696,
+                33554400,
+                16777200,
+                33554416,
+                33553888,
+                32635968,
+                15760384,
+                6322176,
+                0
+            ], "name": "Moon axolotl space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.1906976744186046, "id": "scifi/meteor-horse-space-pet", "mask": [
+                0,
+                53120,
+                131032,
+                131064,
+                131064,
+                262136,
+                2097144,
+                2097144,
+                2097148,
+                2097150,
+                127926270,
+                267386879,
+                133693438,
+                268435454,
+                1341915132,
+                2147090400,
+                2147483616,
+                2147483632,
+                2147483632,
+                2147483644,
+                1073741820,
+                536870910,
+                536870910,
+                268435454,
+                125829118,
+                8388606,
+                16777212,
+                16761824,
+                16761824,
+                15958496,
+                15729120,
+                0
+            ], "name": "Meteor horse space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.1906976744186046, "id": "scifi/saturn-owl-space-pet", "mask": [
+                0,
+                1536,
+                25421568,
+                63962880,
+                67108608,
+                67108608,
+                33554176,
+                16777088,
+                16777152,
+                33554368,
+                1073741760,
+                2147483616,
+                2147483616,
+                2147483616,
+                2147483616,
+                1073741816,
+                536870908,
+                268435454,
+                134217726,
+                268435454,
+                268435454,
+                536870910,
+                536870908,
+                536870848,
+                536870784,
+                1073741568,
+                1073741312,
+                2147482624,
+                1066400768,
+                235404288,
+                249856,
+                0
+            ], "name": "Saturn owl space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 0.66796875, "id": "scifi/crystal-seahorse-space-pet", "mask": [
+                0,
+                16674816,
+                16776192,
+                16776704,
+                1073741312,
+                1073741568,
+                536870848,
+                536870880,
+                536870880,
+                1073741792,
+                2147483646,
+                2147483646,
+                268435454,
+                134216828,
+                268435200,
+                536870784,
+                536870784,
+                536870848,
+                2147483616,
+                1073741792,
+                536870880,
+                536870848,
+                536870784,
+                268435200,
+                67107840,
+                67107840,
+                33553920,
+                16776704,
+                8388096,
+                4193792,
+                1046528,
+                0
+            ], "name": "Crystal seahorse space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.4463276836158192, "id": "scifi/plush-star-bat-space-pet", "mask": [
+                0,
+                3584,
+                31465216,
+                66076416,
+                66600832,
+                66600832,
+                66879360,
+                66977664,
+                67108736,
+                67108736,
+                67108736,
+                67108608,
+                134217712,
+                268435448,
+                536870908,
+                1073741820,
+                1073741822,
+                2147483646,
+                2147483646,
+                2147483646,
+                2147483646,
+                -8,
+                2147483632,
+                1342177248,
+                134217696,
+                67108448,
+                52427776,
+                1047552,
+                1047552,
+                523264,
+                464896,
+                0
+            ], "name": "Plush star bat space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.1906976744186046, "id": "scifi/galaxy-manta-space-pet", "mask": [
+                0,
+                264241152,
+                266338304,
+                66060288,
+                15728640,
+                7340032,
+                15728640,
+                15728640,
+                32505904,
+                32505976,
+                67105020,
+                67108860,
+                67108862,
+                1912602622,
+                -2,
+                -2,
+                2147483646,
+                2147483646,
+                2147483646,
+                1073741822,
+                1073741820,
+                536870908,
+                536870904,
+                268435448,
+                134217712,
+                67108848,
+                16777200,
+                4194288,
+                130656,
+                63488,
+                28672,
+                0
+            ], "name": "Galaxy manta space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.0756302521008403, "id": "scifi/solar-lion-space-pet", "mask": [
+                16384,
+                63872,
+                1006829504,
+                1041235936,
+                1058013168,
+                2132803568,
+                2143289336,
+                -4194308,
+                2143289342,
+                2134900734,
+                2134900734,
+                511705086,
+                478150655,
+                1010827263,
+                956301310,
+                1040187390,
+                1073741822,
+                536870910,
+                536870908,
+                268435452,
+                134217712,
+                134217712,
+                268435424,
+                536870880,
+                536870880,
+                536870896,
+                536805360,
+                532447224,
+                260603888,
+                117456864,
+                7680,
+                0
+            ], "name": "Solar lion space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.1428571428571428, "id": "scifi/cosmic-chameleon-space-pet", "mask": [
+                0,
+                28672,
+                63488,
+                64512,
+                32256,
+                40704,
+                262016,
+                16252896,
+                33554416,
+                134217720,
+                268435452,
+                268435452,
+                536870910,
+                536870910,
+                1073741823,
+                1073741822,
+                1073741822,
+                2147483646,
+                2147483644,
+                2147483644,
+                2147483640,
+                2147483616,
+                2147483616,
+                2147483616,
+                2147483632,
+                2147483632,
+                2147480568,
+                1072953848,
+                535951600,
+                534902784,
+                130086912,
+                0
+            ], "name": "Cosmic chameleon space pet", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.1377777777777778, "id": "scifi/jetpack-panda-space-pet", "mask": [
+                0,
+                2047744,
+                4194240,
+                67108848,
+                134217720,
+                268435452,
+                536870908,
+                536870910,
+                536870910,
+                1073741822,
+                1073741822,
+                1073741822,
+                2147483646,
+                2147483646,
+                2147483646,
+                2147483646,
+                2147483644,
+                2147483640,
+                2147483632,
+                2147483640,
+                2080374780,
+                67108860,
+                67108860,
+                134217724,
+                134217720,
+                268435328,
+                268435200,
+                268434944,
+                133167104,
+                59236352,
+                245760,
+                0
+            ], "name": "Jetpack panda space pet", "size": "medium", "tags": ["living-creature"]},
         {"aspect": 0.9921875, "id": "scifi/astronaut-backpack", "mask": [
                 49152,
                 522240,
@@ -205771,7 +206344,10 @@
                 67108608,
                 31718400,
                 0
-            ], "name": "Bubble anglerfish alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Bubble anglerfish alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.1906976744186046, "id": "scifi/three-fin-shark-alien-ocean-life", "mask": [
                 0,
                 3932160,
@@ -205805,7 +206381,10 @@
                 58720736,
                 224,
                 0
-            ], "name": "Three fin shark alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Three fin shark alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.1377777777777778, "id": "scifi/crystal-urchin-alien-ocean-life", "mask": [
                 0,
                 917504,
@@ -205839,7 +206418,10 @@
                 16751616,
                 14879744,
                 0
-            ], "name": "Crystal urchin alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Crystal urchin alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.1179039301310043, "id": "scifi/rocket-squid-alien-ocean-life", "mask": [
                 0,
                 2143289344,
@@ -205873,7 +206455,10 @@
                 231038,
                 1592,
                 0
-            ], "name": "Rocket squid alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Rocket squid alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.2075471698113207, "id": "scifi/moon-lobster-alien-ocean-life", "mask": [
                 0,
                 134086656,
@@ -205907,7 +206492,10 @@
                 261144,
                 64512,
                 0
-            ], "name": "Moon lobster alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Moon lobster alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.2864321608040201, "id": "scifi/planet-pufferfish-alien-ocean-life", "mask": [
                 0,
                 393216,
@@ -205941,7 +206529,10 @@
                 1308672,
                 102400,
                 0
-            ], "name": "Planet pufferfish alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Planet pufferfish alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0491803278688525, "id": "scifi/eyestalk-clam-alien-ocean-life", "mask": [
                 4096,
                 2031104,
@@ -205975,7 +206566,10 @@
                 8388544,
                 1048064,
                 0
-            ], "name": "Eyestalk clam alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Eyestalk clam alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.003921568627451, "id": "scifi/spiral-eel-alien-ocean-life", "mask": [
                 131072,
                 16775168,
@@ -206009,7 +206603,10 @@
                 8388480,
                 8264704,
                 1048576
-            ], "name": "Spiral eel alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Spiral eel alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0406504065040652, "id": "scifi/star-coral-alien-ocean-life", "mask": [
                 0,
                 114688,
@@ -206043,7 +206640,10 @@
                 16777088,
                 2096128,
                 0
-            ], "name": "Star coral alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Star coral alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0666666666666667, "id": "scifi/neon-seadragon-alien-ocean-life", "mask": [
                 0,
                 407552,
@@ -206077,7 +206677,10 @@
                 67076096,
                 26083328,
                 0
-            ], "name": "Neon seadragon alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Neon seadragon alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.1277533039647578, "id": "scifi/jet-orca-alien-ocean-life", "mask": [
                 0,
                 15728640,
@@ -206111,7 +206714,10 @@
                 4130560,
                 4064256,
                 0
-            ], "name": "Jet orca alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Jet orca alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.1636363636363636, "id": "scifi/ringed-stingray-alien-ocean-life", "mask": [
                 0,
                 528482304,
@@ -206145,7 +206751,10 @@
                 1073614816,
                 535822720,
                 0
-            ], "name": "Ringed stingray alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Ringed stingray alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 0.984375, "id": "scifi/alien-sponge-alien-ocean-life", "mask": [
                 0,
                 2088960,
@@ -206179,7 +206788,10 @@
                 134217664,
                 1046528,
                 0
-            ], "name": "Alien sponge alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Alien sponge alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0847457627118644, "id": "scifi/one-eyed-shrimp-alien-ocean-life", "mask": [
                 0,
                 65024,
@@ -206213,7 +206825,10 @@
                 535823872,
                 251658240,
                 0
-            ], "name": "One eyed shrimp alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "One eyed shrimp alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.1377777777777778, "id": "scifi/cosmic-narwhal-alien-ocean-life", "mask": [
                 0,
                 6,
@@ -206247,7 +206862,10 @@
                 2064496,
                 1966080,
                 524288
-            ], "name": "Cosmic narwhal alien ocean life", "size": "medium", "tags": ["alien"]},
+            ], "name": "Cosmic narwhal alien ocean life", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 0.890625, "id": "scifi/laser-guitar-futuristic-instrument", "mask": [
                 134217728,
                 494927872,
@@ -208290,6 +208908,7 @@
                 131072
             ], "name": "Propeller beetle alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.0491803278688525, "id": "scifi/galaxy-wing-moth-alien-bug", "mask": [
@@ -208327,6 +208946,7 @@
                 0
             ], "name": "Galaxy wing moth alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.2190476190476192, "id": "scifi/planet-ant-alien-bug", "mask": [
@@ -208364,6 +208984,7 @@
                 0
             ], "name": "Planet ant alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.103448275862069, "id": "scifi/orb-weaver-alien-bug", "mask": [
@@ -208401,6 +209022,7 @@
                 0
             ], "name": "Orb weaver alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.2307692307692308, "id": "scifi/rocket-grasshopper-alien-bug", "mask": [
@@ -208438,6 +209060,7 @@
                 0
             ], "name": "Rocket grasshopper alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.0199203187250996, "id": "scifi/crystal-ladybug-alien-bug", "mask": [
@@ -208475,6 +209098,7 @@
                 0
             ], "name": "Crystal ladybug alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.0666666666666667, "id": "scifi/spring-flea-alien-bug", "mask": [
@@ -208512,6 +209136,7 @@
                 0
             ], "name": "Spring flea alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.3061224489795917, "id": "scifi/meteor-centipede-alien-bug", "mask": [
@@ -208549,6 +209174,7 @@
                 0
             ], "name": "Meteor centipede alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.0491803278688525, "id": "scifi/star-mantis-alien-bug", "mask": [
@@ -208586,6 +209212,7 @@
                 0
             ], "name": "Star mantis alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.2427184466019416, "id": "scifi/prism-dragonfly-alien-bug", "mask": [
@@ -208623,6 +209250,7 @@
                 0
             ], "name": "Prism dragonfly alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.2307692307692308, "id": "scifi/flame-firefly-alien-bug", "mask": [
@@ -208660,6 +209288,7 @@
                 0
             ], "name": "Flame firefly alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.2132701421800949, "id": "scifi/spiral-caterpillar-alien-bug", "mask": [
@@ -208697,6 +209326,7 @@
                 0
             ], "name": "Spiral caterpillar alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.0578512396694215, "id": "scifi/laser-hornet-alien-bug", "mask": [
@@ -208734,6 +209364,7 @@
                 0
             ], "name": "Laser hornet alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.2190476190476192, "id": "scifi/moon-tick-beetle-alien-bug", "mask": [
@@ -208771,6 +209402,7 @@
                 0
             ], "name": "Moon tick beetle alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.1743119266055047, "id": "scifi/ice-scarab-alien-bug", "mask": [
@@ -208808,6 +209440,7 @@
                 0
             ], "name": "Ice scarab alien bug", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "insect"
             ]},
         {"aspect": 1.0199203187250996, "id": "scifi/round-radar-display-retro-computer", "mask": [
@@ -210014,6 +210647,7 @@
                 0
             ], "name": "Crescent toucan alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 0.7265625, "id": "scifi/spring-flamingo-alien-bird", "mask": [
@@ -210051,6 +210685,7 @@
                 65536
             ], "name": "Spring flamingo alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 0.86328125, "id": "scifi/planet-puffin-alien-bird", "mask": [
@@ -210088,6 +210723,7 @@
                 65536
             ], "name": "Planet puffin alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 0.9765625, "id": "scifi/two-headed-eagle-alien-bird", "mask": [
@@ -210125,6 +210761,7 @@
                 0
             ], "name": "Two headed eagle alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 0.9296875, "id": "scifi/meteor-rooster-alien-bird", "mask": [
@@ -210162,6 +210799,7 @@
                 0
             ], "name": "Meteor rooster alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 0.9921875, "id": "scifi/crystal-swan-alien-bird", "mask": [
@@ -210199,6 +210837,7 @@
                 0
             ], "name": "Crystal swan alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 0.99609375, "id": "scifi/solar-phoenix-alien-bird", "mask": [
@@ -210236,6 +210875,7 @@
                 0
             ], "name": "Solar phoenix alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 1.1636363636363636, "id": "scifi/rocket-kiwi-alien-bird", "mask": [
@@ -210273,6 +210913,7 @@
                 0
             ], "name": "Rocket kiwi alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 0.8125, "id": "scifi/moon-ostrich-alien-bird", "mask": [
@@ -210310,6 +210951,7 @@
                 32768
             ], "name": "Moon ostrich alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 1.0711297071129706, "id": "scifi/neon-pelican-alien-bird", "mask": [
@@ -210347,6 +210989,7 @@
                 0
             ], "name": "Neon pelican alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 0.94921875, "id": "scifi/globe-finch-alien-bird", "mask": [
@@ -210384,6 +211027,7 @@
                 0
             ], "name": "Globe finch alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 1.0711297071129706, "id": "scifi/space-vulture-alien-bird", "mask": [
@@ -210421,6 +211065,7 @@
                 0
             ], "name": "Space vulture alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 0.9375, "id": "scifi/star-tailed-quail-alien-bird", "mask": [
@@ -210458,6 +211103,7 @@
                 0
             ], "name": "Star tailed quail alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 0.72265625, "id": "scifi/antenna-crane-alien-bird", "mask": [
@@ -210495,6 +211141,7 @@
                 32768
             ], "name": "Antenna crane alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 0.87890625, "id": "scifi/galaxy-dodo-alien-bird", "mask": [
@@ -210532,6 +211179,7 @@
                 0
             ], "name": "Galaxy dodo alien bird", "size": "medium", "tags": [
                 "alien",
+                "living-creature",
                 "bird"
             ]},
         {"aspect": 1.0578512396694215, "id": "scifi/antenna-crown-galactic-accessory", "mask": [
@@ -213527,7 +214175,10 @@
                 58728032,
                 16780288,
                 0
-            ], "name": "Black hole mouth space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Black hole mouth space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 0.97265625, "id": "scifi/moon-muncher-space-monster", "mask": [
                 0,
                 2080768,
@@ -213561,7 +214212,10 @@
                 1040452,
                 507904,
                 0
-            ], "name": "Moon muncher space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Moon muncher space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.062240663900415, "id": "scifi/orbit-cyclops-space-monster", "mask": [
                 0,
                 458752,
@@ -213595,7 +214249,10 @@
                 7463424,
                 114688,
                 0
-            ], "name": "Orbit cyclops space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Orbit cyclops space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0847457627118644, "id": "scifi/triangle-slime-space-monster", "mask": [
                 0,
                 507904,
@@ -213629,7 +214286,10 @@
                 132178940,
                 62915064,
                 0
-            ], "name": "Triangle slime space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Triangle slime space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0199203187250996, "id": "scifi/winged-crystal-snake-space-monster", "mask": [
                 8192,
                 15360,
@@ -213663,7 +214323,10 @@
                 8388592,
                 2097088,
                 0
-            ], "name": "Winged crystal snake space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Winged crystal snake space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.1428571428571428, "id": "scifi/walking-volcano-space-monster", "mask": [
                 0,
                 1015808,
@@ -213697,7 +214360,10 @@
                 16711680,
                 16711680,
                 0
-            ], "name": "Walking volcano space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Walking volcano space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.1179039301310043, "id": "scifi/tiny-galaxy-giant-space-monster", "mask": [
                 0,
                 2070528,
@@ -213731,7 +214397,10 @@
                 66863040,
                 33038272,
                 512
-            ], "name": "Tiny galaxy giant space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Tiny galaxy giant space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0711297071129706, "id": "scifi/star-mane-lionfish-space-monster", "mask": [
                 0,
                 393216,
@@ -213765,7 +214434,10 @@
                 515186,
                 464992,
                 0
-            ], "name": "Star mane lionfish space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Star mane lionfish space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0158730158730158, "id": "scifi/pixel-ghost-space-monster", "mask": [
                 0,
                 2096128,
@@ -213799,7 +214471,10 @@
                 15728640,
                 15728640,
                 0
-            ], "name": "Pixel ghost space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Pixel ghost space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.1743119266055047, "id": "scifi/comet-griffin-space-monster", "mask": [
                 0,
                 1065484288,
@@ -213833,7 +214508,10 @@
                 16621504,
                 7868288,
                 0
-            ], "name": "Comet griffin space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Comet griffin space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0578512396694215, "id": "scifi/space-hydra-space-monster", "mask": [
                 0,
                 122880,
@@ -213867,7 +214545,10 @@
                 16269072,
                 16260864,
                 0
-            ], "name": "Space hydra space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Space hydra space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.1636363636363636, "id": "scifi/rock-golem-space-monster", "mask": [
                 0,
                 399360,
@@ -213901,7 +214582,10 @@
                 133988224,
                 133170688,
                 0
-            ], "name": "Rock golem space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Rock golem space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.0281124497991967, "id": "scifi/cloud-dragon-space-monster", "mask": [
                 0,
                 229376,
@@ -213935,7 +214619,10 @@
                 16777184,
                 13107136,
                 65536
-            ], "name": "Cloud dragon space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Cloud dragon space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.032258064516129, "id": "scifi/moon-werewolf-space-monster", "mask": [
                 0,
                 292864,
@@ -213969,7 +214656,10 @@
                 168294400,
                 258048,
                 0
-            ], "name": "Moon werewolf space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Moon werewolf space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 1.024, "id": "scifi/meteor-yeti-space-monster", "mask": [
                 0,
                 3796992,
@@ -214003,7 +214693,10 @@
                 133955584,
                 66060288,
                 0
-            ], "name": "Meteor yeti space monster", "size": "medium", "tags": ["alien"]},
+            ], "name": "Meteor yeti space monster", "size": "medium", "tags": [
+                "alien",
+                "living-creature"
+            ]},
         {"aspect": 0.796875, "id": "scifi/eyestalk-hoodie-alien-costume", "mask": [
                 25166592,
                 132128704,
@@ -216213,7 +216906,517 @@
                 14,
                 6,
                 0
-            ], "name": "Laser sewing needle cyber tool", "size": "medium", "tags": ["tool"]}
+            ], "name": "Laser sewing needle cyber tool", "size": "medium", "tags": ["tool"]},
+        {"aspect": 0.90625, "id": "scifi/rocket-sloth-alien-companion", "mask": [
+                2097152,
+                7340032,
+                16252928,
+                16252928,
+                7864320,
+                4177920,
+                8386560,
+                8387584,
+                33554176,
+                33554304,
+                67108736,
+                67108800,
+                134217664,
+                134217664,
+                134217696,
+                134217696,
+                134217664,
+                268435424,
+                1073741816,
+                2147483644,
+                2147483646,
+                2147483646,
+                2147483646,
+                268435454,
+                134217702,
+                67108800,
+                134217600,
+                134217472,
+                132120064,
+                126351360,
+                522240,
+                32768
+            ], "name": "Rocket sloth alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.0711297071129706, "id": "scifi/planet-koala-alien-companion", "mask": [
+                0,
+                491520,
+                491520,
+                491520,
+                197120,
+                233344,
+                31981504,
+                67108832,
+                134217696,
+                268435440,
+                268435424,
+                268435424,
+                268435424,
+                268435392,
+                1073741696,
+                2147483616,
+                2147483640,
+                2147483644,
+                2147483646,
+                1073741822,
+                536870911,
+                268435454,
+                268435454,
+                134217724,
+                134217712,
+                67108800,
+                67108736,
+                33554304,
+                16776960,
+                8387584,
+                2095104,
+                0
+            ], "name": "Planet koala alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.2190476190476192, "id": "scifi/crystal-snail-dragon-alien-companion", "mask": [
+                0,
+                12400,
+                16791664,
+                58734832,
+                65420512,
+                134160096,
+                134193120,
+                268406776,
+                268423164,
+                536870908,
+                536870910,
+                536870910,
+                536870910,
+                2147483647,
+                -2,
+                -2,
+                2147483644,
+                2147483640,
+                2147483616,
+                2147483632,
+                1073741808,
+                536870896,
+                536870896,
+                536870896,
+                536870896,
+                1073741808,
+                2147483632,
+                2147483616,
+                1073741792,
+                268435328,
+                3799040,
+                0
+            ], "name": "Crystal snail dragon alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 0.95703125, "id": "scifi/star-lemur-alien-companion", "mask": [
+                0,
+                197088,
+                508400,
+                508400,
+                118473184,
+                533193600,
+                1071899582,
+                2145419262,
+                2146500606,
+                2147483646,
+                2147483646,
+                2147483646,
+                1073741822,
+                1073741822,
+                1073741823,
+                2145386494,
+                2140143614,
+                2139357180,
+                2131755000,
+                2132803552,
+                2143289312,
+                2147483632,
+                1073741808,
+                1073741808,
+                536870904,
+                536870904,
+                268435448,
+                67108860,
+                16777208,
+                2097104,
+                1045376,
+                0
+            ], "name": "Star lemur alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.0987124463519313, "id": "scifi/galaxy-ferret-alien-companion", "mask": [
+                0,
+                896,
+                896,
+                896,
+                896,
+                960,
+                4088,
+                32764,
+                65534,
+                65534,
+                65535,
+                65535,
+                32571390,
+                133988350,
+                268337148,
+                536821752,
+                536854520,
+                1073741816,
+                2147483640,
+                2147483640,
+                2147483640,
+                2147483640,
+                -8,
+                -8,
+                2147483640,
+                2147483632,
+                2147483640,
+                2147483640,
+                1073741816,
+                536743920,
+                264243072,
+                0
+            ], "name": "Galaxy ferret alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 0.890625, "id": "scifi/space-alpaca-alien-companion", "mask": [
+                0,
+                123840,
+                262112,
+                262128,
+                262136,
+                4456444,
+                31588348,
+                31588350,
+                31588350,
+                14811134,
+                16383998,
+                66977788,
+                134152184,
+                134217724,
+                268435452,
+                268435452,
+                268435454,
+                268435454,
+                1073741820,
+                2147483644,
+                2147483644,
+                2147483644,
+                2147483644,
+                1073741816,
+                536870904,
+                1073741816,
+                536870896,
+                268435424,
+                268238816,
+                134021088,
+                58751104,
+                4096
+            ], "name": "Space alpaca alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.1962616822429906, "id": "scifi/nebula-porcupine-alien-companion", "mask": [
+                0,
+                3989504,
+                4190208,
+                67106816,
+                134216960,
+                67108736,
+                268435392,
+                1073741760,
+                1073741784,
+                1073741820,
+                536870908,
+                536870908,
+                1073741816,
+                2147483632,
+                2147483632,
+                2147483640,
+                1073741822,
+                1073741822,
+                2147483646,
+                2147483646,
+                2147483646,
+                2147483646,
+                536870908,
+                536870904,
+                536870896,
+                536870880,
+                134217696,
+                134217696,
+                67108832,
+                63765952,
+                30720,
+                0
+            ], "name": "Nebula porcupine alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 0.87109375, "id": "scifi/moon-otter-alien-companion", "mask": [
+                0,
+                3670016,
+                3670016,
+                4030464,
+                2095104,
+                8388096,
+                16776960,
+                33554304,
+                67108736,
+                67108736,
+                67108800,
+                134217664,
+                134217600,
+                134217600,
+                134217712,
+                536870908,
+                2147483644,
+                2143289342,
+                2143289342,
+                2147483646,
+                2147483646,
+                2147483646,
+                2147483646,
+                2147483646,
+                1073741820,
+                536870908,
+                536870904,
+                268435440,
+                67108832,
+                33554304,
+                4193792,
+                114688
+            ], "name": "Moon otter alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.2673267326732673, "id": "scifi/comet-buffalo-alien-companion", "mask": [
+                0,
+                32632832,
+                2147482624,
+                -512,
+                2147483448,
+                2147483580,
+                1073741726,
+                1073741822,
+                2147483646,
+                1073741822,
+                1073741822,
+                1073741822,
+                536870910,
+                536870908,
+                268435454,
+                268435454,
+                536870910,
+                1073741820,
+                1073741820,
+                1073741820,
+                1073741816,
+                1073741816,
+                536870904,
+                134217712,
+                134217696,
+                134217696,
+                132120512,
+                65010624,
+                63765440,
+                29391232,
+                30720,
+                0
+            ], "name": "Comet buffalo alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.1636363636363636, "id": "scifi/ringed-platypus-alien-companion", "mask": [
+                0,
+                229376,
+                229376,
+                229376,
+                229376,
+                520216576,
+                1065614848,
+                2139357056,
+                2143813568,
+                2144337888,
+                -2097184,
+                -16,
+                2147483632,
+                2147483632,
+                2147483640,
+                1073741816,
+                1073741816,
+                536870910,
+                268435454,
+                134217727,
+                134217726,
+                134217724,
+                268435440,
+                268435392,
+                536870880,
+                536870896,
+                262143984,
+                126350320,
+                521184,
+                520192,
+                245760,
+                0
+            ], "name": "Ringed platypus alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.1377777777777778, "id": "scifi/antenna-skunk-alien-companion", "mask": [
+                0,
+                133169152,
+                268173312,
+                536739840,
+                1073610976,
+                1073705440,
+                2147482080,
+                2147482080,
+                2147482048,
+                -17024,
+                -28704,
+                2147426288,
+                2147483640,
+                2147483644,
+                805240830,
+                134152190,
+                134217726,
+                268435454,
+                268435454,
+                268435452,
+                268435448,
+                134217712,
+                134217712,
+                67108848,
+                33554400,
+                33554400,
+                33554416,
+                16777200,
+                8388600,
+                3940336,
+                528256,
+                0
+            ], "name": "Antenna skunk alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.1531531531531531, "id": "scifi/winged-capybara-alien-companion", "mask": [
+                0,
+                16252928,
+                16515072,
+                2097020928,
+                -65536,
+                -28672,
+                2147465216,
+                1073741792,
+                1073741816,
+                2147483644,
+                1073741822,
+                1073741822,
+                268435454,
+                268435454,
+                268435454,
+                134217726,
+                134217726,
+                134217724,
+                268435440,
+                536870880,
+                1073741792,
+                1073741792,
+                1073741760,
+                1073741760,
+                536870848,
+                268435328,
+                268435328,
+                134217600,
+                134215552,
+                64811904,
+                61440,
+                0
+            ], "name": "Winged capybara alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 0.7265625, "id": "scifi/neon-meerkat-alien-companion", "mask": [
+                0,
+                491520,
+                491520,
+                261120,
+                262080,
+                1048560,
+                4194296,
+                4194302,
+                8388606,
+                16777214,
+                16777214,
+                16777208,
+                16777200,
+                8388576,
+                131040,
+                131040,
+                131040,
+                262128,
+                524272,
+                2097136,
+                4194288,
+                8388592,
+                8388592,
+                8388576,
+                8388576,
+                16777184,
+                33554400,
+                134217664,
+                1073741808,
+                2147483640,
+                1069809648,
+                2048
+            ], "name": "Neon meerkat alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 0.96875, "id": "scifi/solar-squirrel-alien-companion", "mask": [
+                0,
+                66846976,
+                268403648,
+                536863680,
+                1073738688,
+                1073738624,
+                2147482496,
+                2147483632,
+                2147483640,
+                -4,
+                -2,
+                2147483646,
+                2147483646,
+                2147483646,
+                1073741822,
+                1073741820,
+                268435448,
+                33554424,
+                67108856,
+                67108856,
+                67108856,
+                67108856,
+                67108860,
+                67108860,
+                33554428,
+                33554428,
+                16777212,
+                8388604,
+                2097148,
+                130876,
+                65024,
+                3072
+            ], "name": "Solar squirrel alien companion", "size": "medium", "tags": ["living-creature"]},
+        {"aspect": 1.1428571428571428, "id": "scifi/orbit-seal-pup-alien-companion", "mask": [
+                0,
+                57344,
+                61440,
+                125890560,
+                130056064,
+                267943904,
+                1073709040,
+                2147483640,
+                2009333756,
+                -477888514,
+                -536608770,
+                1611137022,
+                1880096766,
+                956301310,
+                536870908,
+                268435452,
+                134217720,
+                134217720,
+                134217720,
+                134217720,
+                268435448,
+                536870908,
+                1073741820,
+                2147483646,
+                2147483646,
+                2147483646,
+                2132803198,
+                2114451468,
+                522240,
+                520192,
+                516096,
+                65536
+            ], "name": "Orbit seal pup alien companion", "size": "medium", "tags": ["living-creature"]}
     ],
     "rooms": [
         {

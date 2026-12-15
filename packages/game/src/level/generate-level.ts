@@ -16,6 +16,7 @@ import {
     type CatalogRoom,
 } from '../data/catalog.js';
 import {type BucketTag} from './bucket-tag.js';
+import {selectRoomCreatures} from './creature.js';
 import {getHouseDifficulty, getLevelSettings} from './difficulty.js';
 import {coversItem, getShadowOverlap, type ItemRect} from './item-shape.js';
 import {type Level, type LevelItem} from './level.js';
@@ -684,8 +685,28 @@ function buildCandidate({
         return unplacedItems.filter((item) => pileByPick[item.id] === pileIndex).toReversed();
     }).filter((items) => items.length);
 
+    const creatureItems = selectRoomCreatures({
+        catalogItems: catalog.items,
+        roomId: room.id,
+        houseId,
+        count: settings.creatureCount,
+        random,
+    }).map((catalogItem, index) => {
+        return {
+            id: picks.length + index,
+            catalogItemId: catalogItem.id,
+            mask: catalogItem.mask,
+            tag: undefined,
+            ...getItemSize(catalogItem),
+            z: picks.length + index,
+        };
+    });
+
     const placedItems = placePiles({
-        pileItems,
+        pileItems: [
+            ...pileItems,
+            ...creatureItems.map((item) => [item]),
+        ],
         room,
         random,
     }).toSorted((a, b) => a.id - b.id);
@@ -712,12 +733,16 @@ function buildCandidate({
         roomId: room.id,
         items,
         ...rules,
-        intendedOrder: picks.flatMap((pick, index) => {
-            return [
-                index,
-                ...pick.trayMoves,
-            ];
-        }),
+        intendedOrder: [
+            /** A later creature can sit on an earlier one, so the last one goes first. */
+            ...creatureItems.toReversed().map((item) => item.id),
+            ...picks.flatMap((pick, index) => {
+                return [
+                    index,
+                    ...pick.trayMoves,
+                ];
+            }),
+        ],
     };
 }
 

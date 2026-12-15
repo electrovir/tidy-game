@@ -4,7 +4,6 @@
  * glance, so it is never in doubt which bucket an item goes in.
  */
 export enum BucketTag {
-    Alien = 'alien',
     Appliance = 'appliance',
     Armor = 'armor',
     Bag = 'bag',
@@ -68,7 +67,6 @@ export enum BucketTag {
 
 /** What each bucket says it wants. */
 export const bucketTagLabels: Record<BucketTag, string> = {
-    [BucketTag.Alien]: 'Aliens',
     [BucketTag.Appliance]: 'Appliances',
     [BucketTag.Armor]: 'Armor',
     [BucketTag.Bag]: 'Bags',

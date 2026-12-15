@@ -7,6 +7,7 @@ import {
     type CatalogRoom,
 } from '../data/catalog.js';
 import {areLookalikeTags, BucketTag} from './bucket-tag.js';
+import {isCreature} from './creature.js';
 import {randomWeightedPick} from './random.js';
 import {
     getHouseStyle,
@@ -127,7 +128,6 @@ const houseStyleBucketTags: Record<HouseStyle, ReadonlyArray<BucketTag>> = {
     ],
     [HouseStyle.Scifi]: [
         BucketTag.Robot,
-        BucketTag.Alien,
         BucketTag.Spaceship,
         BucketTag.Planet,
         BucketTag.Electronics,
@@ -282,6 +282,7 @@ export function selectTagsAndItems({
         const theme = getItemTheme(item.id);
         return (
             !bucketContainerItemIds.includes(item.id) &&
+            !isCreature(item) &&
             !otherHouseThemes.some((itemTheme) => itemTheme === theme)
         );
     });
