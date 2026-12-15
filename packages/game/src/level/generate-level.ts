@@ -579,12 +579,14 @@ function buildCandidate({
     catalog,
     room,
     houseId,
+    roomIndex,
     settings,
     random,
 }: Readonly<{
     catalog: Readonly<Catalog>;
     room: Readonly<CatalogRoom>;
     houseId: Level['houseId'];
+    roomIndex: number;
     settings: Readonly<ReturnType<typeof getLevelSettings>>;
     random: SeededRandom;
 }>): Level | undefined {
@@ -689,8 +691,8 @@ function buildCandidate({
         catalogItems: catalog.items,
         roomId: room.id,
         houseId,
+        roomIndex,
         count: settings.creatureCount,
-        random,
     }).map((catalogItem, index) => {
         return {
             id: picks.length + index,
@@ -781,6 +783,7 @@ export function generateLevel({
             catalog,
             room,
             houseId: house.id,
+            roomIndex,
             settings,
             random,
         });

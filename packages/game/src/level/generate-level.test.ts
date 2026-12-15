@@ -77,6 +77,33 @@ const testCatalog: Catalog = {
     }),
 };
 
+const creatureCatalog: Catalog = {
+    ...testCatalog,
+    /** Without a surface, a creature lands on top of another. */
+    rooms: testCatalog.rooms.map((room) => {
+        return {
+            ...room,
+            surfaces: [],
+        };
+    }),
+    items: [
+        ...testCatalog.items,
+        ...createArray(5, (index) => {
+            return {
+                id: `garden/creature-${index}`,
+                name: `Creature ${index}`,
+                size: ItemSize.Large,
+                tags: [
+                    BucketTag.Bird,
+                    'living-creature',
+                ],
+                aspect: 1,
+                mask: createArray(32, () => -1),
+            };
+        }),
+    ],
+};
+
 function playIntendedOrder(level: Level) {
     return level.intendedOrder.reduce((playState, itemId) => {
         const result = tapItem({
@@ -131,33 +158,8 @@ describe(generateLevel.name, () => {
 
     it('hides loose creatures that the winning order collects without using a bucket', () => {
         const level = generateLevel({
-            catalog: {
-                ...testCatalog,
-                /** Without a surface, a creature lands on top of another. */
-                rooms: testCatalog.rooms.map((room) => {
-                    return {
-                        ...room,
-                        surfaces: [],
-                    };
-                }),
-                items: [
-                    ...testCatalog.items,
-                    ...createArray(5, (index) => {
-                        return {
-                            id: `garden/creature-${index}`,
-                            name: `Creature ${index}`,
-                            size: ItemSize.Large,
-                            tags: [
-                                BucketTag.Bird,
-                                'living-creature',
-                            ],
-                            aspect: 1,
-                            mask: createArray(32, () => -1),
-                        };
-                    }),
-                ],
-            },
-            houseIndex: 1,
+            catalog: creatureCatalog,
+            houseIndex: 3,
             roomIndex: 0,
         });
         const creatures = level.items.filter(isCreatureItem);
@@ -173,6 +175,38 @@ describe(generateLevel.name, () => {
         const end = playIntendedOrder(level);
         assert.strictEquals(end.status, PlayStatus.Won);
         assert.isTrue(creatures.every((creature) => end.moves.includes(creature.id)));
+    });
+
+    it("deals a house's creatures differently to each of its rooms", () => {
+        const catalog = {
+            ...creatureCatalog,
+            houses: [
+                {
+                    id: 'house-0',
+                    name: 'House 0',
+                    roomIds: [
+                        'test/kitchen',
+                        'test/kitchen',
+                    ],
+                },
+            ],
+        };
+        const [
+            firstRoom,
+            secondRoom,
+        ] = createArray(2, (roomIndex) => {
+            return generateLevel({
+                catalog,
+                houseIndex: 0,
+                roomIndex,
+            })
+                .items.filter(isCreatureItem)
+                .map((creature) => creature.catalogItemId)
+                .toSorted();
+        });
+
+        assert.isLengthExactly(assertWrap.isDefined(firstRoom), 4);
+        assert.notDeepEquals(firstRoom, secondRoom);
     });
 
     it('builds the same level for the same room', () => {

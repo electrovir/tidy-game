@@ -1,6 +1,5 @@
 import {createArray, SeededRandom, shuffleArray, type SelectFrom} from '@augment-vir/common';
 import {type CatalogHouse, type CatalogItem, type CatalogRoom} from '../data/catalog.js';
-import {randomPick} from './random.js';
 import {getItemTheme, getRoomItemThemes} from './room-theme.js';
 
 /** The catalog tag on every living thing. Creatures are collected, never tidied into a bucket. */
@@ -15,20 +14,22 @@ export function isCreature(item: Readonly<SelectFrom<CatalogItem, {tags: true}>>
 
 /**
  * Picks the creatures hiding in a room, with repeats. They come from the few creatures that live in
- * the room's house. Empty when the house's item themes have no creatures.
+ * the room's house, dealt in turn from room to room so a house hides each of its creatures equally
+ * often. Empty when the house's item themes have no creatures.
  */
 export function selectRoomCreatures({
     catalogItems,
     roomId,
     houseId,
+    roomIndex,
     count,
-    random,
 }: Readonly<{
     catalogItems: ReadonlyArray<CatalogItem>;
     roomId: CatalogRoom['id'];
     houseId: CatalogHouse['id'];
+    /** The room's position in its house. */
+    roomIndex: number;
     count: number;
-    random: SeededRandom;
 }>) {
     const {houseThemes, otherHouseThemes} = getRoomItemThemes({
         roomId,
@@ -47,7 +48,7 @@ export function selectRoomCreatures({
         SeededRandom.fromSeed(houseId),
     ).slice(0, creaturesPerHouse);
 
-    return createArray(count, () => randomPick(random, houseCreatures)).filter(
-        (creature) => !!creature,
-    );
+    return createArray(count, (index) => {
+        return houseCreatures[(roomIndex * count + index) % houseCreatures.length];
+    }).filter((creature) => !!creature);
 }
