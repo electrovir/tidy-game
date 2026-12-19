@@ -16,6 +16,7 @@ import {existsSync} from 'node:fs';
 import {mkdir, open, readdir, readFile, stat, writeFile} from 'node:fs/promises';
 import {dirname, join} from 'node:path';
 import {promisify} from 'node:util';
+import {defineShape, enumShape, readJsonWithShape, tupleShape} from 'object-shape-tester';
 import {
     houseStyleIds,
     parseCatalog,
@@ -23,34 +24,42 @@ import {
     roomsPerHouse,
     type Catalog,
     type CatalogHouse,
-    type CatalogItem,
     type CatalogRoom,
 } from 'tidy-game';
 import {itemsSourceDir, outputDir, roomsSourceDir} from './file-paths.ts';
+import {parseItemManifest} from './item-manifest.ts';
 
 const execFileAsync = promisify(execFile);
 
 /** Item masks are this many pixels square, so each row fits in one 32-bit number. */
 const maskSize = 32;
 
-type ManifestEntry = {
-    id: string;
-    name: string;
-    size: CatalogItem['size'];
-    material: string;
-    tags?: string[] | undefined;
-};
+enum SurfaceKind {
+    Horizontal = 'horizontal',
+    Vertical = 'vertical',
+}
 
-type RoomSource = {
-    surfaces: {
-        name: string;
-        kind: 'horizontal' | 'vertical';
-        polygon: [
-            number,
-            number,
-        ][];
-    }[];
-};
+const roomSourceShape = defineShape({
+    surfaces: [
+        {
+            name: '',
+            kind: enumShape(SurfaceKind),
+            polygon: [
+                tupleShape(0, 0),
+            ],
+        },
+    ],
+});
+
+const houseSourceShape = defineShape({
+    levels: [
+        {
+            id: '',
+            name: '',
+            rooms: [''],
+        },
+    ],
+});
 
 async function isStale({
     sourcePath,
@@ -152,9 +161,10 @@ async function buildItems() {
         .map((entry) => entry.name);
 
     const themeItems = await awaitedBlockingMap(themes, async (theme) => {
-        const manifest: ManifestEntry[] = JSON.parse(
-            await readFile(join(itemsSourceDir, theme, 'manifest.json'), 'utf8'),
-        );
+        const manifest = parseItemManifest({
+            theme,
+            json: await readFile(join(itemsSourceDir, theme, 'manifest.json'), 'utf8'),
+        });
         const usable = manifest.filter((entry) => {
             return entry.tags?.length && existsSync(join(itemsSourceDir, theme, `${entry.id}.png`));
         });
@@ -208,8 +218,9 @@ async function readMask(path: string) {
 }
 
 async function buildRooms() {
-    const houseSource: {levels: {id: string; name: string; rooms: string[]}[]} = JSON.parse(
-        await readFile(join(roomsSourceDir, 'levels.json'), 'utf8'),
+    const houseSource = await readJsonWithShape(
+        join(roomsSourceDir, 'levels.json'),
+        houseSourceShape,
     );
     const roomIds = removeDuplicates(houseSource.levels.flatMap((house) => house.rooms)).filter(
         (roomId) => {
@@ -226,13 +237,16 @@ async function buildRooms() {
                 `Room '${roomId}' is ${pixelSize.width}x${pixelSize.height} but every room must be ${roomImageSize.width}x${roomImageSize.height}.`,
             );
         }
-        const source: RoomSource = JSON.parse(
-            await readFile(join(roomsSourceDir, `${roomId}.json`), 'utf8'),
+        const source = await readJsonWithShape(
+            join(roomsSourceDir, `${roomId}.json`),
+            roomSourceShape,
+            {},
+            `Invalid room source for '${roomId}'.`,
         );
         return {
             id: roomId,
             surfaces: source.surfaces
-                .filter((surface) => surface.kind === 'horizontal')
+                .filter((surface) => surface.kind === SurfaceKind.Horizontal)
                 .map((surface) => {
                     return {
                         name: surface.name,

@@ -5,11 +5,16 @@
     "scripts": {
         "build:assets": "tsx src/build-assets.script.ts",
         "compile": "virmator compile",
-        "test": "exit 0;",
-        "test:update": "exit 0;"
+        "test": "virmator test node",
+        "test:update": "npm test update"
     },
     "dependencies": {
         "@augment-vir/common": "^32.8.1",
+        "object-shape-tester": "^6.15.3",
         "tidy-game": "*"
+    },
+    "devDependencies": {
+        "@augment-vir/assert": "^32.8.1",
+        "@augment-vir/test": "^32.8.1"
     }
 }

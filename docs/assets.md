@@ -21,6 +21,8 @@ Lines marked _(guessed)_ were proposed by the agent and accepted without changes
 
 ## Item art
 
+Follow the [item tagging guide](item-tagging.md) when adding or reviewing a manifest.
+
 -   Items, containers, and rooms are 2D illustrations made with AI image generation. Each one is generated from a shared style prompt and reference sheet, then checked by hand, with a consistency pass over each room's full set.
 -   The original artwork is in `art/items` and `art/rooms`. `npm run build` and `npm start` convert it into the catalog and WebPs the game loads, which are not committed. Both need `cwebp` and `dwebp` installed.
 

@@ -52,6 +52,9 @@ export type CatalogItem = Catalog['items'][number];
 export type CatalogRoom = Catalog['rooms'][number];
 export type CatalogHouse = Catalog['houses'][number];
 
+/** The catalog tag on every living thing. Creatures are collected, never tidied into a bucket. */
+export const creatureTag = 'living-creature';
+
 /** Every room background is this size, in pixels. */
 export const roomImageSize = {
     width: 1536,

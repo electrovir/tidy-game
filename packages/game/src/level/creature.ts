@@ -1,9 +1,11 @@
 import {createArray, SeededRandom, shuffleArray, type SelectFrom} from '@augment-vir/common';
-import {type CatalogHouse, type CatalogItem, type CatalogRoom} from '../data/catalog.js';
+import {
+    creatureTag,
+    type CatalogHouse,
+    type CatalogItem,
+    type CatalogRoom,
+} from '../data/catalog.js';
 import {getItemTheme, getRoomItemThemes} from './room-theme.js';
-
-/** The catalog tag on every living thing. Creatures are collected, never tidied into a bucket. */
-const creatureTag = 'living-creature';
 
 /** How many different creatures live in one house, so the same few keep turning up in its rooms. */
 const creaturesPerHouse = 3;
