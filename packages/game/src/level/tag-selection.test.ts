@@ -3,6 +3,7 @@ import {createArray, SeededRandom} from '@augment-vir/common';
 import {describe, it} from '@augment-vir/test';
 import {ItemSize, type CatalogItem} from '../data/catalog.js';
 import {BucketTag} from './bucket-tag.js';
+import {ItemTheme} from './room-theme.js';
 import {selectTagsAndItems} from './tag-selection.js';
 
 function createItems({
@@ -46,6 +47,56 @@ const fantasyItems = [
 });
 
 describe(selectTagsAndItems.name, () => {
+    it('mixes kitchen and space items in the Odyssey galley without pairing drones and satellites', () => {
+        const galley = {
+            catalogItems: [
+                ...createItems({
+                    theme: ItemTheme.Scifi,
+                    tag: BucketTag.Drone,
+                    count: 3,
+                }),
+                ...createItems({
+                    theme: ItemTheme.Scifi,
+                    tag: BucketTag.Satellite,
+                    count: 3,
+                }),
+                ...createItems({
+                    theme: ItemTheme.Kitchen,
+                    tag: BucketTag.Fruit,
+                    count: 3,
+                }),
+            ],
+            roomId: 'scifi/spaceship-galley',
+            houseId: 'odyssey',
+        };
+        const picked = selectTagsAndItems({
+            ...galley,
+            itemCountPerTag: [
+                3,
+                3,
+            ],
+            random: SeededRandom.fromSeed('galley'),
+        });
+        assert.deepEquals(
+            picked?.map(({tag}) => tag),
+            [
+                BucketTag.Drone,
+                BucketTag.Fruit,
+            ],
+        );
+        assert.isUndefined(
+            selectTagsAndItems({
+                ...galley,
+                itemCountPerTag: [
+                    3,
+                    3,
+                    3,
+                ],
+                random: SeededRandom.fromSeed('galley'),
+            }),
+        );
+    });
+
     it('mixes house style tags with room tags and gives every item exactly its tag', () => {
         const picked = selectTagsAndItems({
             catalogItems: [

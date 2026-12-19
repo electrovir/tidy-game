@@ -93,6 +93,9 @@ const roomKindKeywords: Record<Exclude<RoomKind, RoomKind.Living>, ReadonlyArray
         'calligraphy',
         'workroom',
         'workshop',
+        'craft',
+        'clock-room',
+        'sleigh-bay',
         'repair',
         'dispatch',
         'navigation',
@@ -109,6 +112,7 @@ const roomKindKeywords: Record<Exclude<RoomKind, RoomKind.Living>, ReadonlyArray
         'balcony',
         'loggia',
         'shed',
+        'stable',
         'kiln',
         'solarium',
         'summer',
@@ -163,7 +167,11 @@ const houseStyleThemes: Record<HouseStyle, ReadonlyArray<ItemTheme>> = {
     [HouseStyle.Scifi]: [ItemTheme.Scifi],
 };
 
-const houseStyleIds: Record<Exclude<HouseStyle, HouseStyle.Everyday>, ReadonlyArray<string>> = {
+// cspell:words kingsroad gravewood
+export const houseStyleIds: Record<
+    Exclude<HouseStyle, HouseStyle.Everyday>,
+    ReadonlyArray<string>
+> = {
     [HouseStyle.Fantasy]: [
         'highcastle',
         'ravenhurst',
@@ -171,22 +179,26 @@ const houseStyleIds: Record<Exclude<HouseStyle, HouseStyle.Everyday>, ReadonlyAr
         'astral-spire',
         'verdigris',
         'wayside',
+        'kingsroad',
     ],
     [HouseStyle.Halloween]: [
         'bellweather',
         'undercroft',
         'moonrise',
+        'gravewood',
     ],
     [HouseStyle.Holiday]: [
         'sugarplum',
         'snowfall',
         'north-pole',
+        'tinsel',
     ],
     [HouseStyle.Scifi]: [
         'andromeda',
         'redshift',
         'europa',
         'nautilus',
+        'odyssey',
     ],
 };
 
