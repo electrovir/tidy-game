@@ -1,0 +1,700 @@
+{
+  "surfaces": [
+    {
+      "name": "floor",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          0,
+          749
+        ],
+        [
+          134,
+          797
+        ],
+        [
+          454,
+          650
+        ],
+        [
+          547,
+          675
+        ],
+        [
+          717,
+          586
+        ],
+        [
+          909,
+          675
+        ],
+        [
+          998,
+          650
+        ],
+        [
+          1379,
+          816
+        ],
+        [
+          1533,
+          749
+        ],
+        [
+          1533,
+          1021
+        ],
+        [
+          0,
+          1021
+        ]
+      ]
+    },
+    {
+      "name": "desk",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          480,
+          528
+        ],
+        [
+          710,
+          422
+        ],
+        [
+          733,
+          422
+        ],
+        [
+          963,
+          531
+        ],
+        [
+          909,
+          557
+        ],
+        [
+          717,
+          474
+        ],
+        [
+          541,
+          557
+        ]
+      ]
+    },
+    {
+      "name": "catwalk",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          166,
+          531
+        ],
+        [
+          246,
+          496
+        ],
+        [
+          246,
+          560
+        ]
+      ]
+    },
+    {
+      "name": "left walkway",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          272,
+          483
+        ],
+        [
+          333,
+          458
+        ],
+        [
+          333,
+          483
+        ],
+        [
+          272,
+          509
+        ]
+      ]
+    },
+    {
+      "name": "left middle walkway",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          362,
+          445
+        ],
+        [
+          422,
+          416
+        ],
+        [
+          422,
+          445
+        ],
+        [
+          362,
+          470
+        ]
+      ]
+    },
+    {
+      "name": "upper catwalk",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          451,
+          426
+        ],
+        [
+          509,
+          400
+        ],
+        [
+          509,
+          422
+        ],
+        [
+          451,
+          448
+        ]
+      ]
+    },
+    {
+      "name": "left upper walkway",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          538,
+          381
+        ],
+        [
+          598,
+          352
+        ],
+        [
+          598,
+          381
+        ],
+        [
+          538,
+          406
+        ]
+      ]
+    },
+    {
+      "name": "corner catwalk",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          630,
+          346
+        ],
+        [
+          694,
+          317
+        ],
+        [
+          694,
+          339
+        ],
+        [
+          630,
+          368
+        ]
+      ]
+    },
+    {
+      "name": "right catwalk",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          730,
+          320
+        ],
+        [
+          790,
+          349
+        ],
+        [
+          790,
+          368
+        ],
+        [
+          730,
+          339
+        ]
+      ]
+    },
+    {
+      "name": "right upper walkway",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          819,
+          355
+        ],
+        [
+          880,
+          381
+        ],
+        [
+          880,
+          410
+        ],
+        [
+          819,
+          384
+        ]
+      ]
+    },
+    {
+      "name": "right middle walkway",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          912,
+          397
+        ],
+        [
+          970,
+          422
+        ],
+        [
+          970,
+          451
+        ],
+        [
+          912,
+          426
+        ]
+      ]
+    },
+    {
+      "name": "right walkway",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          1005,
+          438
+        ],
+        [
+          1062,
+          464
+        ],
+        [
+          1062,
+          493
+        ],
+        [
+          1005,
+          467
+        ]
+      ]
+    },
+    {
+      "name": "lower walkway",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          1094,
+          477
+        ],
+        [
+          1158,
+          506
+        ],
+        [
+          1158,
+          534
+        ],
+        [
+          1094,
+          506
+        ]
+      ]
+    },
+    {
+      "name": "bottom walkway",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          1190,
+          518
+        ],
+        [
+          1245,
+          544
+        ],
+        [
+          1245,
+          576
+        ],
+        [
+          1190,
+          550
+        ]
+      ]
+    },
+    {
+      "name": "clock landing",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          1280,
+          512
+        ],
+        [
+          1376,
+          557
+        ],
+        [
+          1283,
+          598
+        ]
+      ]
+    },
+    {
+      "name": "left sill",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          157,
+          448
+        ],
+        [
+          330,
+          368
+        ],
+        [
+          349,
+          378
+        ],
+        [
+          173,
+          458
+        ]
+      ]
+    },
+    {
+      "name": "right sill",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          1190,
+          374
+        ],
+        [
+          1210,
+          368
+        ],
+        [
+          1382,
+          448
+        ],
+        [
+          1366,
+          458
+        ]
+      ]
+    },
+    {
+      "name": "left top step",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          141,
+          563
+        ],
+        [
+          157,
+          541
+        ],
+        [
+          240,
+          579
+        ],
+        [
+          227,
+          598
+        ]
+      ]
+    },
+    {
+      "name": "left second step",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          118,
+          592
+        ],
+        [
+          134,
+          573
+        ],
+        [
+          221,
+          611
+        ],
+        [
+          205,
+          630
+        ]
+      ]
+    },
+    {
+      "name": "left third step",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          99,
+          621
+        ],
+        [
+          115,
+          602
+        ],
+        [
+          198,
+          640
+        ],
+        [
+          186,
+          662
+        ]
+      ]
+    },
+    {
+      "name": "left fourth step",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          77,
+          653
+        ],
+        [
+          93,
+          634
+        ],
+        [
+          176,
+          672
+        ],
+        [
+          163,
+          691
+        ]
+      ]
+    },
+    {
+      "name": "left fifth step",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          54,
+          682
+        ],
+        [
+          70,
+          662
+        ],
+        [
+          154,
+          701
+        ],
+        [
+          141,
+          723
+        ]
+      ]
+    },
+    {
+      "name": "left bottom step",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          35,
+          710
+        ],
+        [
+          51,
+          694
+        ],
+        [
+          134,
+          733
+        ],
+        [
+          122,
+          752
+        ]
+      ]
+    },
+    {
+      "name": "right top step",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          1293,
+          614
+        ],
+        [
+          1386,
+          573
+        ],
+        [
+          1398,
+          589
+        ],
+        [
+          1306,
+          630
+        ]
+      ]
+    },
+    {
+      "name": "right second step",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          1312,
+          643
+        ],
+        [
+          1405,
+          602
+        ],
+        [
+          1418,
+          618
+        ],
+        [
+          1325,
+          659
+        ]
+      ]
+    },
+    {
+      "name": "right third step",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          1331,
+          672
+        ],
+        [
+          1424,
+          630
+        ],
+        [
+          1437,
+          646
+        ],
+        [
+          1344,
+          688
+        ]
+      ]
+    },
+    {
+      "name": "right fourth step",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          1350,
+          701
+        ],
+        [
+          1443,
+          659
+        ],
+        [
+          1456,
+          675
+        ],
+        [
+          1363,
+          717
+        ]
+      ]
+    },
+    {
+      "name": "right fifth step",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          1370,
+          730
+        ],
+        [
+          1462,
+          688
+        ],
+        [
+          1475,
+          704
+        ],
+        [
+          1382,
+          746
+        ]
+      ]
+    },
+    {
+      "name": "right bottom step",
+      "kind": "horizontal",
+      "polygon": [
+        [
+          1389,
+          758
+        ],
+        [
+          1482,
+          717
+        ],
+        [
+          1494,
+          733
+        ],
+        [
+          1402,
+          774
+        ]
+      ]
+    },
+    {
+      "name": "left wall",
+      "kind": "vertical",
+      "polygon": [
+        [
+          6,
+          38
+        ],
+        [
+          336,
+          38
+        ],
+        [
+          141,
+          134
+        ],
+        [
+          80,
+          224
+        ],
+        [
+          6,
+          256
+        ]
+      ]
+    }
+  ]
+}

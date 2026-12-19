@@ -1,21 +1,24 @@
 /**
- * Converts the item cutouts and room backgrounds in `.not-committed/` into webp files and one
- * catalog JSON under `www-static/generated/`. Items without tags are skipped because levels pair
- * items to buckets by tag. Re-running only converts images whose output is missing or stale.
+ * Converts the item cutouts and room backgrounds in `art/` into webp files and one catalog JSON
+ * under `www-static/generated/`. Items without tags are skipped because levels pair items to
+ * buckets by tag. Re-running only converts images whose output is missing or stale.
  */
 import {
     awaitedBlockingMap,
     chunkArray,
     createArray,
+    getObjectTypedValues,
     log,
     removeDuplicates,
 } from '@augment-vir/common';
 import {execFile} from 'node:child_process';
 import {existsSync} from 'node:fs';
-import {mkdir, readdir, readFile, stat, writeFile} from 'node:fs/promises';
+import {mkdir, open, readdir, readFile, stat, writeFile} from 'node:fs/promises';
 import {dirname, join} from 'node:path';
 import {promisify} from 'node:util';
 import {
+    houseStyleIds,
+    parseCatalog,
     roomImageSize,
     roomsPerHouse,
     type Catalog,
@@ -123,7 +126,16 @@ async function mapInBatches<Value, Result>(
 }
 
 async function readPngSize(path: string) {
-    const header = await readFile(path).then((buffer) => buffer.subarray(16, 24));
+    const header = Buffer.alloc(8);
+    const file = await open(path, 'r');
+    try {
+        const {bytesRead} = await file.read(header, 0, header.length, 16);
+        if (bytesRead !== header.length) {
+            throw new Error(`Incomplete PNG header in '${path}'.`);
+        }
+    } finally {
+        await file.close();
+    }
     return {
         width: header.readUInt32BE(0),
         height: header.readUInt32BE(4),
@@ -139,32 +151,24 @@ async function buildItems() {
         .filter((entry) => entry.isDirectory())
         .map((entry) => entry.name);
 
-    const themeItems = await Promise.all(
-        themes.map(async (theme) => {
-            const manifest: ManifestEntry[] = JSON.parse(
-                await readFile(join(itemsSourceDir, theme, 'manifest.json'), 'utf8'),
-            );
-            const usable = manifest.filter((entry) => {
-                return (
-                    entry.tags?.length && existsSync(join(itemsSourceDir, theme, `${entry.id}.png`))
-                );
-            });
-            return Promise.all(
-                usable.map(async (entry) => {
-                    const pixelSize = await readPngSize(
-                        join(itemsSourceDir, theme, `${entry.id}.png`),
-                    );
-                    return {
-                        id: `${theme}/${entry.id}`,
-                        name: entry.name,
-                        size: entry.size,
-                        tags: entry.tags || [],
-                        aspect: pixelSize.width / pixelSize.height,
-                    };
-                }),
-            );
-        }),
-    );
+    const themeItems = await awaitedBlockingMap(themes, async (theme) => {
+        const manifest: ManifestEntry[] = JSON.parse(
+            await readFile(join(itemsSourceDir, theme, 'manifest.json'), 'utf8'),
+        );
+        const usable = manifest.filter((entry) => {
+            return entry.tags?.length && existsSync(join(itemsSourceDir, theme, `${entry.id}.png`));
+        });
+        return mapInBatches(usable, async (entry) => {
+            const pixelSize = await readPngSize(join(itemsSourceDir, theme, `${entry.id}.png`));
+            return {
+                id: `${theme}/${entry.id}`,
+                name: entry.name,
+                size: entry.size,
+                tags: entry.tags || [],
+                aspect: pixelSize.width / pixelSize.height,
+            };
+        });
+    });
     return themeItems.flat();
 }
 
@@ -215,33 +219,28 @@ async function buildRooms() {
             );
         },
     );
-    const rooms = await Promise.all(
-        roomIds.map(async (roomId): Promise<CatalogRoom> => {
-            const pixelSize = await readPngSize(join(roomsSourceDir, `${roomId}.png`));
-            if (
-                pixelSize.width !== roomImageSize.width ||
-                pixelSize.height !== roomImageSize.height
-            ) {
-                throw new Error(
-                    `Room '${roomId}' is ${pixelSize.width}x${pixelSize.height} but every room must be ${roomImageSize.width}x${roomImageSize.height}.`,
-                );
-            }
-            const source: RoomSource = JSON.parse(
-                await readFile(join(roomsSourceDir, `${roomId}.json`), 'utf8'),
+    const rooms = await mapInBatches(roomIds, async (roomId): Promise<CatalogRoom> => {
+        const pixelSize = await readPngSize(join(roomsSourceDir, `${roomId}.png`));
+        if (pixelSize.width !== roomImageSize.width || pixelSize.height !== roomImageSize.height) {
+            throw new Error(
+                `Room '${roomId}' is ${pixelSize.width}x${pixelSize.height} but every room must be ${roomImageSize.width}x${roomImageSize.height}.`,
             );
-            return {
-                id: roomId,
-                surfaces: source.surfaces
-                    .filter((surface) => surface.kind === 'horizontal')
-                    .map((surface) => {
-                        return {
-                            name: surface.name,
-                            polygon: surface.polygon,
-                        };
-                    }),
-            };
-        }),
-    );
+        }
+        const source: RoomSource = JSON.parse(
+            await readFile(join(roomsSourceDir, `${roomId}.json`), 'utf8'),
+        );
+        return {
+            id: roomId,
+            surfaces: source.surfaces
+                .filter((surface) => surface.kind === 'horizontal')
+                .map((surface) => {
+                    return {
+                        name: surface.name,
+                        polygon: surface.polygon,
+                    };
+                }),
+        };
+    });
     const houses = houseSource.levels
         .map((house): CatalogHouse => {
             return {
@@ -255,6 +254,15 @@ async function buildRooms() {
     if (wrongSizeHouse) {
         throw new Error(
             `House '${wrongSizeHouse.id}' has ${wrongSizeHouse.roomIds.length} rooms with art but every house needs ${roomsPerHouse}.`,
+        );
+    }
+
+    const missingHouse = getObjectTypedValues(houseStyleIds)
+        .flat()
+        .find((id) => !houses.some((house) => house.id === id));
+    if (missingHouse) {
+        throw new Error(
+            `Themed house '${missingHouse}' is missing from levels.json or has no room art.`,
         );
     }
 
@@ -321,11 +329,11 @@ try {
             mask: await readMask(join(outputDir, 'items', `${item.id}.webp`)),
         };
     });
-    const catalog: Catalog = {
+    const catalog = parseCatalog({
         items: maskedItems,
         rooms,
         houses,
-    };
+    } satisfies Catalog);
     await writeFile(join(outputDir, 'catalog.json'), JSON.stringify(catalog));
 
     log.success(

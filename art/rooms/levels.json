@@ -1,0 +1,592 @@
+{
+  "levels": [
+    {
+      "id": "highcastle",
+      "name": "Highcastle",
+      "rooms": [
+        "highcastle/kings-chamber",
+        "highcastle/royal-kitchen",
+        "highcastle/spa-bathroom",
+        "highcastle/living-room",
+        "highcastle/great-hall",
+        "highcastle/royal-library"
+      ]
+    },
+    {
+      "id": "bellweather",
+      "name": "Bellweather Manor",
+      "rooms": [
+        "halloween/haunted-foyer",
+        "bellweather/manor-kitchen",
+        "bellweather/phantom-bath",
+        "bellweather/haunted-suite",
+        "bellweather/living-room",
+        "bellweather/night-study"
+      ]
+    },
+    {
+      "id": "ravenhurst",
+      "name": "Ravenhurst",
+      "rooms": [
+        "ravenhurst/tracery-study",
+        "ravenhurst/cloister-kitchen",
+        "ravenhurst/cloister-bath",
+        "ravenhurst/chapel-suite",
+        "ravenhurst/front-hallway",
+        "ravenhurst/living-room"
+      ]
+    },
+    {
+      "id": "briar-hollow",
+      "name": "Briar Hollow",
+      "rooms": [
+        "briar-hollow/forest-kitchen",
+        "briar-hollow/attic-bedroom",
+        "briar-hollow/spring-grotto",
+        "briar-hollow/front-hallway",
+        "briar-hollow/coven-study",
+        "briar-hollow/greenhouse"
+      ]
+    },
+    {
+      "id": "sugarplum",
+      "name": "Sugarplum Cottage",
+      "rooms": [
+        "sugarplum/biscuit-kitchen",
+        "sugarplum/cookie-bedroom",
+        "sugarplum/family-bathroom",
+        "sugarplum/front-hallway",
+        "sugarplum/cookie-parlor",
+        "sugarplum/icing-studio"
+      ]
+    },
+    {
+      "id": "andromeda",
+      "name": "Andromeda",
+      "rooms": [
+        "scifi/bridge",
+        "andromeda/orbit-galley",
+        "andromeda/crew-quarters",
+        "andromeda/spa-bathroom",
+        "andromeda/open-plan-office",
+        "andromeda/navigation-dome"
+      ]
+    },
+    {
+      "id": "undercroft",
+      "name": "The Undercroft",
+      "rooms": [
+        "halloween/crypt-cellar",
+        "undercroft/cellar-kitchen",
+        "undercroft/vault-bedroom",
+        "undercroft/cistern",
+        "undercroft/vault-study",
+        "undercroft/vault-tavern"
+      ]
+    },
+    {
+      "id": "moonrise",
+      "name": "Moonrise House",
+      "rooms": [
+        "halloween/haunted-attic",
+        "moonrise/midnight-kitchen",
+        "moonrise/moon-bed",
+        "moonrise/retro-tiled-bathroom",
+        "moonrise/manor-stairs",
+        "moonrise/living-room"
+      ]
+    },
+    {
+      "id": "verdigris",
+      "name": "Verdigris Hall",
+      "rooms": [
+        "verdigris/engine-lab",
+        "verdigris/steam-kitchen",
+        "verdigris/teen-bedroom",
+        "verdigris/spa-bathroom",
+        "verdigris/front-hallway",
+        "verdigris/clockwork-study"
+      ]
+    },
+    {
+      "id": "astral-spire",
+      "name": "Astral Spire",
+      "rooms": [
+        "astral-spire/astral-study",
+        "astral-spire/stellar-kitchen",
+        "astral-spire/star-bed",
+        "astral-spire/retro-tiled-bathroom",
+        "astral-spire/star-stairs",
+        "astral-spire/greenhouse"
+      ]
+    },
+    {
+      "id": "wayside",
+      "name": "Wayside Inn",
+      "rooms": [
+        "wayside/village-tavern",
+        "wayside/inn-kitchen",
+        "wayside/attic-bedroom",
+        "wayside/retro-tiled-bathroom",
+        "wayside/front-hallway",
+        "wayside/records-room"
+      ]
+    },
+    {
+      "id": "snowfall",
+      "name": "Snowfall Lodge",
+      "rooms": [
+        "holiday/holiday-living-room",
+        "snowfall/nordic-kitchen",
+        "snowfall/ski-bunk",
+        "snowfall/family-bathroom",
+        "snowfall/mudroom",
+        "snowfall/alpine-studio"
+      ]
+    },
+    {
+      "id": "north-pole",
+      "name": "North Pole House",
+      "rooms": [
+        "north-pole/toy-workshop",
+        "north-pole/pastry-kitchen",
+        "north-pole/elf-bedroom",
+        "north-pole/retro-tiled-bathroom",
+        "north-pole/dispatch-hall",
+        "north-pole/pine-stairs"
+      ]
+    },
+    {
+      "id": "redshift",
+      "name": "Redshift",
+      "rooms": [
+        "scifi/crew-quarters",
+        "redshift/flight-galley",
+        "redshift/decontamination",
+        "redshift/bridge",
+        "redshift/repair-bay",
+        "redshift/mess-hall"
+      ]
+    },
+    {
+      "id": "europa",
+      "name": "Europa Station",
+      "rooms": [
+        "scifi/research-lab",
+        "europa/station-kitchen",
+        "europa/cryo-suite",
+        "europa/spa-bathroom",
+        "europa/open-plan-office",
+        "europa/living-room"
+      ]
+    },
+    {
+      "id": "nautilus",
+      "name": "Nautilus",
+      "rooms": [
+        "nautilus/ocean-galley",
+        "nautilus/royal-suite",
+        "nautilus/family-bathroom",
+        "nautilus/game-room-den",
+        "nautilus/front-hallway",
+        "nautilus/home-office"
+      ]
+    },
+    {
+      "id": "applewood",
+      "name": "Applewood Cottage",
+      "rooms": [
+        "kitchen/cottage-kitchen",
+        "applewood/attic-bedroom",
+        "applewood/retro-tiled-bathroom",
+        "applewood/living-room",
+        "applewood/garden-shed",
+        "applewood/orchard-porch"
+      ]
+    },
+    {
+      "id": "meadowbank",
+      "name": "Meadowbank Farm",
+      "rooms": [
+        "meadowbank/farm-kitchen",
+        "meadowbank/hayloft-bedroom",
+        "meadowbank/family-bathroom",
+        "meadowbank/mudroom",
+        "meadowbank/breakfast-hall",
+        "meadowbank/greenhouse"
+      ]
+    },
+    {
+      "id": "skyline",
+      "name": "Skyline Apartment",
+      "rooms": [
+        "skyline/highrise-kitchen",
+        "skyline/teen-bedroom",
+        "skyline/spa-bathroom",
+        "skyline/living-room",
+        "skyline/skyline-salon",
+        "skyline/backyard-patio"
+      ]
+    },
+    {
+      "id": "route-nine",
+      "name": "Route Nine",
+      "rooms": [
+        "route-nine/soda-kitchen",
+        "route-nine/roadside-bedroom",
+        "route-nine/retro-tiled-bathroom",
+        "route-nine/game-room-den",
+        "route-nine/pit-stop",
+        "route-nine/front-hallway"
+      ]
+    },
+    {
+      "id": "petal-flat",
+      "name": "Petal Flat",
+      "rooms": [
+        "kitchen/tiny-studio-kitchenette",
+        "petal-flat/sleeping-nook",
+        "petal-flat/family-bathroom",
+        "petal-flat/sewing-corner",
+        "petal-flat/living-room",
+        "petal-flat/backyard-patio"
+      ]
+    },
+    {
+      "id": "bluebell",
+      "name": "Bluebell House",
+      "rooms": [
+        "bathroom/family-bathroom",
+        "bluebell/beach-kitchen",
+        "bluebell/shore-bedroom",
+        "bluebell/living-room",
+        "bluebell/lookout",
+        "bluebell/backyard-patio"
+      ]
+    },
+    {
+      "id": "harbour-loft",
+      "name": "Harbour Loft",
+      "rooms": [
+        "bathroom/laundry-room",
+        "harbour-loft/dock-kitchen",
+        "harbour-loft/teen-bedroom",
+        "harbour-loft/family-bathroom",
+        "harbour-loft/mudroom",
+        "harbour-loft/loft-studio"
+      ]
+    },
+    {
+      "id": "coral-court",
+      "name": "Coral Court",
+      "rooms": [
+        "bathroom/retro-tiled-bathroom",
+        "coral-court/deco-kitchen",
+        "coral-court/fan-suite",
+        "coral-court/front-hallway",
+        "coral-court/living-room",
+        "coral-court/greenhouse"
+      ]
+    },
+    {
+      "id": "onsen",
+      "name": "Mountain Retreat",
+      "rooms": [
+        "bathroom/spa-bathroom",
+        "onsen/tea-kitchen",
+        "onsen/tatami-suite",
+        "onsen/tea-room",
+        "onsen/rock-terrace",
+        "onsen/calligraphy-studio"
+      ]
+    },
+    {
+      "id": "blue-roof",
+      "name": "Blue Roof Chalet",
+      "rooms": [
+        "bedroom/attic-bedroom",
+        "blue-roof/chalet-kitchen",
+        "blue-roof/pine-sauna",
+        "blue-roof/ski-room",
+        "blue-roof/fireside",
+        "blue-roof/mountain-balcony"
+      ]
+    },
+    {
+      "id": "campus",
+      "name": "Campus House",
+      "rooms": [
+        "campus/student-suite",
+        "campus/common-kitchen",
+        "campus/shower-room",
+        "campus/college-reading-room",
+        "campus/student-lounge",
+        "campus/laundromat"
+      ]
+    },
+    {
+      "id": "kite-house",
+      "name": "Kite House",
+      "rooms": [
+        "kite-house/kite-bedroom",
+        "kite-house/breakfast-room",
+        "kite-house/splash-room",
+        "kite-house/art-room",
+        "kite-house/play-room",
+        "kite-house/tree-deck"
+      ]
+    },
+    {
+      "id": "rosewood",
+      "name": "Rosewood House",
+      "rooms": [
+        "rosewood/rose-bedroom",
+        "rosewood/townhouse-kitchen",
+        "rosewood/powder-room",
+        "rosewood/vestibule",
+        "rosewood/dressing-room",
+        "rosewood/drawing-room"
+      ]
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper Loft",
+      "rooms": [
+        "bedroom/teen-bedroom",
+        "juniper/loft-kitchen",
+        "juniper/wet-room",
+        "juniper/sewing-room",
+        "juniper/screening-room",
+        "juniper/clothes-hall"
+      ]
+    },
+    {
+      "id": "sun-court",
+      "name": "Sun Court",
+      "rooms": [
+        "garden/backyard-patio",
+        "sun-court/courtyard-kitchen",
+        "sun-court/pool-bedroom",
+        "sun-court/fountain-bath",
+        "sun-court/loggia",
+        "sun-court/roof-garden"
+      ]
+    },
+    {
+      "id": "motor-house",
+      "name": "Motor House",
+      "rooms": [
+        "motor-house/motor-garage",
+        "motor-house/canteen",
+        "motor-house/sleeper",
+        "motor-house/wash-station",
+        "motor-house/racing-room",
+        "motor-house/machine-office"
+      ]
+    },
+    {
+      "id": "glasshouse",
+      "name": "Glasshouse Villa",
+      "rooms": [
+        "garden/greenhouse",
+        "glasshouse/garden-kitchen",
+        "glasshouse/solarium-bedroom",
+        "glasshouse/rain-bath",
+        "glasshouse/glass-crossing",
+        "glasshouse/seed-study"
+      ]
+    },
+    {
+      "id": "cedar",
+      "name": "Cedar Cabin",
+      "rooms": [
+        "cedar/pine-view-shed",
+        "cedar/cabin-pantry",
+        "cedar/cedar-bedroom",
+        "cedar/barrel-sauna",
+        "cedar/trail-room",
+        "cedar/reading-loft"
+      ]
+    },
+    {
+      "id": "marigold",
+      "name": "Marigold House",
+      "rooms": [
+        "house/front-hallway",
+        "marigold/terracotta-kitchen",
+        "marigold/garden-bedroom",
+        "marigold/courtyard-bath",
+        "marigold/summer-room",
+        "marigold/patio-kiln"
+      ]
+    },
+    {
+      "id": "after-dark",
+      "name": "After Dark",
+      "rooms": [
+        "house/game-room-den",
+        "after-dark/night-kitchen",
+        "after-dark/neon-bedroom",
+        "after-dark/night-spa",
+        "after-dark/arcade",
+        "after-dark/dance-floor"
+      ]
+    },
+    {
+      "id": "peachtree",
+      "name": "Peachtree",
+      "rooms": [
+        "house/living-room",
+        "peachtree/walnut-kitchen",
+        "peachtree/ranch-bedroom",
+        "peachtree/peach-bath",
+        "peachtree/hi-fi-room",
+        "peachtree/carport"
+      ]
+    },
+    {
+      "id": "moorland",
+      "name": "Moorland Lodge",
+      "rooms": [
+        "house/mudroom",
+        "moorland/lodge-kitchen",
+        "moorland/moor-bedroom",
+        "moorland/moor-bath",
+        "moorland/great-room",
+        "moorland/boathouse"
+      ]
+    },
+    {
+      "id": "willow",
+      "name": "Willow Lane",
+      "rooms": [
+        "willow/willow-steps",
+        "willow/lane-kitchen",
+        "willow/lane-suite",
+        "willow/lane-bath",
+        "willow/morning-room",
+        "willow/garden-room"
+      ]
+    },
+    {
+      "id": "sorbet",
+      "name": "Sorbet Cottage",
+      "rooms": [
+        "sorbet/sculpture-studio",
+        "sorbet/candy-kitchen",
+        "sorbet/artists-bedroom",
+        "sorbet/mosaic-bath",
+        "sorbet/sun-studio",
+        "sorbet/sculpture-deck"
+      ]
+    },
+    {
+      "id": "fieldstone",
+      "name": "Fieldstone",
+      "rooms": [
+        "office/home-office",
+        "fieldstone/prairie-kitchen",
+        "fieldstone/prairie-bedroom",
+        "fieldstone/stream-bath",
+        "fieldstone/hearth-room",
+        "fieldstone/meadow-veranda"
+      ]
+    },
+    {
+      "id": "oxford",
+      "name": "Oxford House",
+      "rooms": [
+        "oxford/collegiate-study",
+        "oxford/college-kitchen",
+        "oxford/college-bedroom",
+        "oxford/college-bath",
+        "oxford/map-room",
+        "oxford/college-hall"
+      ]
+    },
+    {
+      "id": "midtown",
+      "name": "Midtown",
+      "rooms": [
+        "office/open-plan-office",
+        "midtown/city-kitchen",
+        "midtown/city-bedroom",
+        "midtown/city-bath",
+        "midtown/yoga-studio",
+        "midtown/sky-lobby"
+      ]
+    },
+    {
+      "id": "kingsroad",
+      "name": "Kingsroad Inn",
+      "rooms": [
+        "fantasy/tavern",
+        "fantasy/castle-bedchamber",
+        "wayside/inn-study",
+        "wayside/stable",
+        "fantasy/wizard-tower-study",
+        "verdigris/clock-room"
+      ]
+    },
+    {
+      "id": "gravewood",
+      "name": "Gravewood Abbey",
+      "rooms": [
+        "halloween/witchs-kitchen",
+        "halloween/haunted-attic",
+        "ravenhurst/abbey-library",
+        "halloween/haunted-library",
+        "bellweather/spectral-study",
+        "undercroft/tomb-library"
+      ]
+    },
+    {
+      "id": "tinsel",
+      "name": "Tinsel Lodge",
+      "rooms": [
+        "holiday/gingerbread-kitchen",
+        "bedroom/attic-bedroom",
+        "bathroom/retro-tiled-bathroom",
+        "holiday/holiday-living-room",
+        "holiday/santas-workshop",
+        "north-pole/sleigh-bay"
+      ]
+    },
+    {
+      "id": "maple",
+      "name": "Maple House",
+      "rooms": [
+        "kitchen/farmhouse-kitchen",
+        "bedroom/main-bedroom",
+        "office/library-study",
+        "house/staircase-landing",
+        "office/craft-room",
+        "garden/potting-shed"
+      ]
+    },
+    {
+      "id": "elm-court",
+      "name": "Elm Court",
+      "rooms": [
+        "kitchen/modern-apartment-kitchen",
+        "bedroom/dorm-bedroom",
+        "bedroom/kids-bedroom",
+        "campus/reading-room",
+        "garden/garage-workshop",
+        "glasshouse/garden-crossing"
+      ]
+    },
+    {
+      "id": "odyssey",
+      "name": "Odyssey",
+      "rooms": [
+        "scifi/spaceship-galley",
+        "scifi/crew-quarters",
+        "redshift/decontamination",
+        "scifi/research-lab",
+        "redshift/repair-bay",
+        "scifi/bridge"
+      ]
+    }
+  ]
+}

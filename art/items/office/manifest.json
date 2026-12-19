@@ -1,0 +1,953 @@
+[
+    {
+        "id": "wood-pencil",
+        "name": "Wood pencil",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "fountain-pen",
+        "name": "Fountain pen",
+        "size": "small",
+        "material": "metal",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "highlighter",
+        "name": "Highlighter",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "eraser",
+        "name": "Eraser",
+        "size": "small",
+        "material": "soft",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "pencil-sharpener",
+        "name": "Pencil sharpener",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "ruler",
+        "name": "Ruler",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "scissors",
+        "name": "Scissors",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "tape-dispenser",
+        "name": "Tape dispenser",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "glue-stick",
+        "name": "Glue stick",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "stapler",
+        "name": "Stapler",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "hole-punch",
+        "name": "Hole punch",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "binder-clip",
+        "name": "Binder clip",
+        "size": "small",
+        "material": "metal",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "paper-clip",
+        "name": "Paper clip",
+        "size": "small",
+        "material": "metal",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "pushpin",
+        "name": "Pushpin",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "rubber-band",
+        "name": "Rubber band",
+        "size": "small",
+        "material": "soft",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "spiral-notebook",
+        "name": "Spiral notebook",
+        "size": "medium",
+        "material": "paper",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "file-folder",
+        "name": "File folder",
+        "size": "medium",
+        "material": "paper",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "ring-binder",
+        "name": "Ring binder",
+        "size": "large",
+        "material": "paper",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "clipboard",
+        "name": "Clipboard",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "sticky-notes",
+        "name": "Sticky notes",
+        "size": "small",
+        "material": "paper",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "envelope",
+        "name": "Envelope",
+        "size": "small",
+        "material": "paper",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "business-card",
+        "name": "Business card",
+        "size": "small",
+        "material": "paper",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "desk-calendar",
+        "name": "Desk calendar",
+        "size": "medium",
+        "material": "paper",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "rolled-blueprint",
+        "name": "Rolled blueprint",
+        "size": "large",
+        "material": "paper",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "accordion-file",
+        "name": "Accordion file",
+        "size": "medium",
+        "material": "paper",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "legal-pad",
+        "name": "Legal pad",
+        "size": "medium",
+        "material": "paper",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "receipt-roll",
+        "name": "Receipt roll",
+        "size": "small",
+        "material": "paper",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "index-box",
+        "name": "Index box",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "document-tray",
+        "name": "Document tray",
+        "size": "large",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "archive-box",
+        "name": "Archive box",
+        "size": "large",
+        "material": "paper",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "laptop",
+        "name": "Laptop",
+        "size": "large",
+        "material": "metal",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "monitor",
+        "name": "Monitor",
+        "size": "large",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "keyboard",
+        "name": "Keyboard",
+        "size": "large",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "mouse",
+        "name": "Mouse",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "webcam",
+        "name": "Webcam",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "printer",
+        "name": "Printer",
+        "size": "large",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "scanner",
+        "name": "Scanner",
+        "size": "large",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "desktop-tower",
+        "name": "Desktop tower",
+        "size": "large",
+        "material": "metal",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "tablet",
+        "name": "Tablet",
+        "size": "medium",
+        "material": "glass",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "smartphone",
+        "name": "Smartphone",
+        "size": "small",
+        "material": "glass",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "headset",
+        "name": "Headset",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "desk-phone",
+        "name": "Desk phone",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "calculator",
+        "name": "Calculator",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "usb-drive",
+        "name": "Usb drive",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "external-drive",
+        "name": "External drive",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "hammer",
+        "name": "Hammer",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "flat-screwdriver",
+        "name": "Flat screwdriver",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "pliers",
+        "name": "Pliers",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "adjustable-wrench",
+        "name": "Adjustable wrench",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "tape-measure",
+        "name": "Tape measure",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "spirit-level",
+        "name": "Spirit level",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "hex-key",
+        "name": "Hex key",
+        "size": "small",
+        "material": "metal",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "cordless-drill",
+        "name": "Cordless drill",
+        "size": "large",
+        "material": "hard",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "wood-mallet",
+        "name": "Wood mallet",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "clamp",
+        "name": "Clamp",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "wire-cutters",
+        "name": "Wire cutters",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "paintbrush",
+        "name": "Paintbrush",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "putty-knife",
+        "name": "Putty knife",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "toolbox",
+        "name": "Toolbox",
+        "size": "large",
+        "material": "metal",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "socket-ratchet",
+        "name": "Socket ratchet",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "tool"
+        ]
+    },
+    {
+        "id": "desk-lamp",
+        "name": "Desk lamp",
+        "size": "large",
+        "material": "metal",
+        "tags": [
+            "furniture"
+        ]
+    },
+    {
+        "id": "swivel-chair",
+        "name": "Swivel chair",
+        "size": "large",
+        "material": "hard",
+        "tags": [
+            "furniture"
+        ]
+    },
+    {
+        "id": "floor-fan",
+        "name": "Floor fan",
+        "size": "large",
+        "material": "hard",
+        "tags": [
+            "appliance"
+        ]
+    },
+    {
+        "id": "wall-clock",
+        "name": "Wall clock",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "clock"
+        ]
+    },
+    {
+        "id": "coffee-mug",
+        "name": "Coffee mug",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "drinkware"
+        ]
+    },
+    {
+        "id": "water-bottle",
+        "name": "Water bottle",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "drinkware"
+        ]
+    },
+    {
+        "id": "lunchbox",
+        "name": "Lunchbox",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "bag"
+        ]
+    },
+    {
+        "id": "potted-succulent",
+        "name": "Potted succulent",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "potted"
+        ]
+    },
+    {
+        "id": "globe",
+        "name": "Globe",
+        "size": "large",
+        "material": "hard",
+        "tags": [
+            "decor",
+            "office-decor"
+        ]
+    },
+    {
+        "id": "photo-frame",
+        "name": "Photo frame",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "decor",
+            "office-decor"
+        ]
+    },
+    {
+        "id": "coat-hanger",
+        "name": "Coat hanger",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "decor",
+            "office-decor"
+        ]
+    },
+    {
+        "id": "wastebasket",
+        "name": "Wastebasket",
+        "size": "large",
+        "material": "metal",
+        "tags": [
+            "cleaning"
+        ]
+    },
+    {
+        "id": "briefcase",
+        "name": "Briefcase",
+        "size": "large",
+        "material": "soft",
+        "tags": [
+            "bag"
+        ]
+    },
+    {
+        "id": "seat-cushion",
+        "name": "Seat cushion",
+        "size": "large",
+        "material": "soft",
+        "tags": [
+            "cushion"
+        ]
+    },
+    {
+        "id": "bookend",
+        "name": "Bookend",
+        "size": "medium",
+        "material": "metal",
+        "tags": [
+            "book",
+            "office-decor"
+        ]
+    },
+    {
+        "id": "router",
+        "name": "Router",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "power-strip",
+        "name": "Power strip",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "coiled-charging-cable",
+        "name": "Coiled charging cable",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "wall-adapter",
+        "name": "Wall adapter",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "projector",
+        "name": "Projector",
+        "size": "large",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "conference-speaker",
+        "name": "Conference speaker",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "graphics-stylus",
+        "name": "Graphics stylus",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "microphone",
+        "name": "Microphone",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "shredder",
+        "name": "Shredder",
+        "size": "large",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "thermal-laminator",
+        "name": "Thermal laminator",
+        "size": "large",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "desk-bell",
+        "name": "Desk bell",
+        "size": "small",
+        "material": "metal",
+        "tags": [
+            "decor",
+            "office-decor"
+        ]
+    },
+    {
+        "id": "computer-disk",
+        "name": "Computer disk",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "battery",
+        "name": "Battery",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "sd-card",
+        "name": "Sd card",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "ethernet-plug",
+        "name": "Ethernet plug",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "electronics"
+        ]
+    },
+    {
+        "id": "rubber-stamp",
+        "name": "Rubber stamp",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "ink-pad",
+        "name": "Ink pad",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "correction-roller",
+        "name": "Correction roller",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "magnifier",
+        "name": "Magnifier",
+        "size": "medium",
+        "material": "glass",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "desk-organizer",
+        "name": "Desk organizer",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "pen-case",
+        "name": "Pen case",
+        "size": "medium",
+        "material": "soft",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "compass-tool",
+        "name": "Compass tool",
+        "size": "small",
+        "material": "metal",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "protractor",
+        "name": "Protractor",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "abacus",
+        "name": "Abacus",
+        "size": "medium",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "paperweight",
+        "name": "Paperweight",
+        "size": "small",
+        "material": "glass",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "stamp-sponge",
+        "name": "Stamp sponge",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "sticky-flags",
+        "name": "Sticky flags",
+        "size": "small",
+        "material": "paper",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "book-stack",
+        "name": "Book stack",
+        "size": "large",
+        "material": "paper",
+        "tags": [
+            "book",
+            "office-decor"
+        ]
+    },
+    {
+        "id": "bulldog-magnet",
+        "name": "Bulldog magnet",
+        "size": "small",
+        "material": "hard",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": "whiteboard-eraser",
+        "name": "Whiteboard eraser",
+        "size": "medium",
+        "material": "soft",
+        "tags": [
+            "stationery"
+        ]
+    }
+]

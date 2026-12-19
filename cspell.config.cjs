@@ -4,6 +4,7 @@ module.exports = {
     ...baseConfig,
     ignorePaths: [
         ...baseConfig.ignorePaths,
+        'art/**',
         'packages/game/www-static/generated/**',
     ],
     words: [

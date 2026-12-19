@@ -9,5 +9,6 @@ dist-*/
 dist/
 generated-config-*
 graphics/
+packages/game/www-static/generated/
 node_modules/
 tsconfig.tsbuildinfo

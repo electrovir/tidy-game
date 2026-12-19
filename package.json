@@ -21,7 +21,7 @@
         "packages/*"
     ],
     "scripts": {
-        "build": "npm run build --workspace tidy-game",
+        "build": "npm run build:assets && npm run build --workspace tidy-game",
         "build:assets": "npm run build:assets --workspace @evir/tidy-game-scripts",
         "compile": "virmator compile",
         "docs": "npm run docs --workspace tidy-game",
@@ -29,7 +29,7 @@
         "init": "nmlink",
         "lint": "virmator lint fix",
         "publish": "virmator publish npm run test:all",
-        "start": "npm start --workspace tidy-game",
+        "start": "npm run build:assets && npm start --workspace tidy-game",
         "test": "mono-vir for-each-async npm run test",
         "test:all": "npm run compile && runstorm --names tests,spelling,format,docs,deps,lint \"npm run test:coverage\" \"npm run test:spelling\" \"npm run test:format\" \"npm run test:docs\" \"npm run test:deps\" \"npm run test:lint\"",
         "test:coverage": "npm run test:coverage --workspace tidy-game",

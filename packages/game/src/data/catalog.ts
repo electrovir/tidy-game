@@ -105,7 +105,10 @@ export async function loadCatalog() {
             `Failed to load the asset catalog (${response.status}). Run \`npm run build:assets\` first.`,
         );
     }
-    const catalog: unknown = await response.json();
+    return parseCatalog(await response.json());
+}
+
+export function parseCatalog(catalog: unknown) {
     assertValidShape(catalog, catalogShape);
     return catalog;
 }

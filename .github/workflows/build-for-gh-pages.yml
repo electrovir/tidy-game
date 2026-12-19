@@ -21,7 +21,10 @@ jobs:
               with:
                   node-version-file: '.nvmrc'
             - name: build
+              # cspell:word webp
               run: |
+                  sudo apt-get update
+                  sudo apt-get install --yes webp
                   npm ci
                   npm run build
             - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0

@@ -22,7 +22,7 @@ Lines marked _(guessed)_ were proposed by the agent and accepted without changes
 ## Item art
 
 -   Items, containers, and rooms are 2D illustrations made with AI image generation. Each one is generated from a shared style prompt and reference sheet, then checked by hand, with a consistency pass over each room's full set.
--   Run `npm run build:assets` with `cwebp` and `dwebp` installed to rebuild the catalog and WebPs from the original artwork in `.not-committed/items` and `.not-committed/rooms`.
+-   The original artwork is in `art/items` and `art/rooms`. `npm run build` and `npm start` convert it into the catalog and WebPs the game loads, which are not committed. Both need `cwebp` and `dwebp` installed.
 
 ## Sound bible
 
