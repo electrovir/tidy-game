@@ -5,9 +5,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "watering",
-            "tool",
-            "green"
+            "tool"
         ]
     },
     {
@@ -16,9 +14,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -27,10 +23,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "cutlery",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -39,10 +32,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "red",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -51,9 +41,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "red"
+            "vehicle"
         ]
     },
     {
@@ -62,11 +50,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "leaf",
-            "plant",
-            "green"
+            "tool"
         ]
     },
     {
@@ -75,9 +59,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -86,9 +68,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -97,10 +77,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "green",
-            "gray"
+            "tool"
         ]
     },
     {
@@ -109,10 +86,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "protection",
-            "yellow",
-            "green"
+            "clothing"
         ]
     },
     {
@@ -121,9 +95,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "watering",
-            "irrigation",
-            "green"
+            "tool"
         ]
     },
     {
@@ -132,10 +104,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "watering",
-            "irrigation",
-            "yellow",
-            "teal"
+            "tool"
         ]
     },
     {
@@ -144,10 +113,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tool",
-            "gardening",
-            "green",
-            "brown"
+            "tool"
         ]
     },
     {
@@ -156,10 +122,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "plant",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -168,10 +131,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "orange",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -180,11 +140,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planting",
-            "container",
-            "orange",
-            "brown",
-            "potted"
+            "planter"
         ]
     },
     {
@@ -193,12 +149,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "planting",
-            "container",
-            "storage",
-            "brown",
-            "orange",
-            "potted"
+            "planter"
         ]
     },
     {
@@ -207,12 +158,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "planting",
-            "container",
-            "structure",
-            "orange",
-            "brown",
-            "potted"
+            "planter"
         ]
     },
     {
@@ -221,10 +167,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planting",
-            "container",
-            "brown",
-            "green",
+            "plant",
             "potted"
         ]
     },
@@ -234,10 +177,7 @@
         "size": "large",
         "material": "glass",
         "tags": [
-            "planting",
-            "container",
-            "brown",
-            "green",
+            "plant",
             "potted"
         ]
     },
@@ -247,11 +187,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "planting",
-            "container",
-            "gray",
-            "white",
-            "potted"
+            "planter"
         ]
     },
     {
@@ -260,10 +196,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "planting",
-            "container",
-            "storage",
-            "blue"
+            "storage"
         ]
     },
     {
@@ -272,10 +205,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "watering",
-            "tool",
-            "plant",
-            "green"
+            "tool"
         ]
     },
     {
@@ -284,9 +214,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "clothing",
-            "hat",
-            "yellow"
+            "headwear"
         ]
     },
     {
@@ -295,11 +223,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "storage",
-            "container",
-            "wood",
-            "orange",
-            "brown"
+            "storage"
         ]
     },
     {
@@ -308,9 +232,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "storage",
-            "container",
-            "green"
+            "storage"
         ]
     },
     {
@@ -319,10 +241,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "support",
-            "planting",
-            "orange",
-            "brown"
+            "gardening"
         ]
     },
     {
@@ -331,9 +250,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "gardening",
-            "supply",
-            "green"
+            "cushion"
         ]
     },
     {
@@ -342,10 +259,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "gardening",
-            "supply",
-            "cream",
-            "brown"
+            "gardening"
         ]
     },
     {
@@ -354,12 +268,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "gardening",
-            "supply",
-            "plant",
-            "wood",
-            "brown",
-            "orange"
+            "gardening"
         ]
     },
     {
@@ -369,9 +278,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "yellow",
-            "brown"
+            "flower"
         ]
     },
     {
@@ -381,9 +288,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "red",
-            "green"
+            "flower"
         ]
     },
     {
@@ -393,9 +298,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "green",
-            "red"
+            "flower"
         ]
     },
     {
@@ -405,9 +308,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "white",
-            "green"
+            "flower"
         ]
     },
     {
@@ -417,9 +318,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "yellow",
-            "green"
+            "flower"
         ]
     },
     {
@@ -429,9 +328,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "purple",
-            "green"
+            "flower"
         ]
     },
     {
@@ -441,9 +338,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "blue",
-            "green"
+            "flower"
         ]
     },
     {
@@ -453,8 +348,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "white"
+            "flower"
         ]
     },
     {
@@ -464,9 +358,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "pink",
-            "green"
+            "flower"
         ]
     },
     {
@@ -476,9 +368,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "red",
-            "green"
+            "flower"
         ]
     },
     {
@@ -488,9 +378,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "pink",
-            "green"
+            "flower"
         ]
     },
     {
@@ -500,9 +388,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "red",
-            "green"
+            "flower"
         ]
     },
     {
@@ -512,9 +398,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "orange",
-            "green"
+            "flower"
         ]
     },
     {
@@ -524,9 +408,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "purple",
-            "green"
+            "flower"
         ]
     },
     {
@@ -536,9 +418,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "blue",
-            "green"
+            "flower"
         ]
     },
     {
@@ -548,9 +428,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "potted",
-            "green",
-            "orange"
+            "potted"
         ]
     },
     {
@@ -560,10 +438,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "potted",
-            "tree",
-            "green",
-            "brown"
+            "potted"
         ]
     },
     {
@@ -573,8 +448,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "potted",
-            "green"
+            "potted"
         ]
     },
     {
@@ -584,9 +458,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "potted",
-            "green",
-            "orange"
+            "potted"
         ]
     },
     {
@@ -595,10 +467,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "green"
+            "plant"
         ]
     },
     {
@@ -607,10 +476,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "green"
+            "plant"
         ]
     },
     {
@@ -619,9 +485,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "green"
+            "plant"
         ]
     },
     {
@@ -630,10 +494,8 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "tree",
             "plant",
-            "green",
-            "brown"
+            "potted"
         ]
     },
     {
@@ -643,9 +505,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "pink",
-            "green"
+            "flower"
         ]
     },
     {
@@ -655,9 +515,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "potted",
-            "green",
-            "cream"
+            "potted"
         ]
     },
     {
@@ -667,9 +525,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "potted",
-            "green",
-            "orange"
+            "potted"
         ]
     },
     {
@@ -680,7 +536,7 @@
         "tags": [
             "plant",
             "potted",
-            "green"
+            "herb"
         ]
     },
     {
@@ -690,10 +546,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "potted",
-            "wood",
-            "green",
-            "cream"
+            "potted"
         ]
     },
     {
@@ -703,9 +556,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "potted",
-            "orange",
-            "green"
+            "potted"
         ]
     },
     {
@@ -715,9 +566,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "potted",
-            "green",
-            "cream"
+            "potted"
         ]
     },
     {
@@ -726,10 +575,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "nature",
-            "seed",
-            "orange",
-            "brown"
+            "seed"
         ]
     },
     {
@@ -738,11 +584,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "nature",
-            "seed",
-            "tree",
-            "brown",
-            "orange"
+            "plant"
         ]
     },
     {
@@ -751,10 +593,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "nature",
-            "seed",
-            "flower",
-            "gray"
+            "seed"
         ]
     },
     {
@@ -763,11 +602,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "nature",
-            "seed",
-            "vegetable",
-            "green",
-            "food"
+            "vegetable"
         ]
     },
     {
@@ -776,11 +611,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "nature",
-            "seed",
-            "orange",
-            "brown",
-            "food"
+            "seed"
         ]
     },
     {
@@ -789,11 +620,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "nature",
-            "seed",
-            "tree",
-            "yellow",
-            "brown"
+            "seed"
         ]
     },
     {
@@ -802,10 +629,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "nature",
-            "seed",
-            "green",
-            "brown"
+            "seed"
         ]
     },
     {
@@ -814,11 +638,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "bulb",
-            "flower",
-            "orange",
-            "brown"
+            "plant"
         ]
     },
     {
@@ -827,9 +647,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "white",
-            "green"
+            "flower",
+            "plant"
         ]
     },
     {
@@ -838,11 +657,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "leaf",
-            "tree",
-            "yellow",
-            "orange"
+            "plant"
         ]
     },
     {
@@ -851,10 +666,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "nature",
-            "plant",
-            "green",
-            "gray"
+            "mineral"
         ]
     },
     {
@@ -863,9 +675,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "nature",
-            "brown",
-            "cream"
+            "wood"
         ]
     },
     {
@@ -874,12 +684,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "gardening",
-            "supply",
-            "storage",
-            "container",
-            "orange",
-            "brown"
+            "gardening"
         ]
     },
     {
@@ -888,10 +693,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "wildlife",
-            "bird",
-            "red",
-            "brown"
+            "bird-care"
         ]
     },
     {
@@ -900,9 +702,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "ornament",
-            "mythical"
+            "decor"
         ]
     },
     {
@@ -911,10 +711,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "decor",
-            "ornament",
-            "gray",
-            "brown"
+            "clock"
         ]
     },
     {
@@ -923,10 +720,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "decor",
-            "ornament",
-            "brown",
-            "gray"
+            "decor"
         ]
     },
     {
@@ -935,11 +729,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "tool",
-            "insect",
-            "animal",
-            "gray",
-            "brown"
+            "tool"
         ]
     },
     {
@@ -948,12 +738,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "picnic",
-            "basket",
-            "storage",
-            "container",
-            "orange",
-            "brown"
+            "storage"
         ]
     },
     {
@@ -962,9 +747,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "decor",
-            "lighting",
-            "brown"
+            "lighting"
         ]
     },
     {
@@ -973,9 +756,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "patio",
-            "pink",
-            "brown"
+            "accessory"
         ]
     },
     {
@@ -984,11 +765,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "patio",
-            "furniture",
-            "seating",
-            "brown",
-            "green"
+            "furniture"
         ]
     },
     {
@@ -997,11 +774,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "patio",
-            "furniture",
-            "seating",
-            "orange",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -1010,10 +783,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "toy",
-            "yellow",
-            "red"
+            "toy"
         ]
     },
     {
@@ -1022,11 +792,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
-            "bug",
             "insect",
-            "red",
-            "brown",
             "living-creature"
         ]
     },
@@ -1036,10 +802,6 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
-            "bug",
-            "brown",
-            "orange",
             "living-creature"
         ]
     },
@@ -1049,11 +811,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
-            "bug",
             "insect",
-            "brown",
-            "white",
             "living-creature"
         ]
     },
@@ -1063,11 +821,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
-            "bug",
             "insect",
-            "brown",
-            "orange",
             "living-creature"
         ]
     },
@@ -1077,9 +831,6 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
-            "amphibian",
-            "green",
             "living-creature"
         ]
     },
@@ -1089,9 +840,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "white",
             "living-creature"
         ]
     },
@@ -1101,9 +850,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "green",
             "living-creature"
         ]
     },
@@ -1113,11 +860,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "nature",
-            "bird",
-            "brown",
-            "orange",
-            "wildlife"
+            "nest"
         ]
     },
     {
@@ -1126,11 +869,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "bee",
-            "honey",
-            "yellow",
-            "orange",
-            "wildlife"
+            "food"
         ]
     },
     {
@@ -1139,9 +878,6 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
-            "pink",
-            "brown",
             "living-creature"
         ]
     },
@@ -1151,10 +887,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "bird",
-            "nature",
-            "cream",
-            "brown"
+            "feather"
         ]
     },
     {
@@ -1163,10 +896,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "mushroom",
-            "fungus",
-            "red",
-            "cream"
+            "mushroom"
         ]
     },
     {
@@ -1175,10 +905,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "watering",
-            "tool",
-            "green",
-            "yellow"
+            "tool"
         ]
     },
     {
@@ -1187,10 +914,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "weather",
-            "measuring",
-            "blue",
-            "brown"
+            "measuring"
         ]
     },
     {
@@ -1199,12 +923,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "planting",
-            "label",
-            "stationery",
-            "plant",
-            "wood",
-            "orange"
+            "gardening"
         ]
     },
     {
@@ -1213,11 +932,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "heart",
-            "pink",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1226,10 +942,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "purple",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1238,10 +952,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "pink",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1250,10 +962,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "pink"
+            "plant"
         ]
     },
     {
@@ -1262,10 +972,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "white"
+            "plant"
         ]
     },
     {
@@ -1274,10 +982,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "white",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1286,10 +992,8 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "plant",
             "flower",
-            "purple",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1298,12 +1002,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "animal",
-            "bird",
-            "green",
-            "yellow"
+            "plant"
         ]
     },
     {
@@ -1312,10 +1012,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "blue",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1324,10 +1022,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "pink",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1336,10 +1032,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "white"
+            "plant"
         ]
     },
     {
@@ -1348,10 +1042,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "purple",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1360,10 +1052,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "pink"
+            "plant"
         ]
     },
     {
@@ -1372,9 +1062,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1383,10 +1072,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "pink",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1395,10 +1082,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "pink"
+            "plant"
         ]
     },
     {
@@ -1407,10 +1092,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "blue",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1419,10 +1102,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "yellow",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1431,11 +1112,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "animal",
-            "green",
-            "orange"
+            "plant"
         ]
     },
     {
@@ -1444,11 +1122,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "fruit",
-            "pink",
-            "brown"
+            "plant"
         ]
     },
     {
@@ -1457,10 +1132,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "purple",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1469,10 +1142,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "yellow"
+            "plant"
         ]
     },
     {
@@ -1481,9 +1152,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1492,11 +1162,9 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "container",
-            "green",
-            "red"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -1505,10 +1173,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "pink"
+            "plant"
         ]
     },
     {
@@ -1517,10 +1183,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "pink",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1529,10 +1193,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "pink"
+            "plant"
         ]
     },
     {
@@ -1541,10 +1203,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "blue"
+            "plant"
         ]
     },
     {
@@ -1553,10 +1213,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "purple"
+            "plant"
         ]
     },
     {
@@ -1565,10 +1223,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "red"
+            "plant"
         ]
     },
     {
@@ -1577,9 +1233,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "pink"
+            "plant"
         ]
     },
     {
@@ -1588,11 +1243,9 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "container",
-            "green",
-            "pink"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -1601,10 +1254,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "pink"
+            "plant"
         ]
     },
     {
@@ -1613,10 +1264,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "yellow"
+            "plant"
         ]
     },
     {
@@ -1625,10 +1274,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "red",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1637,10 +1284,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "purple",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1649,10 +1294,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "pink",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1661,12 +1304,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "textile",
-            "craft",
-            "green",
-            "white"
+            "plant"
         ]
     },
     {
@@ -1675,10 +1314,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "white"
+            "plant"
         ]
     },
     {
@@ -1687,10 +1324,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "yellow"
+            "plant"
         ]
     },
     {
@@ -1699,9 +1334,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1710,12 +1344,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "flight",
-            "party",
-            "green",
-            "purple"
+            "plant"
         ]
     },
     {
@@ -1724,10 +1354,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "pink",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1736,11 +1364,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "star",
-            "purple",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1749,10 +1374,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "white"
+            "plant"
         ]
     },
     {
@@ -1761,10 +1384,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "yellow"
+            "plant"
         ]
     },
     {
@@ -1773,10 +1394,8 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "plant",
             "flower",
-            "blue",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1785,10 +1404,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "white",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1797,10 +1414,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "pink"
+            "plant"
         ]
     },
     {
@@ -1809,11 +1424,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "lighting",
-            "green",
-            "pink"
+            "plant"
         ]
     },
     {
@@ -1822,12 +1434,9 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "storage",
-            "container",
-            "purple",
-            "orange"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -1836,11 +1445,9 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "container",
-            "red",
-            "green"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -1849,10 +1456,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "pink",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1861,11 +1466,9 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "container",
-            "red",
-            "green"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -1874,10 +1477,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "pink"
+            "plant"
         ]
     },
     {
@@ -1886,10 +1487,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "yellow"
+            "plant"
         ]
     },
     {
@@ -1898,10 +1497,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "blue",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1910,9 +1507,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1921,10 +1517,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "pink"
+            "plant"
         ]
     },
     {
@@ -1933,11 +1527,9 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "container",
-            "green",
-            "pink"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -1946,11 +1538,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "aquatic",
-            "pink",
-            "red"
+            "plant"
         ]
     },
     {
@@ -1959,10 +1548,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green",
-            "blue"
+            "plant"
         ]
     },
     {
@@ -1971,11 +1558,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "berry",
-            "green",
-            "orange"
+            "plant"
         ]
     },
     {
@@ -1984,9 +1568,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "flower",
-            "green"
+            "plant"
         ]
     },
     {
@@ -1995,11 +1578,9 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "plant",
-            "shrub",
             "flower",
-            "green",
-            "red"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -2009,8 +1590,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "shrub",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2020,9 +1600,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "topiary",
-            "green",
-            "decor"
+            "potted"
         ]
     },
     {
@@ -2032,10 +1610,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "topiary",
-            "heart",
-            "green",
-            "decor"
+            "potted"
         ]
     },
     {
@@ -2045,10 +1620,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "topiary",
-            "bird",
-            "green",
-            "decor"
+            "potted"
         ]
     },
     {
@@ -2058,10 +1630,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "topiary",
-            "animal",
-            "green",
-            "decor"
+            "potted"
         ]
     },
     {
@@ -2071,9 +1640,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "topiary",
-            "green",
-            "decor"
+            "potted"
         ]
     },
     {
@@ -2083,8 +1650,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "shrub",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2094,9 +1660,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "shrub",
-            "pink",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2106,10 +1670,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "shrub",
-            "seasonal",
-            "christmas",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2119,9 +1680,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "shrub",
-            "pink",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2131,8 +1690,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "shrub",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2142,11 +1700,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "shrub",
-            "animal",
-            "insect",
-            "green",
-            "purple"
+            "potted"
         ]
     },
     {
@@ -2156,9 +1710,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "shrub",
-            "green",
-            "cream"
+            "potted"
         ]
     },
     {
@@ -2168,9 +1720,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "shrub",
-            "red",
-            "brown"
+            "potted"
         ]
     },
     {
@@ -2180,11 +1730,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "tree",
-            "citrus",
-            "fruit",
-            "green",
-            "yellow"
+            "potted"
         ]
     },
     {
@@ -2194,9 +1740,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "tree",
-            "fruit",
-            "pink"
+            "potted"
         ]
     },
     {
@@ -2206,9 +1750,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "tree",
-            "red",
-            "brown"
+            "potted"
         ]
     },
     {
@@ -2218,8 +1760,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "tree",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2229,8 +1770,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "tree",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2240,9 +1780,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "tree",
-            "fruit",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2252,9 +1790,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "tree",
-            "fruit",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2264,9 +1800,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "tree",
-            "brown",
-            "orange"
+            "potted"
         ]
     },
     {
@@ -2276,10 +1810,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "sapling",
-            "tree",
-            "green",
-            "orange"
+            "potted"
         ]
     },
     {
@@ -2288,11 +1819,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "sapling",
-            "fruit",
-            "green",
-            "yellow"
+            "plant"
         ]
     },
     {
@@ -2302,10 +1829,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "sapling",
-            "fruit",
-            "brown",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2315,8 +1839,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "sapling",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2326,10 +1849,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "sapling",
-            "tree",
-            "green",
-            "orange"
+            "potted"
         ]
     },
     {
@@ -2339,9 +1859,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "tree",
-            "green",
-            "purple"
+            "potted"
         ]
     },
     {
@@ -2351,9 +1869,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "tree",
-            "green",
-            "brown"
+            "potted"
         ]
     },
     {
@@ -2363,11 +1879,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "tree",
-            "animal",
-            "mythical",
-            "brown",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2377,8 +1889,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "tree",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2388,8 +1899,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "tree",
-            "green"
+            "potted"
         ]
     },
     {
@@ -2399,11 +1909,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "animal",
-            "striped",
-            "green",
-            "yellow",
             "potted"
         ]
     },
@@ -2414,9 +1919,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "animal",
-            "green",
             "potted"
         ]
     },
@@ -2427,8 +1929,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "green",
             "potted"
         ]
     },
@@ -2439,8 +1939,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "green",
             "potted"
         ]
     },
@@ -2451,9 +1949,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "animal",
-            "green",
             "potted"
         ]
     },
@@ -2464,9 +1959,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "green",
-            "pink",
             "potted"
         ]
     },
@@ -2477,8 +1969,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "green",
             "potted"
         ]
     },
@@ -2489,9 +1979,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "flower",
-            "green",
             "potted"
         ]
     },
@@ -2502,9 +1989,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "purple",
-            "cream",
             "potted"
         ]
     },
@@ -2514,10 +1998,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "houseplant",
-            "green",
-            "brown"
+            "plant"
         ]
     },
     {
@@ -2526,10 +2007,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "houseplant",
-            "green",
-            "brown"
+            "plant"
         ]
     },
     {
@@ -2539,8 +2017,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "green",
             "potted"
         ]
     },
@@ -2551,10 +2027,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "fruit",
-            "leaf",
-            "green",
             "potted"
         ]
     },
@@ -2565,8 +2037,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "green",
             "potted"
         ]
     },
@@ -2577,9 +2047,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "green",
-            "orange",
             "potted"
         ]
     },
@@ -2590,9 +2057,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "houseplant",
-            "yellow",
-            "pink",
             "potted"
         ]
     },
@@ -2603,10 +2067,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "fruit",
-            "green",
-            "orange",
             "potted"
         ]
     },
@@ -2617,9 +2077,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "green",
-            "orange",
             "potted"
         ]
     },
@@ -2630,9 +2087,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "animal",
-            "green",
             "potted"
         ]
     },
@@ -2643,10 +2097,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "tree",
-            "green",
-            "brown",
             "potted"
         ]
     },
@@ -2657,9 +2107,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "brown",
-            "orange",
             "potted"
         ]
     },
@@ -2670,10 +2117,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "animal",
-            "green",
-            "cream",
             "potted"
         ]
     },
@@ -2684,8 +2127,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "green",
             "potted"
         ]
     },
@@ -2696,9 +2137,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "green",
-            "orange",
             "potted"
         ]
     },
@@ -2709,11 +2147,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "seasonal",
-            "christmas",
-            "green",
-            "cream",
             "potted"
         ]
     },
@@ -2724,10 +2157,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "stationery",
-            "green",
-            "orange",
             "potted"
         ]
     },
@@ -2738,9 +2167,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "cream",
-            "green",
             "potted"
         ]
     },
@@ -2751,10 +2177,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "animal",
-            "green",
-            "orange",
             "potted"
         ]
     },
@@ -2765,10 +2187,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "flower",
-            "green",
-            "pink",
             "potted"
         ]
     },
@@ -2779,8 +2197,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "green",
             "potted"
         ]
     },
@@ -2791,9 +2207,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "green",
-            "orange",
             "potted"
         ]
     },
@@ -2804,8 +2217,6 @@
         "material": "hard",
         "tags": [
             "plant",
-            "succulent",
-            "green",
             "potted"
         ]
     },
@@ -2815,9 +2226,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "container",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2826,9 +2235,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "orange",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2838,9 +2245,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "aquatic",
-            "green",
-            "yellow"
+            "flower"
         ]
     },
     {
@@ -2849,9 +2254,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "aquatic",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2860,10 +2263,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "aquatic",
-            "green",
-            "cream"
+            "plant"
         ]
     },
     {
@@ -2873,10 +2273,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "aquatic",
-            "flower",
-            "green",
-            "yellow"
+            "flower"
         ]
     },
     {
@@ -2886,9 +2283,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "aquatic",
-            "flower",
-            "green"
+            "flower"
         ]
     },
     {
@@ -2897,9 +2292,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "aquatic",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2909,9 +2302,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "aquatic",
-            "green",
-            "purple"
+            "flower"
         ]
     },
     {
@@ -2920,9 +2311,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "aquatic",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2931,10 +2320,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "aquatic",
-            "green",
-            "yellow"
+            "plant"
         ]
     },
     {
@@ -2943,10 +2329,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "aquatic",
-            "green",
-            "orange"
+            "plant"
         ]
     },
     {
@@ -2955,11 +2338,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "aquatic",
-            "flower",
-            "mythical",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2968,10 +2347,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "aquatic",
-            "flower",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2981,11 +2357,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "aquatic",
-            "storage",
-            "container",
-            "green",
-            "yellow"
+            "potted"
         ]
     },
     {
@@ -2994,10 +2366,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "green",
-            "culinary"
+            "plant"
         ]
     },
     {
@@ -3006,12 +2376,9 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "container",
-            "green",
-            "orange",
-            "culinary"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -3020,11 +2387,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "green",
-            "purple",
-            "culinary"
+            "plant"
         ]
     },
     {
@@ -3033,10 +2397,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "green",
-            "culinary"
+            "plant"
         ]
     },
     {
@@ -3045,10 +2407,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "green",
-            "culinary"
+            "plant"
         ]
     },
     {
@@ -3057,11 +2417,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "green",
-            "yellow",
-            "culinary"
+            "plant"
         ]
     },
     {
@@ -3070,11 +2427,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "leaf",
-            "green",
-            "culinary"
+            "plant"
         ]
     },
     {
@@ -3083,10 +2437,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "green",
-            "culinary"
+            "plant"
         ]
     },
     {
@@ -3095,10 +2447,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "green",
-            "culinary"
+            "plant"
         ]
     },
     {
@@ -3107,11 +2457,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "green",
-            "yellow",
-            "culinary"
+            "plant"
         ]
     },
     {
@@ -3120,10 +2467,9 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "green",
-            "culinary"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -3132,10 +2478,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "green",
-            "culinary"
+            "plant"
         ]
     },
     {
@@ -3144,10 +2488,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "green",
-            "culinary"
+            "plant"
         ]
     },
     {
@@ -3156,14 +2498,9 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "container",
-            "citrus",
-            "fruit",
-            "green",
-            "orange",
-            "culinary"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -3172,11 +2509,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "green",
-            "blue",
-            "culinary"
+            "plant"
         ]
     },
     {
@@ -3185,11 +2519,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
             "herb",
-            "green",
-            "yellow",
-            "culinary"
+            "plant"
         ]
     },
     {
@@ -3198,12 +2529,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "tree",
-            "orange",
-            "red"
+            "plant"
         ]
     },
     {
@@ -3212,10 +2538,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "yellow"
+            "plant"
         ]
     },
     {
@@ -3224,11 +2547,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "tree",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3237,11 +2556,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "animal",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3250,10 +2565,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "yellow"
+            "plant"
         ]
     },
     {
@@ -3262,11 +2574,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "tree",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3275,10 +2583,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3287,10 +2592,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3299,10 +2601,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3311,10 +2610,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3323,11 +2619,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "fruit",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3336,10 +2628,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3348,13 +2637,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "berry",
-            "seasonal",
-            "christmas",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3363,12 +2646,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "foliage",
-            "leaf",
-            "skeleton",
-            "gray",
-            "cream"
+            "plant"
         ]
     },
     {
@@ -3377,10 +2655,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "brown",
-            "yellow"
+            "seed"
         ]
     },
     {
@@ -3389,11 +2664,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "flower",
-            "green",
-            "yellow"
+            "seed"
         ]
     },
     {
@@ -3402,9 +2673,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "green"
+            "seed"
         ]
     },
     {
@@ -3413,10 +2682,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "green",
-            "brown"
+            "seed"
         ]
     },
     {
@@ -3425,10 +2691,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "green",
-            "yellow"
+            "seed"
         ]
     },
     {
@@ -3437,10 +2700,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "green",
-            "yellow"
+            "seed"
         ]
     },
     {
@@ -3449,10 +2709,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "yellow",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3461,11 +2718,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "tree",
-            "brown",
-            "gray"
+            "plant"
         ]
     },
     {
@@ -3474,11 +2727,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "flower",
-            "green",
-            "red"
+            "plant"
         ]
     },
     {
@@ -3487,9 +2736,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3498,10 +2745,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "green",
-            "orange"
+            "seed"
         ]
     },
     {
@@ -3510,10 +2754,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "brown",
-            "orange"
+            "plant"
         ]
     },
     {
@@ -3522,10 +2763,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "white",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3534,11 +2772,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "lighting",
-            "orange",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3547,10 +2781,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "green",
-            "brown"
+            "seed"
         ]
     },
     {
@@ -3559,9 +2790,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "seed",
-            "green"
+            "seed"
         ]
     },
     {
@@ -3570,11 +2799,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "plant",
-            "bulb",
-            "flower",
-            "cream",
-            "brown"
+            "plant"
         ]
     },
     {
@@ -3583,11 +2808,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "bulb",
-            "flower",
-            "yellow",
-            "brown"
+            "plant"
         ]
     },
     {
@@ -3596,10 +2817,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "bulb",
-            "pink",
-            "brown"
+            "plant"
         ]
     },
     {
@@ -3608,10 +2826,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "root",
-            "green",
-            "orange"
+            "plant"
         ]
     },
     {
@@ -3620,10 +2835,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "root",
-            "green",
-            "brown"
+            "plant"
         ]
     },
     {
@@ -3632,10 +2844,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "root",
-            "orange",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -3644,11 +2853,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "root",
-            "vegetable",
-            "brown",
-            "yellow"
+            "vegetable"
         ]
     },
     {
@@ -3657,10 +2862,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "root",
-            "vegetable",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -3669,10 +2871,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "propagation",
-            "berry",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3681,10 +2880,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "propagation",
-            "green",
-            "teal"
+            "plant"
         ]
     },
     {
@@ -3693,9 +2889,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "propagation",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3704,10 +2898,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "propagation",
-            "brown",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3716,10 +2907,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fungus",
-            "mushroom",
-            "yellow",
-            "orange"
+            "mushroom"
         ]
     },
     {
@@ -3728,10 +2916,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fungus",
-            "mushroom",
-            "brown",
-            "orange"
+            "mushroom"
         ]
     },
     {
@@ -3740,10 +2925,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "fungus",
-            "mushroom",
-            "blue",
-            "brown"
+            "mushroom"
         ]
     },
     {
@@ -3752,10 +2934,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fungus",
-            "mushroom",
-            "brown",
-            "orange"
+            "mushroom"
         ]
     },
     {
@@ -3764,10 +2943,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fungus",
-            "mushroom",
-            "white",
-            "cream"
+            "mushroom"
         ]
     },
     {
@@ -3776,10 +2952,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fungus",
-            "mushroom",
-            "brown",
-            "cream"
+            "mushroom"
         ]
     },
     {
@@ -3788,11 +2961,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fungus",
-            "mushroom",
-            "aquatic",
-            "yellow",
-            "brown"
+            "mushroom"
         ]
     },
     {
@@ -3801,11 +2970,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fungus",
-            "mushroom",
-            "seafood",
-            "cream",
-            "brown"
+            "mushroom"
         ]
     },
     {
@@ -3814,10 +2979,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fungus",
-            "mushroom",
-            "cream",
-            "brown"
+            "mushroom"
         ]
     },
     {
@@ -3826,10 +2988,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fungus",
-            "mushroom",
-            "orange",
-            "nature"
+            "mushroom"
         ]
     },
     {
@@ -3838,10 +2997,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fungus",
-            "mushroom",
-            "white",
-            "cream"
+            "mushroom"
         ]
     },
     {
@@ -3850,11 +3006,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fungus",
-            "mushroom",
-            "wood",
-            "brown",
-            "red"
+            "mushroom"
         ]
     },
     {
@@ -3863,9 +3015,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "nature",
-            "green",
-            "brown"
+            "plant"
         ]
     },
     {
@@ -3874,11 +3024,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "nature",
-            "textile",
-            "bedding",
-            "plant",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3887,10 +3033,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fungus",
-            "mushroom",
-            "brown",
-            "orange"
+            "mushroom"
         ]
     },
     {
@@ -3899,10 +3042,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fungus",
-            "mushroom",
-            "cream",
-            "green"
+            "mushroom"
         ]
     },
     {
@@ -3911,13 +3051,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "leaf",
-            "green",
-            "pink",
-            "root"
+            "vegetable"
         ]
     },
     {
@@ -3926,12 +3060,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green",
-            "yellow",
-            "root"
+            "vegetable"
         ]
     },
     {
@@ -3940,12 +3069,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green",
-            "white",
-            "root"
+            "vegetable"
         ]
     },
     {
@@ -3954,11 +3078,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green",
-            "root"
+            "vegetable"
         ]
     },
     {
@@ -3967,12 +3087,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green",
-            "yellow",
-            "root"
+            "vegetable"
         ]
     },
     {
@@ -3981,11 +3096,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green",
-            "root"
+            "vegetable"
         ]
     },
     {
@@ -3994,10 +3105,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4006,12 +3114,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "hair",
-            "white",
-            "yellow"
+            "vegetable"
         ]
     },
     {
@@ -4020,12 +3123,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "plant",
-            "green",
-            "yellow"
+            "vegetable"
         ]
     },
     {
@@ -4034,11 +3132,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "yellow",
-            "pink"
+            "vegetable"
         ]
     },
     {
@@ -4047,11 +3141,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green",
-            "white"
+            "vegetable"
         ]
     },
     {
@@ -4060,11 +3150,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "headwear",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4073,11 +3159,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "plant",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4086,10 +3168,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4098,10 +3177,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "pink"
+            "vegetable"
         ]
     },
     {
@@ -4110,10 +3186,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4122,10 +3195,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4134,10 +3204,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4146,10 +3213,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4158,10 +3222,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4170,10 +3231,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4182,10 +3240,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4194,10 +3249,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "yellow"
+            "vegetable"
         ]
     },
     {
@@ -4206,10 +3258,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "pink"
+            "vegetable"
         ]
     },
     {
@@ -4218,10 +3267,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4230,11 +3276,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green",
-            "red"
+            "vegetable"
         ]
     },
     {
@@ -4243,11 +3285,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "plant",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4256,11 +3294,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "purple",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4269,11 +3303,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "red",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4282,11 +3312,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "red",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4295,12 +3321,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "flower",
-            "green",
-            "yellow"
+            "vegetable"
         ]
     },
     {
@@ -4309,11 +3330,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green",
-            "yellow"
+            "vegetable"
         ]
     },
     {
@@ -4322,11 +3339,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "yellow",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4335,13 +3348,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "plant",
-            "seasonal",
-            "orange",
-            "green"
+            "pumpkin",
+            "vegetable"
         ]
     },
     {
@@ -4350,11 +3358,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "yellow",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4363,10 +3367,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4375,11 +3376,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green",
-            "yellow"
+            "vegetable"
         ]
     },
     {
@@ -4388,10 +3385,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4400,9 +3394,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "green",
             "vegetable"
         ]
     },
@@ -4412,11 +3403,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "vegetable",
-            "container",
-            "green"
+            "vegetable"
         ]
     },
     {
@@ -4425,11 +3412,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "striped",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -4438,12 +3421,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "leaf",
-            "plant",
-            "red"
+            "fruit"
         ]
     },
     {
@@ -4452,11 +3430,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "yellow",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -4465,11 +3439,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "pink",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -4478,11 +3448,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "orange",
-            "red"
+            "fruit"
         ]
     },
     {
@@ -4491,11 +3457,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "purple",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -4504,11 +3466,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "yellow",
-            "brown"
+            "fruit"
         ]
     },
     {
@@ -4517,11 +3475,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "purple",
-            "red"
+            "fruit"
         ]
     },
     {
@@ -4530,12 +3484,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "citrus",
-            "green",
-            "yellow"
+            "fruit"
         ]
     },
     {
@@ -4544,11 +3493,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "red",
-            "pink"
+            "fruit"
         ]
     },
     {
@@ -4557,11 +3502,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "purple",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -4570,11 +3511,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "plant",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -4583,11 +3520,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "yellow",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -4596,10 +3529,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -4608,11 +3538,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "orange",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -4621,11 +3547,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "produce",
-            "fruit",
-            "pink",
-            "yellow"
+            "fruit"
         ]
     },
     {
@@ -4634,11 +3556,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "berry",
             "plant",
-            "green"
+            "potted"
         ]
     },
     {
@@ -4647,11 +3566,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "berry",
-            "green",
-            "red"
+            "fruit"
         ]
     },
     {
@@ -4660,11 +3575,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "berry",
-            "green",
-            "blue"
+            "fruit"
         ]
     },
     {
@@ -4673,11 +3584,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "berry",
-            "green",
-            "blue"
+            "fruit"
         ]
     },
     {
@@ -4686,10 +3593,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "berry",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -4698,11 +3602,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "berry",
-            "green",
-            "red"
+            "fruit"
         ]
     },
     {
@@ -4711,12 +3611,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "berry",
-            "plant",
-            "green",
-            "red"
+            "fruit"
         ]
     },
     {
@@ -4725,10 +3620,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "berry",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -4737,11 +3629,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "berry",
-            "green",
-            "blue"
+            "fruit"
         ]
     },
     {
@@ -4750,12 +3638,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "berry",
-            "aquatic",
-            "green",
-            "orange"
+            "fruit"
         ]
     },
     {
@@ -4764,13 +3647,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "harvest",
-            "storage",
-            "container",
-            "purple",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -4780,11 +3657,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "vegetable",
-            "crop",
-            "green",
-            "brown",
-            "food"
+            "potted"
         ]
     },
     {
@@ -4793,12 +3666,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "vegetable",
-            "crop",
-            "green",
-            "yellow",
-            "food"
+            "plant"
         ]
     },
     {
@@ -4808,11 +3676,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "vegetable",
-            "crop",
-            "container",
-            "green",
-            "food"
+            "potted"
         ]
     },
     {
@@ -4821,13 +3685,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "flower",
-            "brown",
-            "pink",
-            "winged",
             "living-creature"
         ]
     },
@@ -4837,12 +3695,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "blue",
-            "brown",
-            "winged",
             "living-creature"
         ]
     },
@@ -4852,12 +3705,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "yellow",
-            "brown",
-            "winged",
             "living-creature"
         ]
     },
@@ -4867,11 +3715,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "brown",
-            "red",
             "living-creature"
         ]
     },
@@ -4881,11 +3725,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "red",
-            "brown",
             "living-creature"
         ]
     },
@@ -4895,11 +3735,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "brown",
-            "red",
             "living-creature"
         ]
     },
@@ -4909,11 +3745,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "brown",
-            "yellow",
             "living-creature"
         ]
     },
@@ -4923,11 +3755,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "brown",
-            "orange",
             "living-creature"
         ]
     },
@@ -4937,11 +3765,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "green",
-            "yellow",
             "living-creature"
         ]
     },
@@ -4951,10 +3775,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "green",
             "living-creature"
         ]
     },
@@ -4964,11 +3785,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "brown",
-            "orange",
             "living-creature"
         ]
     },
@@ -4978,11 +3795,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "brown",
-            "gray",
             "living-creature"
         ]
     },
@@ -4992,9 +3805,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
-            "bug",
-            "brown",
+            "insect",
             "living-creature"
         ]
     },
@@ -5004,10 +3815,6 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
-            "bug",
-            "blue",
-            "brown",
             "living-creature"
         ]
     },
@@ -5017,10 +3824,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "green",
             "living-creature"
         ]
     },
@@ -5030,11 +3834,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "yellow",
-            "winged",
             "living-creature"
         ]
     },
@@ -5044,11 +3844,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "green",
-            "winged",
             "living-creature"
         ]
     },
@@ -5058,13 +3854,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "flight",
-            "brown",
-            "cream",
-            "winged",
             "living-creature"
         ]
     },
@@ -5074,13 +3864,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "bird",
-            "brown",
-            "orange",
-            "winged",
             "living-creature"
         ]
     },
@@ -5090,12 +3874,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "green",
-            "gray",
-            "winged",
             "living-creature"
         ]
     },
@@ -5105,13 +3884,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "leaf",
-            "plant",
-            "green",
-            "yellow",
             "living-creature"
         ]
     },
@@ -5121,11 +3894,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "brown",
-            "orange",
             "living-creature"
         ]
     },
@@ -5135,11 +3904,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "green",
-            "yellow",
             "living-creature"
         ]
     },
@@ -5149,12 +3914,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
             "insect",
-            "bug",
-            "striped",
-            "brown",
-            "orange",
             "living-creature"
         ]
     },
@@ -5164,8 +3924,6 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
-            "brown",
             "living-creature"
         ]
     },
@@ -5175,8 +3933,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
-            "gray"
+            "spiderweb"
         ]
     },
     {
@@ -5185,8 +3942,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "insect",
-            "green"
+            "specimen"
         ]
     },
     {
@@ -5195,9 +3951,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "insect",
-            "white",
-            "cream"
+            "specimen"
         ]
     },
     {
@@ -5206,11 +3960,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "nature",
-            "animal",
-            "aquatic",
-            "brown",
-            "orange"
+            "shell"
         ]
     },
     {
@@ -5219,10 +3969,6 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
-            "bug",
-            "orange",
-            "brown",
             "living-creature"
         ]
     },
@@ -5232,10 +3978,6 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
-            "bug",
-            "brown",
-            "red",
             "living-creature"
         ]
     },
@@ -5245,12 +3987,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "brown",
-            "white",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5259,11 +3997,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "blue",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5272,12 +4007,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "red",
-            "brown",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5286,11 +4017,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "brown",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5299,12 +4027,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "green",
-            "gray",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5313,12 +4037,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "brown",
-            "blue",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5327,12 +4047,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "brown",
-            "cream",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5341,11 +4057,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "blue",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5354,12 +4067,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "white",
-            "gray",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5368,12 +4077,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "blue",
-            "brown",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5382,12 +4087,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "brown",
-            "green",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5396,12 +4097,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "orange",
-            "brown",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5410,11 +4107,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "blue",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5423,11 +4117,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "orange",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5436,11 +4127,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "blue",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5449,12 +4137,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "yellow",
-            "brown",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5463,12 +4147,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "white",
-            "brown",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5477,12 +4157,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "blue",
-            "brown",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5491,12 +4167,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "white",
-            "gray",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5505,12 +4177,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "orange",
-            "brown",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5519,11 +4187,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "teal",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5532,12 +4197,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "yellow",
-            "cream",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5546,12 +4207,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "green",
-            "blue",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5560,11 +4217,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "blue",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5573,12 +4227,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "bird",
-            "wildlife",
-            "pink",
-            "red",
-            "living-creature"
+            "living-creature",
+            "bird"
         ]
     },
     {
@@ -5587,9 +4237,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "mammal",
-            "blue",
             "living-creature"
         ]
     },
@@ -5599,11 +4246,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "nature",
-            "bird",
-            "animal",
-            "yellow",
-            "brown"
+            "nest"
         ]
     },
     {
@@ -5612,10 +4255,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "nature",
-            "bird",
-            "cream",
-            "white"
+            "shell"
         ]
     },
     {
@@ -5624,9 +4264,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "nature",
-            "bird",
-            "green"
+            "feather"
         ]
     },
     {
@@ -5635,10 +4273,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "nature",
-            "bird",
-            "white",
-            "gray"
+            "feather"
         ]
     },
     {
@@ -5647,10 +4282,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "mammal",
-            "brown",
-            "cream",
             "living-creature"
         ]
     },
@@ -5660,10 +4291,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "mammal",
-            "cream",
-            "brown",
             "living-creature"
         ]
     },
@@ -5673,10 +4300,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "mammal",
-            "orange",
-            "brown",
             "living-creature"
         ]
     },
@@ -5686,10 +4309,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "mammal",
-            "brown",
-            "cream",
             "living-creature"
         ]
     },
@@ -5699,10 +4318,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "mammal",
-            "pink",
-            "brown",
             "living-creature"
         ]
     },
@@ -5712,10 +4327,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "mammal",
-            "blue",
-            "gray",
             "living-creature"
         ]
     },
@@ -5725,10 +4336,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "mammal",
-            "gray",
-            "blue",
             "living-creature"
         ]
     },
@@ -5738,10 +4345,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "mammal",
-            "orange",
-            "brown",
             "living-creature"
         ]
     },
@@ -5751,12 +4354,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "mammal",
-            "container",
-            "pet",
-            "orange",
-            "gray",
             "living-creature"
         ]
     },
@@ -5766,11 +4363,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "mammal",
-            "pet",
-            "brown",
-            "cream",
             "living-creature"
         ]
     },
@@ -5780,10 +4372,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "reptile",
-            "green",
-            "yellow",
             "living-creature"
         ]
     },
@@ -5793,9 +4381,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "reptile",
-            "green",
             "living-creature"
         ]
     },
@@ -5805,10 +4390,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "amphibian",
-            "blue",
-            "yellow",
             "living-creature"
         ]
     },
@@ -5818,10 +4399,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "reptile",
-            "yellow",
-            "green",
             "living-creature"
         ]
     },
@@ -5831,10 +4408,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "aquatic",
-            "white",
-            "orange",
             "living-creature"
         ]
     },
@@ -5844,9 +4417,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "aquatic",
-            "orange",
             "living-creature"
         ]
     },
@@ -5856,9 +4426,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "aquatic",
-            "amphibian",
-            "green",
             "living-creature"
         ]
     },
@@ -5868,10 +4435,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "aquatic",
-            "amphibian",
-            "brown",
-            "orange",
             "living-creature"
         ]
     },
@@ -5881,10 +4444,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "aquatic",
-            "animal",
-            "green",
-            "teal",
             "living-creature"
         ]
     },
@@ -5894,10 +4453,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "aquatic",
-            "animal",
-            "brown",
-            "orange",
             "living-creature"
         ]
     },
@@ -5907,11 +4462,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "aquatic",
-            "animal",
             "insect",
-            "blue",
-            "brown",
             "living-creature"
         ]
     },
@@ -5921,10 +4472,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "aquatic",
-            "animal",
-            "brown",
-            "orange",
             "living-creature"
         ]
     },
@@ -5934,10 +4481,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "aquatic",
-            "animal",
-            "seafood",
-            "brown"
+            "living-creature"
         ]
     },
     {
@@ -5946,10 +4490,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "aquatic",
-            "animal",
             "insect",
-            "yellow",
             "living-creature"
         ]
     },
@@ -5959,10 +4500,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "aquatic",
-            "animal",
-            "brown",
-            "orange",
             "living-creature"
         ]
     },
@@ -5972,9 +4509,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "amphibian",
-            "green",
             "living-creature"
         ]
     },
@@ -5984,12 +4518,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "pond",
-            "supply",
-            "animal",
-            "aquatic",
-            "green",
-            "brown"
+            "tool"
         ]
     },
     {
@@ -5998,11 +4527,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "gray",
-            "orange",
-            "hand-tool"
+            "tool"
         ]
     },
     {
@@ -6011,11 +4536,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "gray",
-            "yellow",
-            "hand-tool"
+            "tool"
         ]
     },
     {
@@ -6024,10 +4545,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "gray",
-            "hand-tool"
+            "tool"
         ]
     },
     {
@@ -6036,11 +4554,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "gray",
-            "green",
-            "hand-tool"
+            "tool"
         ]
     },
     {
@@ -6049,11 +4563,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tool",
-            "gardening",
-            "orange",
-            "gray",
-            "hand-tool"
+            "tool"
         ]
     },
     {
@@ -6062,11 +4572,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "green",
-            "gray",
-            "hand-tool"
+            "tool"
         ]
     },
     {
@@ -6075,11 +4581,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "green",
-            "yellow",
-            "hand-tool"
+            "tool"
         ]
     },
     {
@@ -6088,11 +4590,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "gray",
-            "brown",
-            "hand-tool"
+            "tool"
         ]
     },
     {
@@ -6101,13 +4599,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "plant",
-            "animal",
-            "gray",
-            "green",
-            "hand-tool"
+            "tool"
         ]
     },
     {
@@ -6116,11 +4608,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "gray",
-            "orange",
-            "hand-tool"
+            "tool"
         ]
     },
     {
@@ -6129,11 +4617,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "gray",
-            "orange",
-            "hand-tool"
+            "tool"
         ]
     },
     {
@@ -6142,11 +4626,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tool",
-            "gardening",
-            "white",
-            "orange",
-            "hand-tool"
+            "tool"
         ]
     },
     {
@@ -6155,9 +4635,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "pruning",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -6166,10 +4644,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "pruning",
-            "gray",
-            "yellow"
+            "tool"
         ]
     },
     {
@@ -6178,10 +4653,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "pruning",
-            "orange",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -6190,10 +4662,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "pruning",
-            "gray",
-            "orange"
+            "tool"
         ]
     },
     {
@@ -6202,11 +4671,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "pruning",
-            "flower",
-            "green",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -6215,11 +4680,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "pruning",
-            "tree",
-            "blue",
-            "gray"
+            "tool"
         ]
     },
     {
@@ -6228,10 +4689,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "gardening",
-            "accessory",
-            "tree",
-            "brown"
+            "gardening"
         ]
     },
     {
@@ -6240,11 +4698,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "gardening",
-            "accessory",
-            "tree",
-            "brown",
-            "yellow"
+            "tool"
         ]
     },
     {
@@ -6253,9 +4707,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "gardening",
-            "accessory",
-            "white"
+            "gardening"
         ]
     },
     {
@@ -6264,10 +4716,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "gardening",
-            "accessory",
-            "blue",
-            "orange"
+            "tool"
         ]
     },
     {
@@ -6276,10 +4725,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "gardening",
-            "accessory",
-            "brown",
-            "orange"
+            "storage"
         ]
     },
     {
@@ -6288,10 +4734,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "gardening",
-            "accessory",
-            "yellow",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -6300,11 +4743,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "gray",
-            "yellow",
-            "digging"
+            "tool"
         ]
     },
     {
@@ -6313,11 +4752,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "gray",
-            "blue",
-            "digging"
+            "tool"
         ]
     },
     {
@@ -6326,10 +4761,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "gray",
-            "digging"
+            "tool"
         ]
     },
     {
@@ -6338,10 +4770,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tool",
-            "gardening",
-            "yellow",
-            "brown"
+            "cleaning"
         ]
     },
     {
@@ -6350,9 +4779,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "gray"
+            "tool"
         ]
     },
     {
@@ -6361,10 +4788,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "gardening",
-            "orange",
-            "gray"
+            "tool"
         ]
     },
     {
@@ -6373,12 +4797,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "lawn",
-            "equipment",
-            "plant",
-            "green",
-            "gray",
-            "machine"
+            "tool"
         ]
     },
     {
@@ -6387,13 +4806,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "lawn",
-            "equipment",
-            "leaf",
-            "plant",
-            "gray",
-            "yellow",
-            "machine"
+            "tool"
         ]
     },
     {
@@ -6402,11 +4815,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "lawn",
-            "equipment",
-            "green",
-            "gray",
-            "machine"
+            "tool"
         ]
     },
     {
@@ -6415,11 +4824,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "transport",
-            "vehicle",
-            "wheeled",
-            "red",
-            "blue"
+            "vehicle"
         ]
     },
     {
@@ -6428,11 +4833,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "transport",
-            "vehicle",
-            "wheeled",
-            "blue",
-            "gray"
+            "vehicle"
         ]
     },
     {
@@ -6441,11 +4842,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "furniture",
-            "gardening",
-            "seating",
-            "green",
-            "yellow"
+            "furniture"
         ]
     },
     {
@@ -6454,10 +4851,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "furniture",
-            "gardening",
-            "seating",
-            "green"
+            "furniture"
         ]
     },
     {
@@ -6466,11 +4860,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "equipment",
-            "gardening",
-            "vehicle",
-            "wheeled",
-            "green"
+            "vehicle"
         ]
     },
     {
@@ -6479,12 +4869,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "irrigation",
-            "watering",
-            "vehicle",
-            "wheeled",
-            "green",
-            "hose"
+            "vehicle"
         ]
     },
     {
@@ -6493,11 +4878,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "irrigation",
-            "watering",
-            "green",
-            "gray",
-            "hose"
+            "hardware"
         ]
     },
     {
@@ -6506,12 +4887,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "irrigation",
-            "watering",
-            "magic",
-            "green",
-            "yellow",
-            "hose"
+            "tool"
         ]
     },
     {
@@ -6520,11 +4896,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "irrigation",
-            "watering",
-            "green",
-            "yellow",
-            "hose"
+            "timer"
         ]
     },
     {
@@ -6533,10 +4905,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "irrigation",
-            "watering",
-            "teal",
-            "blue"
+            "gardening"
         ]
     },
     {
@@ -6545,9 +4914,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "irrigation",
-            "watering",
-            "orange"
+            "gardening"
         ]
     },
     {
@@ -6556,11 +4923,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "irrigation",
-            "watering",
-            "storage",
-            "bag",
-            "yellow"
+            "tool"
         ]
     },
     {
@@ -6569,10 +4932,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "irrigation",
-            "watering",
-            "green",
-            "white"
+            "tool"
         ]
     },
     {
@@ -6581,10 +4941,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "irrigation",
-            "watering",
-            "container",
-            "teal"
+            "tool"
         ]
     },
     {
@@ -6593,10 +4950,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "weather",
-            "measuring",
-            "green",
-            "white"
+            "measuring"
         ]
     },
     {
@@ -6605,9 +4959,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "weather",
-            "measuring",
-            "green"
+            "measuring"
         ]
     },
     {
@@ -6616,10 +4968,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "weather",
-            "measuring",
-            "white",
-            "brown"
+            "measuring"
         ]
     },
     {
@@ -6628,10 +4977,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "weather",
-            "measuring",
-            "red",
-            "brown"
+            "measuring"
         ]
     },
     {
@@ -6640,10 +4986,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "gardening",
-            "tool",
-            "orange",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -6652,10 +4995,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "gardening",
-            "tool",
-            "container",
-            "green"
+            "tool"
         ]
     },
     {
@@ -6664,11 +5004,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "planting",
-            "propagation",
-            "lighting",
-            "gray",
-            "green"
+            "lighting"
         ]
     },
     {
@@ -6677,11 +5013,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planting",
-            "propagation",
-            "plant",
-            "blue",
-            "cream"
+            "optics"
         ]
     },
     {
@@ -6690,10 +5022,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planting",
-            "propagation",
-            "seasonal",
-            "green"
+            "measuring"
         ]
     },
     {
@@ -6702,10 +5031,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "gardening",
-            "furniture",
-            "orange",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -6714,8 +5040,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "gardening",
-            "green"
+            "gardening"
         ]
     },
     {
@@ -6724,10 +5049,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "planting",
-            "propagation",
-            "storage",
-            "green"
+            "furniture"
         ]
     },
     {
@@ -6736,10 +5058,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "planting",
-            "propagation",
-            "building",
-            "green"
+            "building"
         ]
     },
     {
@@ -6748,10 +5067,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "planting",
-            "propagation",
-            "teal",
-            "green"
+            "gardening"
         ]
     },
     {
@@ -6760,11 +5076,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planting",
-            "propagation",
-            "storage",
-            "plant",
-            "green"
+            "bag"
         ]
     },
     {
@@ -6773,12 +5085,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "berry",
-            "red",
-            "green",
-            "pot"
+            "planter"
         ]
     },
     {
@@ -6787,12 +5094,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "structure",
-            "orange",
-            "brown",
-            "pot"
+            "planter"
         ]
     },
     {
@@ -6801,11 +5103,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "tableware",
-            "green",
-            "pot"
+            "planter"
         ]
     },
     {
@@ -6814,11 +5112,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "brown",
-            "gray",
-            "pot"
+            "planter"
         ]
     },
     {
@@ -6827,11 +5121,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "brown",
-            "orange",
-            "pot"
+            "planter"
         ]
     },
     {
@@ -6840,11 +5130,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "green",
-            "brown",
-            "pot"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -6853,12 +5140,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "tea",
-            "brown",
-            "pink",
-            "pot"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -6867,11 +5150,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "brown",
-            "purple",
-            "pot"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -6880,11 +5160,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "pink",
-            "green",
-            "pot"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -6893,12 +5170,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "storage",
-            "brown",
-            "orange",
-            "pot"
+            "planter"
         ]
     },
     {
@@ -6907,12 +5179,8 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "structure",
-            "gray",
-            "green",
-            "pot"
+            "plant",
+            "potted"
         ]
     },
     {
@@ -6921,13 +5189,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "mythical",
-            "magic",
-            "brown",
-            "green",
-            "pot"
+            "decor"
         ]
     },
     {
@@ -6936,12 +5198,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
             "plant",
-            "green",
-            "cream",
-            "pot"
+            "potted"
         ]
     },
     {
@@ -6950,11 +5208,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "planting",
-            "accessory",
-            "container",
-            "brown",
-            "cream"
+            "gardening"
         ]
     },
     {
@@ -6963,11 +5217,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "planting",
-            "accessory",
-            "container",
-            "orange",
-            "brown"
+            "gardening"
         ]
     },
     {
@@ -6976,12 +5226,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planting",
-            "accessory",
-            "container",
-            "tableware",
-            "orange",
-            "brown"
+            "gardening"
         ]
     },
     {
@@ -6990,11 +5235,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "flower",
-            "white",
-            "gray"
+            "planter"
         ]
     },
     {
@@ -7003,10 +5244,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "orange",
-            "brown"
+            "planter"
         ]
     },
     {
@@ -7015,10 +5253,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "animal",
-            "green"
+            "planter"
         ]
     },
     {
@@ -7027,11 +5262,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "animal",
-            "brown",
-            "orange"
+            "planter"
         ]
     },
     {
@@ -7040,11 +5271,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "aquatic",
-            "cream",
-            "white"
+            "planter"
         ]
     },
     {
@@ -7053,11 +5280,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "animal",
-            "bird",
-            "yellow"
+            "planter"
         ]
     },
     {
@@ -7066,9 +5289,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "planter",
-            "container",
-            "gray"
+            "planter"
         ]
     },
     {
@@ -7077,10 +5298,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "support",
-            "structure",
-            "brown",
-            "orange"
+            "gardening"
         ]
     },
     {
@@ -7089,11 +5307,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "support",
-            "structure",
             "plant",
-            "green",
-            "brown"
+            "potted"
         ]
     },
     {
@@ -7102,10 +5317,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "gardening",
-            "supply",
-            "plant",
-            "green"
+            "gardening"
         ]
     },
     {
@@ -7114,11 +5326,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "gardening",
-            "supply",
-            "craft",
-            "green",
-            "white"
+            "gardening"
         ]
     },
     {
@@ -7127,9 +5335,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "planting",
-            "label",
-            "blue"
+            "gardening"
         ]
     },
     {
@@ -7138,12 +5344,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "planting",
-            "label",
-            "stationery",
-            "leaf",
-            "plant",
-            "white"
+            "gardening"
         ]
     },
     {
@@ -7152,9 +5353,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "equipment",
-            "storage",
-            "green"
+            "storage"
         ]
     },
     {
@@ -7163,9 +5362,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "landscaping",
-            "orange",
-            "brown"
+            "textile"
         ]
     },
     {
@@ -7174,11 +5371,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "gardening",
-            "headwear",
-            "brown",
-            "yellow"
+            "headwear"
         ]
     },
     {
@@ -7187,10 +5380,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "gardening",
-            "green",
-            "yellow"
+            "clothing"
         ]
     },
     {
@@ -7199,10 +5389,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "clothing",
-            "gardening",
-            "brown",
-            "orange"
+            "clothing"
         ]
     },
     {
@@ -7211,10 +5398,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "clothing",
-            "gardening",
-            "green",
-            "blue"
+            "eyewear"
         ]
     },
     {
@@ -7223,10 +5407,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "clothing",
-            "gardening",
-            "yellow",
-            "gray"
+            "protection"
         ]
     },
     {
@@ -7235,10 +5416,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "gardening",
-            "headwear",
-            "green"
+            "headwear"
         ]
     },
     {
@@ -7247,9 +5425,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "gardening",
-            "yellow"
+            "clothing"
         ]
     },
     {
@@ -7258,9 +5434,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "gardening",
-            "green"
+            "clothing"
         ]
     },
     {
@@ -7269,11 +5443,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "footwear",
-            "care",
-            "clothing",
-            "brown",
-            "orange"
+            "cleaning"
         ]
     },
     {
@@ -7282,11 +5452,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "gardening",
-            "accessory",
-            "headwear",
-            "green",
-            "cream"
+            "headwear"
         ]
     },
     {
@@ -7295,10 +5461,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "gardening",
-            "accessory",
-            "textile",
-            "blue"
+            "towel"
         ]
     },
     {
@@ -7307,12 +5470,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "gardening",
-            "accessory",
-            "storage",
-            "bag",
-            "cream",
-            "green"
+            "bag"
         ]
     },
     {
@@ -7321,10 +5479,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "harvest",
-            "gardening",
-            "seasonal",
-            "cream"
+            "storage"
         ]
     },
     {
@@ -7333,12 +5488,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "harvest",
-            "gardening",
-            "fruit",
-            "orange",
-            "brown",
-            "food"
+            "fruit"
         ]
     },
     {
@@ -7347,11 +5497,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "harvest",
-            "gardening",
-            "teal",
-            "blue",
-            "food"
+            "fruit"
         ]
     },
     {
@@ -7360,11 +5506,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "harvest",
-            "gardening",
-            "orange",
-            "brown",
-            "food"
+            "vegetable"
         ]
     },
     {
@@ -7373,14 +5515,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "harvest",
-            "gardening",
-            "storage",
-            "container",
-            "mushroom",
-            "brown",
-            "orange",
-            "food"
+            "mushroom"
         ]
     },
     {
@@ -7389,12 +5524,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "harvest",
-            "gardening",
-            "clothing",
-            "fruit",
-            "cream",
-            "green"
+            "clothing"
         ]
     },
     {
@@ -7403,12 +5533,8 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "harvest",
-            "gardening",
-            "storage",
-            "plant",
-            "brown",
-            "green"
+            "herb",
+            "plant"
         ]
     },
     {
@@ -7417,13 +5543,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "harvest",
-            "gardening",
-            "storage",
-            "container",
-            "plant",
-            "brown",
-            "orange"
+            "flower"
         ]
     },
     {
@@ -7432,14 +5552,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "harvest",
-            "gardening",
-            "storage",
-            "container",
-            "breakfast",
-            "brown",
-            "orange",
-            "food"
+            "egg"
         ]
     },
     {
@@ -7448,12 +5561,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "harvest",
-            "gardening",
-            "container",
-            "seasonal",
-            "blue",
-            "yellow",
             "food"
         ]
     },
@@ -7463,14 +5570,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "harvest",
-            "gardening",
-            "storage",
-            "container",
-            "vegetable",
-            "blue",
-            "brown",
-            "food"
+            "vegetable"
         ]
     },
     {
@@ -7479,12 +5579,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "harvest",
-            "gardening",
-            "vegetable",
-            "orange",
-            "pink",
-            "food"
+            "vegetable"
         ]
     },
     {
@@ -7493,10 +5588,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "bee",
-            "beekeeping",
-            "white",
-            "blue"
+            "protection"
         ]
     },
     {
@@ -7505,13 +5597,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "bee",
-            "beekeeping",
-            "clothing",
-            "animal",
-            "insect",
-            "white",
-            "cream"
+            "clothing"
         ]
     },
     {
@@ -7520,9 +5606,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "bee",
-            "beekeeping",
-            "yellow"
+            "wax"
         ]
     },
     {
@@ -7531,10 +5615,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "wildlife",
-            "bird",
-            "red",
-            "white"
+            "bird-care"
         ]
     },
     {
@@ -7543,9 +5624,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "wildlife",
-            "bird",
-            "green"
+            "bird-care"
         ]
     },
     {
@@ -7554,11 +5633,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "wildlife",
-            "animal",
-            "bird",
-            "brown",
-            "orange"
+            "animal-care"
         ]
     },
     {
@@ -7567,13 +5642,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "wildlife",
-            "storage",
-            "container",
-            "animal",
-            "bird",
-            "brown",
-            "orange"
+            "bird-care"
         ]
     },
     {
@@ -7582,9 +5651,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "pond",
-            "green",
-            "gray"
+            "tool"
         ]
     },
     {
@@ -7593,11 +5660,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "pond",
-            "container",
-            "tableware",
-            "green",
-            "teal"
+            "animal-care"
         ]
     },
     {
@@ -7606,10 +5669,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "ornament",
-            "gray",
-            "brown"
+            "decor"
         ]
     },
     {
@@ -7618,9 +5678,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "decor",
-            "ornament",
-            "blue"
+            "decor"
         ]
     },
     {
@@ -7629,12 +5687,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "ornament",
-            "animal",
-            "bird",
-            "pink",
-            "green"
+            "decor"
         ]
     },
     {
@@ -7643,11 +5696,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "ornament",
-            "plant",
-            "yellow",
-            "brown"
+            "decor"
         ]
     },
     {
@@ -7656,9 +5705,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "ornament",
-            "blue"
+            "decor"
         ]
     },
     {
@@ -7667,9 +5714,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "ornament",
-            "mythical"
+            "decor"
         ]
     },
     {
@@ -7678,11 +5723,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "ornament",
-            "animal",
-            "gray",
-            "statue"
+            "decor"
         ]
     },
     {
@@ -7691,11 +5732,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "ornament",
-            "cream",
-            "white",
-            "statue"
+            "decor"
         ]
     },
     {
@@ -7704,12 +5741,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "ornament",
-            "animal",
-            "mythical",
-            "gray",
-            "statue"
+            "decor"
         ]
     },
     {
@@ -7718,11 +5750,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "ornament",
-            "animal",
-            "green",
-            "statue"
+            "decor"
         ]
     },
     {
@@ -7731,13 +5759,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "decor",
-            "ornament",
-            "animal",
-            "bird",
-            "orange",
-            "brown",
-            "statue"
+            "decor"
         ]
     },
     {
@@ -7746,11 +5768,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "ornament",
-            "animal",
-            "gray",
-            "statue"
+            "decor"
         ]
     },
     {
@@ -7759,13 +5777,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "ornament",
-            "structure",
-            "mythical",
-            "magic",
-            "green",
-            "purple"
+            "decor"
         ]
     },
     {
@@ -7774,13 +5786,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "ornament",
-            "building",
-            "mythical",
-            "magic",
-            "green",
-            "brown"
+            "decor"
         ]
     },
     {
@@ -7789,10 +5795,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "lighting",
-            "brown",
-            "yellow"
+            "lighting"
         ]
     },
     {
@@ -7801,10 +5804,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "lighting",
-            "structure",
-            "brown"
+            "lighting"
         ]
     },
     {
@@ -7813,11 +5813,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "lighting",
-            "tea",
-            "brown",
-            "orange"
+            "lighting"
         ]
     },
     {
@@ -7826,10 +5822,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "decor",
-            "lighting",
-            "yellow",
-            "cream"
+            "lighting"
         ]
     },
     {
@@ -7838,11 +5831,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "lighting",
-            "star",
-            "brown",
-            "yellow"
+            "lighting"
         ]
     },
     {
@@ -7851,10 +5840,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "decor",
-            "lighting",
-            "brown",
-            "gray"
+            "hardware"
         ]
     },
     {
@@ -7863,10 +5849,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "lighting",
-            "blue",
-            "gray"
+            "electronics"
         ]
     },
     {
@@ -7875,12 +5858,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "decor",
-            "lighting",
-            "storage",
-            "container",
-            "green",
-            "brown"
+            "lighting"
         ]
     },
     {
@@ -7889,10 +5867,7 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "decor",
-            "lighting",
-            "brown",
-            "yellow"
+            "lighting"
         ]
     },
     {
@@ -7901,12 +5876,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "lighting",
-            "container",
-            "tableware",
-            "brown",
-            "yellow"
+            "candle"
         ]
     },
     {
@@ -7915,11 +5885,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "lighting",
-            "building",
-            "red",
-            "brown"
+            "decor"
         ]
     },
     {
@@ -7928,10 +5894,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "landscaping",
-            "structure",
-            "storage",
-            "green"
+            "furniture"
         ]
     },
     {
@@ -7940,9 +5903,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "landscaping",
-            "material",
-            "red"
+            "hardware"
         ]
     },
     {
@@ -7951,12 +5912,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "landscaping",
-            "material",
-            "tree",
-            "plant",
-            "brown",
-            "yellow"
+            "wood"
         ]
     },
     {
@@ -7965,10 +5921,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "landscaping",
-            "material",
-            "brown",
-            "orange"
+            "fuel"
         ]
     },
     {
@@ -7977,12 +5930,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "landscaping",
-            "material",
-            "cutlery",
-            "tool",
-            "brown",
-            "orange"
+            "wood"
         ]
     },
     {
@@ -7991,10 +5939,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "patio",
-            "furniture",
-            "orange",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -8003,11 +5948,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "patio",
-            "furniture",
-            "seating",
-            "green",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -8016,11 +5957,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "patio",
-            "furniture",
-            "seating",
-            "orange",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -8029,9 +5966,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "patio",
-            "furniture",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -8040,11 +5975,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "patio",
-            "furniture",
-            "seating",
-            "white",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -8053,11 +5984,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "patio",
-            "furniture",
-            "seating",
-            "white",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -8066,11 +5993,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "patio",
-            "furniture",
-            "seating",
-            "orange",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -8079,11 +6002,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "patio",
-            "furniture",
-            "seating",
-            "brown",
-            "orange"
+            "furniture"
         ]
     },
     {
@@ -8092,11 +6011,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "patio",
-            "furniture",
-            "seating",
-            "breakfast",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -8105,11 +6020,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "patio",
-            "accessory",
-            "textile",
-            "bedding",
-            "green"
+            "cushion"
         ]
     },
     {
@@ -8118,11 +6029,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "patio",
-            "accessory",
-            "textile",
-            "green",
-            "cream"
+            "rug"
         ]
     },
     {
@@ -8131,11 +6038,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "patio",
-            "furniture",
-            "storage",
-            "brown",
-            "orange"
+            "furniture"
         ]
     },
     {
@@ -8144,10 +6047,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "patio",
-            "furniture",
-            "orange",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -8156,12 +6056,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "picnic",
-            "outdoor",
-            "textile",
-            "bedding",
-            "pink",
-            "red"
+            "textile"
         ]
     },
     {
@@ -8170,11 +6065,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "picnic",
-            "outdoor",
-            "container",
-            "red",
-            "white"
+            "storage"
         ]
     },
     {
@@ -8183,10 +6074,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "picnic",
-            "outdoor",
-            "blue",
-            "white"
+            "storage"
         ]
     },
     {
@@ -8195,11 +6083,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "barbecue",
-            "cooking",
-            "kitchen",
-            "red",
-            "gray"
+            "appliance"
         ]
     },
     {
@@ -8208,10 +6092,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "barbecue",
-            "cooking",
-            "gray",
-            "red"
+            "utensil"
         ]
     },
     {
@@ -8220,10 +6101,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "barbecue",
-            "cooking",
-            "brown",
-            "red"
+            "cleaning"
         ]
     },
     {
@@ -8232,10 +6110,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "patio",
-            "storage",
-            "brown",
-            "orange"
+            "storage"
         ]
     },
     {
@@ -8244,11 +6119,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "drink",
-            "picnic",
-            "container",
-            "yellow",
-            "gray"
+            "beverage"
         ]
     },
     {
@@ -8257,11 +6128,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "picnic",
-            "tableware",
-            "red"
+            "fruit"
         ]
     },
     {
@@ -8270,10 +6137,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "drink",
-            "picnic",
-            "yellow",
-            "cream"
+            "beverage"
         ]
     },
     {
@@ -8282,11 +6146,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "picnic",
-            "basket",
-            "storage",
-            "orange",
-            "brown"
+            "storage"
         ]
     },
     {
@@ -8295,10 +6155,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "game",
-            "outdoor",
-            "orange",
-            "brown",
             "sports"
         ]
     },
@@ -8308,9 +6164,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "game",
-            "outdoor",
-            "yellow",
             "sports"
         ]
     },
@@ -8320,10 +6173,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "game",
-            "outdoor",
-            "cream",
-            "brown",
             "sports"
         ]
     },
@@ -8333,9 +6182,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "game",
-            "outdoor",
-            "white",
             "sports"
         ]
     },
@@ -8345,10 +6191,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "game",
-            "outdoor",
-            "yellow",
-            "sports"
+            "toy"
         ]
     },
     {
@@ -8357,11 +6200,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "game",
-            "outdoor",
-            "blue",
-            "yellow",
-            "sports"
+            "toy"
         ]
     },
     {
@@ -8370,13 +6209,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "game",
-            "outdoor",
-            "magic",
-            "party",
-            "yellow",
-            "pink",
-            "sports"
+            "toy"
         ]
     },
     {
@@ -8385,10 +6218,6 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "game",
-            "outdoor",
-            "brown",
-            "cream",
             "sports"
         ]
     },
@@ -8398,12 +6227,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "game",
-            "outdoor",
-            "storage",
-            "orange",
-            "brown",
-            "sports"
+            "game"
         ]
     },
     {
@@ -8412,10 +6236,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "game",
-            "outdoor",
-            "brown",
-            "sports"
+            "game"
         ]
     },
     {
@@ -8424,11 +6245,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "game",
-            "outdoor",
-            "yellow",
-            "blue",
-            "sports"
+            "toy"
         ]
     },
     {
@@ -8437,11 +6254,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy",
-            "outdoor",
-            "red",
-            "yellow",
-            "playground"
+            "toy"
         ]
     },
     {
@@ -8450,10 +6263,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy",
-            "outdoor",
-            "yellow",
-            "playground"
+            "toy"
         ]
     },
     {
@@ -8462,13 +6272,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy",
-            "outdoor",
-            "storage",
-            "container",
-            "red",
-            "yellow",
-            "playground"
+            "storage"
         ]
     },
     {
@@ -8477,13 +6281,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy",
-            "outdoor",
-            "vehicle",
-            "wheeled",
-            "yellow",
-            "red",
-            "playground"
+            "toy"
         ]
     },
     {
@@ -8492,12 +6290,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy",
-            "outdoor",
-            "animal",
-            "bird",
-            "yellow",
-            "playground"
+            "toy"
         ]
     },
     {
@@ -8506,10 +6299,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy",
-            "outdoor",
-            "green",
-            "playground"
+            "toy"
         ]
     },
     {
@@ -8518,11 +6308,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy",
-            "outdoor",
-            "yellow",
-            "green",
-            "playground"
+            "toy"
         ]
     },
     {
@@ -8531,12 +6317,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "toy",
-            "outdoor",
-            "building",
-            "cream",
-            "brown",
-            "playground"
+            "toy"
         ]
     },
     {
@@ -8545,12 +6326,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy",
-            "outdoor",
-            "vehicle",
-            "wheeled",
-            "orange",
-            "blue"
+            "toy"
         ]
     },
     {
@@ -8559,10 +6335,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy",
-            "outdoor",
-            "animal",
-            "green"
+            "toy"
         ]
     },
     {
@@ -8571,11 +6344,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "nature",
-            "discovery",
-            "plant",
-            "orange",
-            "brown"
+            "tool"
         ]
     },
     {
@@ -8584,11 +6353,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "nature",
-            "discovery",
-            "storage",
-            "container",
-            "yellow"
+            "lab"
         ]
     },
     {
@@ -8597,10 +6362,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "nature",
-            "discovery",
-            "yellow",
-            "green"
+            "optics"
         ]
     },
     {
@@ -8609,11 +6371,7 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "nature",
-            "discovery",
-            "stationery",
-            "white",
-            "green"
+            "stationery"
         ]
     },
     {
@@ -8622,10 +6380,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "nature",
-            "discovery",
-            "teal",
-            "yellow"
+            "optics"
         ]
     },
     {
@@ -8634,13 +6389,7 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "nature",
-            "discovery",
-            "reading",
-            "leaf",
-            "plant",
-            "green",
-            "white"
+            "book"
         ]
     },
     {
@@ -8649,12 +6398,7 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "nature",
-            "discovery",
-            "animal",
-            "bird",
-            "blue",
-            "teal"
+            "book"
         ]
     },
     {
@@ -8663,12 +6407,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "nature",
-            "discovery",
-            "animal",
-            "insect",
-            "brown",
-            "orange"
+            "specimen"
         ]
     },
     {
@@ -8677,13 +6416,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "craft",
-            "nature",
-            "vehicle",
-            "boat",
-            "leaf",
-            "plant",
-            "green"
+            "craft"
         ]
     },
     {
@@ -8692,12 +6425,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "craft",
-            "nature",
-            "toy",
-            "doll",
-            "brown",
-            "orange"
+            "toy"
         ]
     },
     {
@@ -8706,12 +6434,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "craft",
-            "nature",
-            "animal",
-            "bird",
-            "brown",
-            "green"
+            "craft"
         ]
     },
     {
@@ -8720,12 +6443,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "craft",
-            "nature",
-            "headwear",
-            "plant",
-            "green",
-            "pink"
+            "headwear"
         ]
     },
     {
@@ -8734,10 +6452,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "decor",
-            "outdoor",
-            "brown",
-            "yellow"
+            "gardening"
         ]
     },
     {
@@ -8746,11 +6461,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "outdoor",
-            "plant",
-            "brown",
-            "orange"
+            "rug"
         ]
     },
     {
@@ -8759,10 +6470,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "outdoor",
-            "red",
-            "brown"
+            "storage"
         ]
     },
     {
@@ -8771,11 +6479,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "decor",
-            "outdoor",
-            "wood",
-            "orange",
-            "brown"
+            "hardware"
         ]
     },
     {
@@ -8784,11 +6488,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "outdoor",
-            "clock",
-            "brown",
-            "white"
+            "clock"
         ]
     },
     {
@@ -8797,10 +6497,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "decor",
-            "outdoor",
-            "orange",
-            "brown"
+            "measuring"
         ]
     },
     {
@@ -8809,10 +6506,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "decor",
-            "outdoor",
-            "brown",
-            "green"
+            "decor"
         ]
     },
     {
@@ -8821,13 +6515,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "decor",
-            "outdoor",
-            "textile",
-            "plant",
-            "party",
-            "brown",
-            "yellow"
+            "decor"
         ]
     },
     {
@@ -8836,10 +6524,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "decor",
-            "outdoor",
-            "white",
-            "brown"
+            "decor"
         ]
     },
     {
@@ -8848,10 +6533,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "outdoor",
-            "green",
-            "brown"
+            "decor"
         ]
     },
     {
@@ -8860,9 +6542,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "maintenance",
-            "yellow"
+            "hardware"
         ]
     },
     {
@@ -8871,10 +6551,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tool",
-            "maintenance",
-            "orange",
-            "brown"
+            "hardware"
         ]
     },
     {
@@ -8883,11 +6560,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "tool",
-            "maintenance",
-            "structure",
-            "gray",
-            "brown"
+            "tool"
         ]
     },
     {
@@ -8896,11 +6569,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "tool",
-            "maintenance",
-            "clothing",
-            "yellow",
-            "green"
+            "clothing"
         ]
     },
     {
@@ -8909,10 +6578,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tool",
-            "maintenance",
-            "blue",
-            "red"
+            "storage"
         ]
     },
     {
@@ -8921,10 +6587,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "tool",
-            "maintenance",
-            "brown",
-            "orange"
+            "tool"
         ]
     },
     {
@@ -8933,9 +6596,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "tool",
-            "maintenance",
-            "blue"
+            "gardening"
         ]
     },
     {
@@ -8944,10 +6605,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "tool",
-            "maintenance",
-            "orange",
-            "gray"
+            "tool"
         ]
     },
     {
@@ -8956,12 +6614,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tool",
-            "maintenance",
-            "animal",
-            "wood",
-            "orange",
-            "brown"
+            "tool"
         ]
     },
     {
@@ -8970,10 +6623,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "cleaning",
-            "gardening",
-            "storage",
-            "green"
+            "bag"
         ]
     },
     {
@@ -8982,10 +6632,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "cleaning",
-            "gardening",
-            "green",
-            "yellow"
+            "cleaning"
         ]
     },
     {
@@ -8994,10 +6641,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "cleaning",
-            "gardening",
-            "orange",
-            "brown"
+            "cleaning"
         ]
     },
     {
@@ -9006,11 +6650,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "cleaning",
-            "gardening",
-            "storage",
-            "container",
-            "yellow"
+            "storage"
         ]
     },
     {
@@ -9019,9 +6659,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "tool",
-            "construction",
-            "gray"
+            "tool"
         ]
     },
     {
@@ -9030,10 +6668,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tool",
-            "construction",
-            "gray",
-            "orange"
+            "tool"
         ]
     },
     {
@@ -9042,9 +6677,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tool",
-            "construction",
-            "yellow"
+            "measuring"
         ]
     },
     {
@@ -9053,10 +6686,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "tool",
-            "construction",
-            "brown",
-            "yellow"
+            "measuring"
         ]
     },
     {
@@ -9065,9 +6695,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tool",
-            "construction",
-            "red"
+            "tool"
         ]
     }
 ]

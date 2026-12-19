@@ -203,7 +203,8 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "stationery"
+            "calendar",
+            "office-decor"
         ]
     },
     {
@@ -446,7 +447,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tool"
+            "tool",
+            "measuring"
         ]
     },
     {
@@ -455,7 +457,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tool"
+            "tool",
+            "measuring"
         ]
     },
     {
@@ -527,7 +530,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "tool"
+            "storage"
         ]
     },
     {
@@ -545,7 +548,8 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "furniture"
+            "lighting",
+            "office-decor"
         ]
     },
     {
@@ -599,7 +603,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "bag"
+            "storage"
         ]
     },
     {
@@ -608,7 +612,9 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "potted"
+            "potted",
+            "plant",
+            "office-decor"
         ]
     },
     {
@@ -617,7 +623,6 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "decor",
             "office-decor"
         ]
     },
@@ -627,7 +632,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
             "office-decor"
         ]
     },
@@ -637,8 +641,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "decor",
-            "office-decor"
+            "storage"
         ]
     },
     {
@@ -647,7 +650,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "cleaning"
+            "storage"
         ]
     },
     {
@@ -674,7 +677,6 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "book",
             "office-decor"
         ]
     },
@@ -693,7 +695,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "electronics"
+            "hardware"
         ]
     },
     {
@@ -702,7 +704,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "electronics"
+            "hardware"
         ]
     },
     {
@@ -774,7 +776,6 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "decor",
             "office-decor"
         ]
     },
@@ -793,7 +794,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "electronics"
+            "hardware"
         ]
     },
     {
@@ -847,7 +848,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "stationery"
+            "optics"
         ]
     },
     {
@@ -892,7 +893,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "stationery"
+            "tool"
         ]
     },
     {
@@ -901,7 +902,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "stationery"
+            "office-decor"
         ]
     },
     {
@@ -928,8 +929,7 @@
         "size": "large",
         "material": "paper",
         "tags": [
-            "book",
-            "office-decor"
+            "book"
         ]
     },
     {

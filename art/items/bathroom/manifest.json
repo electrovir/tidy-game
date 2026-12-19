@@ -95,7 +95,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "clock"
+            "timer"
         ]
     },
     {
@@ -149,7 +149,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "soap"
+            "bath"
         ]
     },
     {
@@ -194,7 +194,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -203,7 +204,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "soap"
+            "bath"
         ]
     },
     {
@@ -212,7 +213,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "beauty"
+            "bath"
         ]
     },
     {
@@ -221,7 +222,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "beauty"
+            "bath"
         ]
     },
     {
@@ -230,7 +231,8 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "pillow"
+            "pillow",
+            "bath"
         ]
     },
     {
@@ -248,6 +250,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
+            "bath",
             "headwear"
         ]
     },
@@ -320,7 +323,6 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "decor",
             "bath"
         ]
     },
@@ -339,7 +341,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "cleaning"
+            "storage"
         ]
     },
     {
@@ -348,7 +350,7 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "cleaning"
+            "hygiene"
         ]
     },
     {
@@ -357,7 +359,7 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "cleaning"
+            "hygiene"
         ]
     },
     {
@@ -366,7 +368,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "cleaning"
+            "storage"
         ]
     },
     {
@@ -384,7 +386,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "cleaning"
+            "tool"
         ]
     },
     {
@@ -609,7 +611,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -627,7 +629,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -636,7 +638,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -645,7 +647,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -654,7 +656,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "beauty"
+            "bag"
         ]
     },
     {
@@ -681,7 +683,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -690,7 +692,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -699,7 +701,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -708,7 +710,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -717,7 +719,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -726,7 +728,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "beauty"
+            "vegetable"
         ]
     },
     {
@@ -735,7 +737,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -753,7 +755,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -762,7 +764,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -771,7 +773,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -780,7 +782,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -789,7 +791,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -798,7 +800,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -807,7 +809,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "beauty"
+            "grooming"
         ]
     },
     {
@@ -870,7 +872,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "bath"
+            "measuring"
         ]
     },
     {
@@ -888,7 +890,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "hardware"
+            "bath"
         ]
     },
     {
@@ -906,8 +908,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "decor",
-            "bath"
+            "fragrance"
         ]
     },
     {
@@ -925,6 +926,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
+            "plant",
             "potted"
         ]
     },
@@ -934,8 +936,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "decor",
-            "bath"
+            "shell"
         ]
     },
     {
@@ -944,7 +945,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1088,7 +1090,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1097,7 +1100,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1106,7 +1110,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1115,7 +1120,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1124,7 +1130,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1133,7 +1140,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1142,7 +1150,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1151,7 +1160,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1160,7 +1170,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1169,7 +1180,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1178,7 +1190,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1187,7 +1200,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1196,7 +1210,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1205,7 +1220,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1214,7 +1230,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "toy"
+            "toy",
+            "bath"
         ]
     },
     {
@@ -1538,7 +1555,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "hardware"
+            "appliance"
         ]
     },
     {
@@ -2033,7 +2050,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2042,7 +2059,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2051,7 +2068,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2060,7 +2077,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2069,7 +2086,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2078,7 +2095,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2087,7 +2104,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2096,7 +2113,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2105,7 +2122,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2114,7 +2131,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2123,7 +2140,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2132,7 +2149,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2141,7 +2158,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2150,7 +2167,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     },
     {
@@ -2159,7 +2176,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "beauty"
+            "fragrance"
         ]
     }
 ]

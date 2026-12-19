@@ -5,10 +5,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "magic",
-            "alchemy",
-            "heart",
-            "pink"
+            "potion"
         ]
     },
     {
@@ -17,11 +14,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "magic",
-            "alchemy",
-            "container",
-            "blue",
-            "teal"
+            "potion"
         ]
     },
     {
@@ -30,12 +23,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "magic",
-            "alchemy",
-            "container",
-            "flight",
-            "brown",
-            "cream"
+            "potion"
         ]
     },
     {
@@ -44,9 +32,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "magic",
-            "alchemy",
-            "blue"
+            "cookware"
         ]
     },
     {
@@ -55,10 +41,7 @@
         "size": "small",
         "material": "paper",
         "tags": [
-            "magic",
-            "writing",
-            "cream",
-            "red"
+            "stationery"
         ]
     },
     {
@@ -67,11 +50,7 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "magic",
-            "writing",
-            "reading",
-            "white",
-            "cream"
+            "book"
         ]
     },
     {
@@ -80,11 +59,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "magic",
-            "writing",
-            "stationery",
-            "blue",
-            "white"
+            "stationery"
         ]
     },
     {
@@ -93,8 +68,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "magic",
-            "blue"
+            "magic"
         ]
     },
     {
@@ -103,9 +77,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "magic",
-            "brown",
-            "orange"
+            "timer"
         ]
     },
     {
@@ -114,10 +86,7 @@
         "size": "large",
         "material": "glass",
         "tags": [
-            "magic",
-            "alchemy",
-            "orange",
-            "brown"
+            "lab"
         ]
     },
     {
@@ -126,11 +95,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "magic",
-            "alchemy",
-            "lighting",
-            "yellow",
-            "brown"
+            "magic"
         ]
     },
     {
@@ -139,10 +104,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "magic",
-            "alchemy",
-            "blue",
-            "white"
+            "utensil"
         ]
     },
     {
@@ -151,10 +113,7 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "astronomy",
-            "star",
-            "cream",
-            "white"
+            "map"
         ]
     },
     {
@@ -163,10 +122,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "lighting",
-            "candle",
-            "brown",
-            "purple"
+            "candle"
         ]
     },
     {
@@ -175,11 +131,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "storage",
-            "bag",
-            "container",
-            "plant",
-            "green"
+            "bag"
         ]
     },
     {
@@ -188,9 +140,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "treasure",
-            "gem",
-            "purple"
+            "mineral"
         ]
     },
     {
@@ -199,10 +149,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "treasure",
-            "gem",
-            "pink",
-            "red"
+            "mineral"
         ]
     },
     {
@@ -211,9 +158,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "treasure",
-            "gem",
-            "green"
+            "mineral"
         ]
     },
     {
@@ -222,9 +167,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "treasure",
-            "gem",
-            "blue"
+            "mineral"
         ]
     },
     {
@@ -233,11 +176,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "treasure",
-            "gem",
-            "breakfast",
-            "white",
-            "brown"
+            "treasure"
         ]
     },
     {
@@ -246,11 +185,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "treasure",
-            "gem",
-            "aquatic",
-            "pink",
-            "white"
+            "treasure"
         ]
     },
     {
@@ -259,10 +194,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "treasure",
-            "gem",
-            "orange",
-            "yellow"
+            "mineral"
         ]
     },
     {
@@ -271,10 +203,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "treasure",
-            "gem",
-            "blue",
-            "white"
+            "treasure"
         ]
     },
     {
@@ -283,11 +212,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "treasure",
-            "gem",
-            "star",
-            "blue",
-            "white"
+            "treasure"
         ]
     },
     {
@@ -296,10 +221,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "beauty",
-            "accessory",
-            "blue",
-            "brown"
+            "grooming"
         ]
     },
     {
@@ -308,10 +230,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "treasure",
-            "gem",
-            "flower",
-            "purple"
+            "treasure"
         ]
     },
     {
@@ -320,9 +239,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "treasure",
-            "gem",
-            "blue"
+            "mineral"
         ]
     },
     {
@@ -331,11 +248,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "treasure",
-            "gem",
-            "flower",
-            "heart",
-            "pink"
+            "mineral"
         ]
     },
     {
@@ -344,10 +257,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "treasure",
-            "gem",
-            "blue",
-            "teal"
+            "ice"
         ]
     },
     {
@@ -356,10 +266,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "treasure",
-            "gem",
-            "orange",
-            "yellow"
+            "treasure"
         ]
     },
     {
@@ -368,11 +275,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "star",
-            "yellow",
-            "brown"
+            "wand"
         ]
     },
     {
@@ -381,10 +284,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "brown",
-            "green"
+            "wand"
         ]
     },
     {
@@ -393,10 +293,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "magic",
-            "wand",
-            "yellow",
-            "blue"
+            "wand"
         ]
     },
     {
@@ -405,12 +302,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "adventure",
-            "equipment",
-            "toy",
-            "wood",
-            "orange",
-            "brown"
+            "toy"
         ]
     },
     {
@@ -419,9 +311,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "adventure",
-            "equipment",
-            "blue"
+            "toy"
         ]
     },
     {
@@ -430,10 +320,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "armor",
-            "protection",
-            "yellow",
-            "red"
+            "armor"
         ]
     },
     {
@@ -442,11 +329,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "armor",
-            "protection",
-            "tree",
-            "gray",
-            "orange"
+            "armor"
         ]
     },
     {
@@ -456,11 +339,7 @@
         "material": "metal",
         "tags": [
             "armor",
-            "protection",
-            "headwear",
-            "flight",
-            "brown",
-            "cream"
+            "headwear"
         ]
     },
     {
@@ -469,10 +348,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "armor",
-            "protection",
-            "blue",
-            "purple"
+            "armor"
         ]
     },
     {
@@ -481,9 +357,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "armor",
-            "protection",
-            "blue"
+            "armor"
         ]
     },
     {
@@ -492,9 +366,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "clothing",
-            "costume",
-            "red"
+            "clothing"
         ]
     },
     {
@@ -503,11 +375,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "mythical",
-            "yellow",
-            "brown"
+            "jewelry"
         ]
     },
     {
@@ -516,11 +384,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "headwear",
-            "yellow",
-            "red"
+            "headwear"
         ]
     },
     {
@@ -529,10 +393,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "jewelry",
-            "accessory",
-            "clothing",
-            "brown"
+            "clothing"
         ]
     },
     {
@@ -541,12 +402,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "costume",
-            "headwear",
-            "mythical",
-            "magic",
-            "purple"
+            "headwear"
         ]
     },
     {
@@ -555,12 +411,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "clothing",
-            "costume",
-            "footwear",
-            "mythical",
-            "christmas",
-            "green"
+            "footwear"
         ]
     },
     {
@@ -569,10 +420,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "clothing",
-            "costume",
-            "magic",
-            "blue"
+            "clothing"
         ]
     },
     {
@@ -581,9 +429,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "clothing",
-            "costume",
-            "blue"
+            "clothing"
         ]
     },
     {
@@ -592,13 +438,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "accessory",
-            "fashion",
-            "flight",
-            "mythical",
-            "magic",
-            "blue",
-            "purple"
+            "costume"
         ]
     },
     {
@@ -607,14 +447,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "accessory",
-            "fashion",
-            "headwear",
-            "jewelry",
-            "leaf",
-            "plant",
-            "green",
-            "brown"
+            "headwear"
         ]
     },
     {
@@ -623,11 +456,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "magic",
-            "orange",
-            "brown"
+            "jewelry"
         ]
     },
     {
@@ -636,10 +465,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "yellow",
-            "brown"
+            "jewelry"
         ]
     },
     {
@@ -648,11 +474,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "bird",
-            "blue",
-            "brown"
+            "jewelry"
         ]
     },
     {
@@ -661,11 +483,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "magic",
-            "animal",
-            "mythical",
-            "purple",
-            "blue"
+            "specimen"
         ]
     },
     {
@@ -674,11 +492,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "magic",
-            "animal",
-            "mythical",
-            "brown",
-            "white"
+            "specimen"
         ]
     },
     {
@@ -687,12 +501,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "hair",
-            "accessory",
-            "aquatic",
-            "mythical",
-            "teal",
-            "pink"
+            "hair"
         ]
     },
     {
@@ -701,9 +510,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "treasure",
-            "yellow",
-            "brown"
+            "hardware"
         ]
     },
     {
@@ -712,10 +519,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "treasure",
-            "magic",
-            "yellow",
-            "purple"
+            "hardware"
         ]
     },
     {
@@ -724,10 +528,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "storage",
-            "treasure",
-            "red",
-            "orange"
+            "treasure"
         ]
     },
     {
@@ -736,12 +537,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "animal",
-            "mythical",
-            "red",
-            "brown",
             "living-creature"
         ]
     },
@@ -751,9 +546,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "green",
             "living-creature"
         ]
     },
@@ -763,12 +555,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "bird",
-            "mythical",
-            "brown",
-            "orange",
             "living-creature"
         ]
     },
@@ -778,10 +564,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "green",
-            "orange",
             "living-creature"
         ]
     },
@@ -791,12 +573,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "flight",
-            "animal",
-            "pet",
-            "white",
             "living-creature"
         ]
     },
@@ -806,10 +582,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "mushroom",
-            "red",
             "living-creature"
         ]
     },
@@ -819,12 +591,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "animal",
-            "mythical",
-            "pink",
-            "white",
             "living-creature"
         ]
     },
@@ -834,12 +600,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "animal",
-            "mythical",
-            "purple",
-            "teal",
             "living-creature"
         ]
     },
@@ -849,9 +609,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "gray"
+            "decor"
         ]
     },
     {
@@ -860,11 +618,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "animal",
-            "blue",
-            "white",
             "living-creature"
         ]
     },
@@ -874,10 +627,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "red",
-            "orange",
             "living-creature"
         ]
     },
@@ -887,11 +636,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "animal",
             "bird",
-            "purple",
             "living-creature"
         ]
     },
@@ -901,9 +646,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "teal",
             "living-creature"
         ]
     },
@@ -913,11 +655,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "aquatic",
-            "teal",
-            "yellow",
             "living-creature"
         ]
     },
@@ -927,10 +664,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "magic",
-            "cream",
-            "green",
             "living-creature"
         ]
     },
@@ -940,10 +673,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "brown",
-            "yellow"
+            "instrument"
         ]
     },
     {
@@ -952,11 +682,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "kitchen",
-            "yellow",
-            "brown"
+            "instrument"
         ]
     },
     {
@@ -965,9 +691,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "brown"
+            "instrument"
         ]
     },
     {
@@ -976,11 +700,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "magic",
-            "brown",
-            "yellow"
+            "instrument"
         ]
     },
     {
@@ -989,10 +709,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "travel",
-            "magic",
-            "pink",
-            "yellow"
+            "rug"
         ]
     },
     {
@@ -1001,11 +718,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "travel",
-            "magic",
-            "mythical",
-            "yellow",
-            "brown"
+            "cleaning"
         ]
     },
     {
@@ -1014,10 +727,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "travel",
-            "magic",
-            "flight",
-            "brown"
+            "tack"
         ]
     },
     {
@@ -1026,11 +736,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "adventure",
-            "equipment",
-            "lighting",
-            "purple",
-            "brown"
+            "lighting"
         ]
     },
     {
@@ -1039,10 +745,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "adventure",
-            "equipment",
-            "brown",
-            "yellow"
+            "measuring"
         ]
     },
     {
@@ -1051,10 +754,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "adventure",
-            "equipment",
-            "brown",
-            "yellow"
+            "optics"
         ]
     },
     {
@@ -1063,9 +763,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "treasure",
-            "yellow",
-            "orange"
+            "treasure"
         ]
     },
     {
@@ -1074,11 +772,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "storage",
-            "bag",
-            "container",
-            "game",
-            "red"
+            "bag"
         ]
     },
     {
@@ -1087,13 +781,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "magic",
-            "ingredient",
-            "breakfast",
-            "animal",
-            "mythical",
-            "red",
-            "orange"
+            "egg"
         ]
     },
     {
@@ -1102,11 +790,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "magic",
-            "ingredient",
-            "mythical",
-            "red",
-            "orange"
+            "feather"
         ]
     },
     {
@@ -1115,9 +799,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "food",
-            "magic",
-            "purple"
+            "seed"
         ]
     },
     {
@@ -1126,9 +808,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "yellow"
+            "fruit"
         ]
     },
     {
@@ -1137,10 +817,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "nature",
-            "magic",
-            "blue",
-            "white"
+            "seed"
         ]
     },
     {
@@ -1149,10 +826,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "nature",
-            "magic",
-            "mushroom",
-            "purple"
+            "mushroom"
         ]
     },
     {
@@ -1161,11 +835,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "nature",
-            "magic",
-            "plant",
-            "pink",
-            "purple"
+            "flower",
+            "plant"
         ]
     },
     {
@@ -1174,11 +845,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "jewelry",
-            "accessory",
-            "aquatic",
-            "star",
-            "teal"
+            "jewelry"
         ]
     },
     {
@@ -1187,12 +854,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "magic",
-            "container",
-            "storage",
-            "mythical",
-            "blue",
-            "pink"
+            "magic"
         ]
     },
     {
@@ -1201,12 +863,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tableware",
-            "drinkware",
-            "tea",
-            "magic",
-            "brown",
-            "cream"
+            "drinkware"
         ]
     },
     {
@@ -1215,10 +872,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "tableware",
-            "drinkware",
-            "yellow",
-            "orange"
+            "drinkware"
         ]
     },
     {
@@ -1227,11 +881,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "bakery",
-            "dessert",
-            "orange",
-            "brown"
+            "dessert"
         ]
     },
     {
@@ -1240,11 +890,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "bakery",
-            "bread",
-            "orange",
-            "yellow"
+            "bread"
         ]
     },
     {
@@ -1253,11 +899,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
-            "animal",
-            "yellow",
-            "orange",
             "living-creature"
         ]
     },
@@ -1267,10 +908,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
-            "aquatic",
-            "white",
             "living-creature"
         ]
     },
@@ -1280,10 +917,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
-            "white",
-            "yellow",
             "living-creature"
         ]
     },
@@ -1293,12 +926,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
-            "animal",
-            "aquatic",
-            "blue",
-            "white",
             "living-creature"
         ]
     },
@@ -1308,10 +935,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
             "insect",
-            "blue",
             "living-creature"
         ]
     },
@@ -1321,11 +945,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
-            "flight",
-            "animal",
-            "pink",
             "living-creature"
         ]
     },
@@ -1335,12 +954,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
-            "animal",
-            "mythical",
-            "brown",
-            "yellow",
             "living-creature"
         ]
     },
@@ -1350,9 +963,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
-            "white",
             "living-creature"
         ]
     },
@@ -1362,11 +972,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
-            "animal",
-            "star",
-            "purple",
             "living-creature"
         ]
     },
@@ -1376,10 +981,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
             "bird",
-            "blue",
             "living-creature"
         ]
     },
@@ -1389,11 +991,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
-            "aquatic",
-            "blue",
-            "teal",
             "living-creature"
         ]
     },
@@ -1403,10 +1000,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
-            "blue",
-            "white",
             "living-creature"
         ]
     },
@@ -1416,10 +1009,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
-            "white",
-            "purple",
             "living-creature"
         ]
     },
@@ -1429,11 +1018,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "celestial",
             "bird",
-            "blue",
-            "purple",
             "living-creature"
         ]
     },
@@ -1443,12 +1028,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
-            "plant",
-            "animal",
-            "green",
-            "brown",
             "living-creature"
         ]
     },
@@ -1458,11 +1037,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
-            "animal",
-            "brown",
-            "white",
             "living-creature"
         ]
     },
@@ -1472,12 +1046,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
-            "plant",
-            "animal",
-            "brown",
-            "cream",
             "living-creature"
         ]
     },
@@ -1487,12 +1055,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
-            "plant",
-            "animal",
-            "green",
-            "orange",
             "living-creature"
         ]
     },
@@ -1502,10 +1064,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
             "insect",
-            "green",
             "living-creature"
         ]
     },
@@ -1515,11 +1074,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
-            "animal",
-            "brown",
-            "cream",
             "living-creature"
         ]
     },
@@ -1529,11 +1083,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
-            "mythical",
-            "brown",
-            "green",
             "living-creature"
         ]
     },
@@ -1543,11 +1092,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
-            "flower",
-            "animal",
-            "green",
             "living-creature"
         ]
     },
@@ -1557,11 +1101,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
             "insect",
-            "brown",
-            "orange",
             "living-creature"
         ]
     },
@@ -1571,13 +1111,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
-            "leaf",
-            "plant",
-            "animal",
-            "green",
-            "orange",
             "living-creature"
         ]
     },
@@ -1587,12 +1120,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
-            "animal",
             "bird",
-            "brown",
-            "orange",
             "living-creature"
         ]
     },
@@ -1602,10 +1130,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
-            "orange",
-            "brown",
             "living-creature"
         ]
     },
@@ -1615,12 +1139,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
-            "flower",
-            "animal",
-            "pink",
-            "brown",
             "living-creature"
         ]
     },
@@ -1630,11 +1148,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
             "insect",
-            "purple",
-            "cream",
             "living-creature"
         ]
     },
@@ -1644,9 +1158,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
-            "purple",
             "living-creature"
         ]
     },
@@ -1656,11 +1167,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "forest",
-            "plant",
-            "brown",
-            "green",
             "living-creature"
         ]
     },
@@ -1670,13 +1176,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "seafood",
-            "animal",
-            "aquatic",
-            "blue",
-            "purple",
             "living-creature"
         ]
     },
@@ -1686,11 +1185,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "animal",
-            "purple",
-            "pink",
             "living-creature"
         ]
     },
@@ -1700,10 +1194,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "red",
-            "brown",
             "living-creature"
         ]
     },
@@ -1713,9 +1203,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "blue",
             "living-creature"
         ]
     },
@@ -1725,10 +1212,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "monster",
-            "blue",
             "living-creature"
         ]
     },
@@ -1738,10 +1221,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "yellow",
-            "brown",
             "living-creature"
         ]
     },
@@ -1751,10 +1230,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "brown",
-            "pink",
             "living-creature"
         ]
     },
@@ -1764,10 +1239,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "white",
-            "pink",
             "living-creature"
         ]
     },
@@ -1777,9 +1248,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "blue",
             "living-creature"
         ]
     },
@@ -1789,10 +1257,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "animal",
-            "blue",
             "living-creature"
         ]
     },
@@ -1802,10 +1266,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "orange",
-            "brown",
             "living-creature"
         ]
     },
@@ -1815,10 +1275,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "purple",
-            "brown",
             "living-creature"
         ]
     },
@@ -1828,9 +1284,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "blue",
             "living-creature"
         ]
     },
@@ -1840,12 +1293,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "animal",
-            "aquatic",
-            "pink",
-            "white",
             "living-creature"
         ]
     },
@@ -1855,10 +1302,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "crystal",
-            "orange",
-            "red",
             "living-creature"
         ]
     },
@@ -1868,10 +1311,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "animal",
-            "pink",
             "living-creature"
         ]
     },
@@ -1881,12 +1320,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "seafood",
-            "animal",
-            "red",
-            "brown",
             "living-creature"
         ]
     },
@@ -1896,11 +1329,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "animal",
-            "blue",
-            "white",
             "living-creature"
         ]
     },
@@ -1910,10 +1338,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "pink",
-            "purple"
+            "character"
         ]
     },
     {
@@ -1922,10 +1347,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "pink",
-            "brown",
             "living-creature"
         ]
     },
@@ -1935,10 +1356,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "animal",
-            "blue",
             "living-creature"
         ]
     },
@@ -1948,9 +1365,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "green",
             "living-creature"
         ]
     },
@@ -1960,10 +1374,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "lighting",
-            "blue",
             "living-creature"
         ]
     },
@@ -1973,10 +1383,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "mythical",
-            "blue",
             "living-creature"
         ]
     },
@@ -1986,10 +1392,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "purple",
-            "white",
             "living-creature"
         ]
     },
@@ -1999,12 +1401,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "mythical",
-            "magic",
-            "cream",
-            "brown",
             "living-creature"
         ]
     },
@@ -2014,11 +1410,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "headwear",
-            "animal",
-            "blue",
             "living-creature"
         ]
     },
@@ -2028,9 +1419,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "pink",
             "living-creature"
         ]
     },
@@ -2040,9 +1428,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "blue",
             "living-creature"
         ]
     },
@@ -2052,11 +1437,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "aquatic",
-            "monster",
-            "pink",
-            "purple",
             "living-creature"
         ]
     },
@@ -2066,9 +1446,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "purple",
             "living-creature"
         ]
     },
@@ -2078,11 +1455,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "animal",
-            "red",
-            "white",
             "living-creature"
         ]
     },
@@ -2092,9 +1464,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "green",
             "living-creature"
         ]
     },
@@ -2104,9 +1473,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "brown",
             "living-creature"
         ]
     },
@@ -2116,9 +1482,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "blue",
             "living-creature"
         ]
     },
@@ -2128,10 +1491,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "yellow",
-            "brown",
             "living-creature"
         ]
     },
@@ -2141,11 +1500,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "flight",
-            "white",
-            "brown",
             "living-creature"
         ]
     },
@@ -2155,9 +1509,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "yellow",
             "living-creature"
         ]
     },
@@ -2167,9 +1518,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "purple",
             "living-creature"
         ]
     },
@@ -2179,9 +1527,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "teal",
             "living-creature"
         ]
     },
@@ -2191,10 +1536,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "white",
-            "brown",
             "living-creature"
         ]
     },
@@ -2204,10 +1545,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "red",
-            "brown",
             "living-creature"
         ]
     },
@@ -2217,10 +1554,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "yellow",
-            "brown",
             "living-creature"
         ]
     },
@@ -2230,11 +1563,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "flight",
-            "animal",
-            "purple",
             "living-creature"
         ]
     },
@@ -2244,11 +1572,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "animal",
-            "brown",
-            "cream",
             "living-creature"
         ]
     },
@@ -2258,10 +1581,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "creature",
-            "mythical",
-            "yellow",
-            "brown",
             "living-creature"
         ]
     },
@@ -2271,10 +1590,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "mythical",
-            "brown"
+            "character"
         ]
     },
     {
@@ -2283,13 +1599,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "structure",
-            "mythical",
-            "monster",
-            "green",
-            "brown"
+            "character"
         ]
     },
     {
@@ -2298,10 +1608,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "brown",
-            "orange"
+            "character"
         ]
     },
     {
@@ -2310,9 +1617,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "brown"
+            "character"
         ]
     },
     {
@@ -2321,11 +1626,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "mythical",
-            "brown",
-            "cream"
+            "character"
         ]
     },
     {
@@ -2334,9 +1635,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "brown"
+            "character"
         ]
     },
     {
@@ -2345,10 +1644,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "brown",
-            "orange"
+            "robot"
         ]
     },
     {
@@ -2357,10 +1653,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "red",
-            "green",
             "living-creature"
         ]
     },
@@ -2370,11 +1662,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "animal",
-            "gray",
-            "blue",
             "living-creature"
         ]
     },
@@ -2384,14 +1671,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "animal",
-            "insect",
-            "mythical",
-            "magic",
-            "brown",
-            "yellow"
+            "character"
         ]
     },
     {
@@ -2400,10 +1680,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "animal",
-            "brown",
             "living-creature"
         ]
     },
@@ -2413,10 +1689,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "animal",
-            "green",
             "living-creature"
         ]
     },
@@ -2426,11 +1698,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "animal",
-            "purple",
-            "brown",
             "living-creature"
         ]
     },
@@ -2440,11 +1707,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "animal",
-            "brown",
-            "green",
             "living-creature"
         ]
     },
@@ -2454,10 +1716,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "animal",
-            "brown",
             "living-creature"
         ]
     },
@@ -2467,10 +1725,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "character",
-            "adventurer",
-            "red",
-            "gray"
+            "character"
         ]
     },
     {
@@ -2479,12 +1734,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "enchanted",
-            "character",
-            "reading",
-            "monster",
-            "white",
-            "animated"
+            "character"
         ]
     },
     {
@@ -2493,11 +1743,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "enchanted",
-            "character",
-            "yellow",
-            "brown",
-            "animated"
+            "character"
         ]
     },
     {
@@ -2506,11 +1752,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "enchanted",
-            "character",
-            "purple",
-            "yellow",
-            "animated"
+            "character"
         ]
     },
     {
@@ -2519,14 +1761,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "enchanted",
-            "character",
-            "kitchen",
-            "tea",
-            "animal",
-            "white",
-            "brown",
-            "animated"
+            "character"
         ]
     },
     {
@@ -2535,13 +1770,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "enchanted",
-            "character",
-            "tree",
-            "plant",
-            "green",
-            "orange",
-            "animated"
+            "character"
         ]
     },
     {
@@ -2550,12 +1779,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "enchanted",
-            "character",
-            "lighting",
-            "brown",
-            "yellow",
-            "animated"
+            "character"
         ]
     },
     {
@@ -2564,12 +1788,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "enchanted",
-            "character",
-            "monster",
-            "white",
-            "yellow",
-            "animated"
+            "ghost"
         ]
     },
     {
@@ -2578,13 +1797,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "enchanted",
-            "character",
-            "animal",
-            "bird",
-            "yellow",
-            "brown",
-            "animated"
+            "toy"
         ]
     },
     {
@@ -2593,12 +1806,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "enchanted",
-            "character",
-            "lighting",
-            "brown",
-            "yellow",
-            "animated"
+            "character"
         ]
     },
     {
@@ -2607,13 +1815,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "enchanted",
-            "character",
-            "textile",
-            "bedding",
-            "monster",
-            "purple",
-            "animated"
+            "character"
         ]
     },
     {
@@ -2623,10 +1825,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "music",
-            "green",
-            "orange"
+            "flower"
         ]
     },
     {
@@ -2636,10 +1835,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "star",
-            "yellow",
-            "green"
+            "flower"
         ]
     },
     {
@@ -2649,11 +1845,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "animal",
-            "mythical",
-            "green",
-            "pink"
+            "flower"
         ]
     },
     {
@@ -2663,9 +1855,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "pink",
-            "green"
+            "flower"
         ]
     },
     {
@@ -2675,10 +1865,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "heart",
-            "green",
-            "pink"
+            "flower"
         ]
     },
     {
@@ -2688,9 +1875,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "green",
-            "pink"
+            "flower"
         ]
     },
     {
@@ -2700,9 +1885,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "green",
-            "blue"
+            "flower"
         ]
     },
     {
@@ -2712,9 +1895,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "white",
-            "green"
+            "flower"
         ]
     },
     {
@@ -2724,9 +1905,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "red",
-            "green"
+            "flower"
         ]
     },
     {
@@ -2736,8 +1915,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "green"
+            "flower"
         ]
     },
     {
@@ -2747,9 +1925,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "winter",
-            "blue"
+            "flower"
         ]
     },
     {
@@ -2759,9 +1935,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "green",
-            "yellow"
+            "flower"
         ]
     },
     {
@@ -2771,10 +1945,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "lighting",
-            "pink",
-            "green"
+            "flower"
         ]
     },
     {
@@ -2784,10 +1955,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "headwear",
-            "white",
-            "green"
+            "flower"
         ]
     },
     {
@@ -2797,8 +1965,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "green"
+            "flower"
         ]
     },
     {
@@ -2808,9 +1975,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "flower",
-            "purple",
-            "green"
+            "flower"
         ]
     },
     {
@@ -2819,9 +1984,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "botanical",
-            "teal"
+            "herb",
+            "plant"
         ]
     },
     {
@@ -2830,10 +1994,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "botanical",
-            "green",
-            "brown"
+            "plant"
         ]
     },
     {
@@ -2842,10 +2003,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "botanical",
-            "yellow",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2854,9 +2012,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "botanical",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2866,10 +2022,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "botanical",
-            "flower",
-            "green",
-            "purple"
+            "flower"
         ]
     },
     {
@@ -2878,10 +2031,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "botanical",
-            "red",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2890,10 +2040,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "botanical",
-            "green",
-            "purple"
+            "plant"
         ]
     },
     {
@@ -2902,9 +2049,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "botanical",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2913,10 +2058,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "botanical",
-            "green",
-            "red"
+            "plant"
         ]
     },
     {
@@ -2925,9 +2067,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "botanical",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2936,10 +2076,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "botanical",
-            "white",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2948,9 +2085,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "botanical",
-            "green"
+            "plant"
         ]
     },
     {
@@ -2959,10 +2094,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "botanical",
-            "green",
-            "red"
+            "plant"
         ]
     },
     {
@@ -2971,11 +2103,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "botanical",
-            "wood",
-            "green",
-            "teal"
+            "plant"
         ]
     },
     {
@@ -2985,10 +2113,7 @@
         "material": "hard",
         "tags": [
             "plant",
-            "botanical",
-            "hair",
-            "green",
-            "purple"
+            "herb"
         ]
     },
     {
@@ -2997,10 +2122,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "mushroom",
-            "fungus",
-            "orange",
-            "brown"
+            "mushroom"
         ]
     },
     {
@@ -3009,10 +2131,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "mushroom",
-            "fungus",
-            "brown",
-            "green"
+            "mushroom"
         ]
     },
     {
@@ -3021,11 +2140,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "mushroom",
-            "fungus",
-            "mythical",
-            "magic",
-            "red"
+            "mushroom"
         ]
     },
     {
@@ -3034,11 +2149,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "aquatic",
-            "mushroom",
-            "orange",
-            "brown",
-            "fungus"
+            "mushroom"
         ]
     },
     {
@@ -3047,10 +2158,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "mushroom",
-            "fungus",
-            "cream",
-            "brown"
+            "mushroom"
         ]
     },
     {
@@ -3059,10 +2167,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "mushroom",
-            "fungus",
-            "blue",
-            "white"
+            "mushroom"
         ]
     },
     {
@@ -3071,11 +2176,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "mushroom",
-            "fungus",
-            "seafood",
-            "cream",
-            "blue"
+            "mushroom"
         ]
     },
     {
@@ -3084,10 +2185,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "mushroom",
-            "fungus",
-            "yellow",
-            "orange"
+            "mushroom"
         ]
     },
     {
@@ -3096,10 +2194,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "mushroom",
-            "fungus",
-            "yellow",
-            "cream"
+            "mushroom"
         ]
     },
     {
@@ -3108,11 +2203,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "mushroom",
-            "fungus",
-            "star",
-            "orange",
-            "brown"
+            "mushroom"
         ]
     },
     {
@@ -3121,11 +2212,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "mushroom",
-            "fungus",
-            "orange",
-            "brown",
-            "nature"
+            "mushroom"
         ]
     },
     {
@@ -3134,10 +2221,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "plant",
-            "nature",
-            "tree",
-            "green"
+            "plant"
         ]
     },
     {
@@ -3146,10 +2230,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "mushroom",
-            "fungus",
-            "brown",
-            "green"
+            "mushroom"
         ]
     },
     {
@@ -3158,10 +2239,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "yellow",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3170,10 +2248,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "yellow",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3182,11 +2257,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "pink",
-            "white",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3195,11 +2266,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "flight",
-            "pink",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3208,11 +2275,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "pink",
-            "red",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3221,10 +2284,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "yellow",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3233,11 +2293,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "yellow",
-            "green",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3246,12 +2302,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "heart",
-            "pink",
-            "orange",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3260,12 +2311,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "berry",
-            "pink",
-            "green",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3274,11 +2320,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "green",
-            "brown",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3287,11 +2329,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "yellow",
-            "orange",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3300,10 +2338,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "blue",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3312,11 +2347,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "yellow",
-            "cream",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3325,12 +2356,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "mythical",
-            "magic",
-            "purple",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3339,10 +2365,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "purple",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3351,11 +2374,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "fruit",
-            "blue",
-            "green",
-            "produce"
+            "fruit"
         ]
     },
     {
@@ -3364,11 +2383,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "vegetable",
-            "green",
-            "yellow",
-            "produce"
+            "vegetable"
         ]
     },
     {
@@ -3377,11 +2392,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "vegetable",
-            "yellow",
-            "green",
-            "produce"
+            "vegetable"
         ]
     },
     {
@@ -3390,11 +2401,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "vegetable",
-            "green",
-            "pink",
-            "produce"
+            "vegetable"
         ]
     },
     {
@@ -3403,11 +2410,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "vegetable",
-            "green",
-            "purple",
-            "produce"
+            "vegetable"
         ]
     },
     {
@@ -3416,10 +2419,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "vegetable",
-            "green",
-            "produce"
+            "vegetable"
         ]
     },
     {
@@ -3428,14 +2428,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "vegetable",
-            "hair",
-            "mythical",
-            "magic",
-            "green",
-            "purple",
-            "produce"
+            "vegetable"
         ]
     },
     {
@@ -3444,11 +2437,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "vegetable",
-            "mythical",
-            "green",
-            "produce"
+            "vegetable"
         ]
     },
     {
@@ -3457,10 +2446,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "vegetable",
-            "purple",
-            "produce"
+            "vegetable"
         ]
     },
     {
@@ -3469,13 +2455,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "vegetable",
-            "animal",
-            "mythical",
-            "red",
-            "yellow",
-            "produce"
+            "vegetable"
         ]
     },
     {
@@ -3484,11 +2464,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "vegetable",
-            "green",
-            "cream",
-            "produce"
+            "vegetable"
         ]
     },
     {
@@ -3497,10 +2473,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "vegetable",
-            "green",
-            "produce"
+            "vegetable"
         ]
     },
     {
@@ -3509,10 +2482,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "vegetable",
-            "yellow",
-            "produce"
+            "vegetable"
         ]
     },
     {
@@ -3521,12 +2491,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "creature",
-            "ingredient",
-            "animal",
-            "mythical",
-            "red",
-            "orange"
+            "specimen"
         ]
     },
     {
@@ -3535,9 +2500,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "creature",
-            "ingredient",
-            "blue"
+            "magic"
         ]
     },
     {
@@ -3546,12 +2509,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "creature",
-            "ingredient",
-            "container",
-            "mythical",
-            "yellow",
-            "brown"
+            "storage"
         ]
     },
     {
@@ -3560,11 +2518,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "creature",
-            "ingredient",
-            "mythical",
-            "magic",
-            "green"
+            "specimen"
         ]
     },
     {
@@ -3573,10 +2527,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "creature",
-            "ingredient",
-            "cream",
-            "gray"
+            "tack"
         ]
     },
     {
@@ -3585,10 +2536,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "creature",
-            "ingredient",
-            "aquatic",
-            "blue"
+            "magic"
         ]
     },
     {
@@ -3597,12 +2545,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "magic",
-            "orange",
-            "yellow",
-            "container"
+            "potion"
         ]
     },
     {
@@ -3611,10 +2554,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "green",
-            "container"
+            "potion"
         ]
     },
     {
@@ -3623,11 +2563,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "container",
-            "blue",
-            "purple"
+            "potion"
         ]
     },
     {
@@ -3636,10 +2572,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "green",
-            "container"
+            "potion"
         ]
     },
     {
@@ -3648,12 +2581,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "plant",
-            "purple",
-            "green",
-            "container"
+            "potion"
         ]
     },
     {
@@ -3662,13 +2590,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "beauty",
-            "aquatic",
-            "white",
-            "purple",
-            "container"
+            "fragrance"
         ]
     },
     {
@@ -3677,13 +2599,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "container",
-            "skeleton",
-            "anatomy",
-            "purple",
-            "brown"
+            "potion"
         ]
     },
     {
@@ -3692,11 +2608,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "plant",
-            "pink",
-            "container"
+            "potion"
         ]
     },
     {
@@ -3705,10 +2617,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "purple",
-            "container"
+            "potion"
         ]
     },
     {
@@ -3717,11 +2626,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "container",
-            "cream",
-            "brown"
+            "potion"
         ]
     },
     {
@@ -3730,13 +2635,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "storage",
-            "container",
-            "mushroom",
-            "brown",
-            "pink"
+            "potion"
         ]
     },
     {
@@ -3745,13 +2644,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "fruit",
-            "magic",
-            "pink",
-            "red",
-            "container"
+            "potion"
         ]
     },
     {
@@ -3760,10 +2653,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "container",
-            "blue"
+            "potion"
         ]
     },
     {
@@ -3772,12 +2662,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "magic",
-            "orange",
-            "yellow",
-            "container"
+            "potion"
         ]
     },
     {
@@ -3786,11 +2671,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "purple",
-            "brown",
-            "container"
+            "lab"
         ]
     },
     {
@@ -3799,10 +2680,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "potion",
-            "alchemy",
-            "container",
-            "blue"
+            "potion"
         ]
     },
     {
@@ -3811,13 +2689,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "alchemy",
-            "equipment",
-            "storage",
-            "container",
-            "brown",
-            "orange",
-            "tool"
+            "lab"
         ]
     },
     {
@@ -3826,11 +2698,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "alchemy",
-            "equipment",
-            "brown",
-            "yellow",
-            "tool"
+            "measuring"
         ]
     },
     {
@@ -3839,10 +2707,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "alchemy",
-            "equipment",
-            "purple",
-            "tool"
+            "lab"
         ]
     },
     {
@@ -3851,11 +2716,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "alchemy",
-            "equipment",
-            "purple",
-            "yellow",
-            "tool"
+            "machine"
         ]
     },
     {
@@ -3864,11 +2725,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "alchemy",
-            "equipment",
-            "orange",
-            "brown",
-            "tool"
+            "utensil"
         ]
     },
     {
@@ -3877,11 +2734,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "alchemy",
-            "equipment",
-            "blue",
-            "purple",
-            "tool"
+            "lab"
         ]
     },
     {
@@ -3890,13 +2743,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "alchemy",
-            "equipment",
-            "beauty",
-            "utensil",
-            "tool",
-            "brown",
-            "purple"
+            "tool"
         ]
     },
     {
@@ -3905,12 +2752,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "alchemy",
-            "equipment",
-            "utensil",
-            "tool",
-            "yellow",
-            "brown"
+            "tool"
         ]
     },
     {
@@ -3919,10 +2761,6 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "alchemy",
-            "equipment",
-            "orange",
-            "brown",
             "tool"
         ]
     },
@@ -3932,11 +2770,6 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "alchemy",
-            "equipment",
-            "star",
-            "orange",
-            "brown",
             "tool"
         ]
     },
@@ -3946,10 +2779,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "alchemy",
-            "equipment",
-            "brown",
-            "tool"
+            "lab"
         ]
     },
     {
@@ -3958,11 +2788,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "alchemy",
-            "equipment",
-            "blue",
-            "purple",
-            "tool"
+            "lab"
         ]
     },
     {
@@ -3971,11 +2797,7 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "alchemy",
-            "equipment",
-            "cream",
-            "brown",
-            "tool"
+            "lab"
         ]
     },
     {
@@ -3984,12 +2806,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "alchemy",
-            "equipment",
-            "magic",
-            "blue",
-            "yellow",
-            "tool"
+            "optics"
         ]
     },
     {
@@ -3998,11 +2815,7 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "magic",
-            "study",
-            "reading",
-            "purple",
-            "brown"
+            "book"
         ]
     },
     {
@@ -4011,11 +2824,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "magic",
-            "study",
-            "reading",
-            "white",
-            "cream"
+            "stationery"
         ]
     },
     {
@@ -4024,9 +2833,7 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "magic",
-            "study",
-            "cream"
+            "map"
         ]
     },
     {
@@ -4035,12 +2842,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "magic",
-            "study",
-            "reading",
-            "structure",
-            "brown",
-            "orange"
+            "tool"
         ]
     },
     {
@@ -4049,11 +2851,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "magic",
-            "study",
-            "flight",
-            "brown",
-            "cream"
+            "furniture"
         ]
     },
     {
@@ -4062,13 +2860,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "magic",
-            "study",
-            "stationery",
-            "animal",
-            "aquatic",
-            "purple",
-            "yellow"
+            "stationery"
         ]
     },
     {
@@ -4077,11 +2869,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "magic",
-            "study",
-            "electronics",
-            "red",
-            "yellow"
+            "stationery"
         ]
     },
     {
@@ -4090,10 +2878,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "magic",
-            "study",
-            "brown",
-            "orange"
+            "storage"
         ]
     },
     {
@@ -4102,9 +2887,7 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "magic",
-            "study",
-            "cream"
+            "stationery"
         ]
     },
     {
@@ -4113,12 +2896,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "magic",
-            "study",
-            "storage",
-            "bag",
-            "brown",
-            "purple"
+            "bag"
         ]
     },
     {
@@ -4127,10 +2905,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "magic",
-            "study",
-            "cream",
-            "brown"
+            "stationery"
         ]
     },
     {
@@ -4139,14 +2914,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "magic",
-            "study",
-            "utensil",
-            "cutlery",
-            "star",
-            "tool",
-            "yellow",
-            "brown"
+            "stationery"
         ]
     },
     {
@@ -4155,10 +2923,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "magic",
-            "study",
-            "brown",
-            "blue"
+            "decor"
         ]
     },
     {
@@ -4167,11 +2932,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "magic",
-            "study",
-            "animal",
-            "mythical",
-            "brown"
+            "stationery"
         ]
     },
     {
@@ -4180,10 +2941,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "astronomy",
-            "celestial",
-            "brown",
-            "yellow"
+            "measuring"
         ]
     },
     {
@@ -4192,10 +2950,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "astronomy",
-            "celestial",
-            "brown",
-            "blue"
+            "optics"
         ]
     },
     {
@@ -4204,9 +2959,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "astronomy",
-            "celestial",
-            "brown"
+            "measuring"
         ]
     },
     {
@@ -4215,10 +2968,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "astronomy",
-            "celestial",
-            "brown",
-            "yellow"
+            "model"
         ]
     },
     {
@@ -4227,9 +2977,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "astronomy",
-            "celestial",
-            "gray"
+            "clock"
         ]
     },
     {
@@ -4238,11 +2986,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "astronomy",
-            "celestial",
-            "jewelry",
-            "blue",
-            "yellow"
+            "jewelry"
         ]
     },
     {
@@ -4251,10 +2995,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "astronomy",
-            "celestial",
-            "blue",
-            "yellow"
+            "decor"
         ]
     },
     {
@@ -4263,10 +3004,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "astronomy",
-            "celestial",
-            "yellow",
-            "blue"
+            "jewelry"
         ]
     },
     {
@@ -4275,11 +3013,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "astronomy",
-            "celestial",
-            "electronics",
-            "blue",
-            "brown"
+            "electronics"
         ]
     },
     {
@@ -4288,12 +3022,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "astronomy",
-            "celestial",
-            "textile",
-            "star",
-            "blue",
-            "brown"
+            "decor"
         ]
     },
     {
@@ -4302,10 +3031,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "astronomy",
-            "celestial",
-            "purple",
-            "blue"
+            "mineral"
         ]
     },
     {
@@ -4314,10 +3040,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "astronomy",
-            "celestial",
-            "yellow",
-            "blue"
+            "measuring"
         ]
     },
     {
@@ -4326,10 +3049,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "astronomy",
-            "celestial",
-            "blue",
-            "brown"
+            "optics"
         ]
     },
     {
@@ -4338,11 +3058,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "astronomy",
-            "celestial",
-            "clock",
-            "brown",
-            "blue"
+            "clock"
         ]
     },
     {
@@ -4351,10 +3067,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "astronomy",
-            "celestial",
-            "brown",
-            "yellow"
+            "decor"
         ]
     },
     {
@@ -4363,10 +3076,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "astronomy",
-            "celestial",
-            "star",
-            "blue"
+            "bedding"
         ]
     },
     {
@@ -4375,10 +3085,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "brown",
-            "white"
+            "jewelry"
         ]
     },
     {
@@ -4387,11 +3094,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "animal",
-            "yellow",
-            "orange"
+            "jewelry"
         ]
     },
     {
@@ -4400,11 +3103,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "animal",
-            "yellow",
-            "brown"
+            "jewelry"
         ]
     },
     {
@@ -4413,12 +3112,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "hair",
-            "flower",
-            "pink",
-            "yellow"
+            "hair"
         ]
     },
     {
@@ -4427,10 +3121,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "yellow",
-            "brown"
+            "jewelry"
         ]
     },
     {
@@ -4439,11 +3130,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "aquatic",
-            "white",
-            "brown"
+            "jewelry"
         ]
     },
     {
@@ -4452,10 +3139,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "white",
-            "brown"
+            "jewelry"
         ]
     },
     {
@@ -4464,10 +3148,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "brown",
-            "yellow"
+            "jewelry"
         ]
     },
     {
@@ -4476,11 +3157,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "heart",
-            "yellow",
-            "brown"
+            "jewelry"
         ]
     },
     {
@@ -4489,11 +3166,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "star",
-            "brown",
-            "yellow"
+            "jewelry"
         ]
     },
     {
@@ -4502,12 +3175,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "animal",
-            "bird",
-            "brown",
-            "white"
+            "headwear"
         ]
     },
     {
@@ -4516,11 +3184,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "flower",
-            "pink",
-            "brown"
+            "jewelry"
         ]
     },
     {
@@ -4529,10 +3193,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "jewelry",
-            "accessory",
-            "yellow",
-            "brown"
+            "headwear"
         ]
     },
     {
@@ -4541,11 +3202,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "jewelry",
-            "accessory",
-            "hair",
-            "pink",
-            "brown"
+            "hair"
         ]
     },
     {
@@ -4554,11 +3211,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "headwear",
-            "purple",
-            "yellow",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4567,10 +3220,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "headwear",
-            "pink",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4579,12 +3229,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "headwear",
-            "jewelry",
-            "cream",
-            "white",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4593,11 +3238,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "headwear",
-            "green",
-            "red",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4606,11 +3247,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "clothing",
-            "headwear",
-            "brown",
-            "yellow",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4619,10 +3256,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "clothing",
-            "headwear",
-            "purple",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4631,13 +3265,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "headwear",
-            "animal",
-            "mythical",
-            "red",
-            "brown",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4646,12 +3274,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "headwear",
-            "flower",
-            "pink",
-            "brown",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4660,11 +3283,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "headwear",
-            "purple",
-            "pink",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4673,11 +3292,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "headwear",
-            "orange",
-            "brown",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4686,11 +3301,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "headwear",
-            "pink",
-            "yellow",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4699,11 +3310,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "headwear",
-            "brown",
-            "white",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4712,12 +3319,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "headwear",
-            "mushroom",
-            "brown",
-            "cream",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4726,13 +3328,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "headwear",
-            "animal",
-            "aquatic",
-            "blue",
-            "yellow",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4741,11 +3337,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "headwear",
-            "yellow",
-            "brown",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4754,12 +3346,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "clothing",
-            "headwear",
-            "bird",
-            "green",
-            "yellow",
-            "hat"
+            "headwear"
         ]
     },
     {
@@ -4768,9 +3355,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "clothing",
-            "fashion",
-            "pink"
+            "clothing"
         ]
     },
     {
@@ -4779,10 +3364,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "clothing",
-            "fashion",
-            "blue",
-            "brown"
+            "clothing"
         ]
     },
     {
@@ -4791,10 +3373,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "fashion",
-            "white",
-            "cream"
+            "clothing"
         ]
     },
     {
@@ -4803,10 +3382,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "fashion",
-            "purple",
-            "brown"
+            "clothing"
         ]
     },
     {
@@ -4815,10 +3391,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "fashion",
-            "purple",
-            "brown"
+            "clothing"
         ]
     },
     {
@@ -4827,12 +3400,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "fashion",
-            "textile",
-            "craft",
-            "white",
-            "brown"
+            "clothing"
         ]
     },
     {
@@ -4841,10 +3409,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "clothing",
-            "fashion",
-            "white",
-            "cream"
+            "clothing"
         ]
     },
     {
@@ -4853,9 +3418,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "fashion",
-            "cream"
+            "clothing"
         ]
     },
     {
@@ -4864,10 +3427,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "fashion",
-            "accessory",
-            "footwear",
-            "blue"
+            "footwear"
         ]
     },
     {
@@ -4876,10 +3436,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "fashion",
-            "accessory",
-            "purple",
-            "white"
+            "accessory"
         ]
     },
     {
@@ -4888,9 +3445,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "fashion",
-            "accessory",
-            "purple"
+            "clothing"
         ]
     },
     {
@@ -4899,12 +3454,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "fashion",
-            "accessory",
-            "storage",
-            "bag",
-            "cream",
-            "white"
+            "bag"
         ]
     },
     {
@@ -4913,9 +3463,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "fashion",
-            "accessory",
-            "pink"
+            "accessory"
         ]
     },
     {
@@ -4924,10 +3472,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "fashion",
-            "cream",
-            "white"
+            "clothing"
         ]
     },
     {
@@ -4936,10 +3481,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "fashion",
-            "red",
-            "brown"
+            "clothing"
         ]
     },
     {
@@ -4948,10 +3490,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "adventure",
-            "travel",
-            "brown",
-            "red"
+            "bedding"
         ]
     },
     {
@@ -4960,10 +3499,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "adventure",
-            "travel",
-            "brown",
-            "orange"
+            "drinkware"
         ]
     },
     {
@@ -4972,10 +3508,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "adventure",
-            "travel",
-            "brown",
-            "green"
+            "bag"
         ]
     },
     {
@@ -4984,10 +3517,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "adventure",
-            "travel",
-            "brown",
-            "orange"
+            "tool"
         ]
     },
     {
@@ -4996,10 +3526,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "adventure",
-            "travel",
-            "gray",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -5008,11 +3535,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "adventure",
-            "travel",
-            "building",
-            "cream",
-            "brown"
+            "tent"
         ]
     },
     {
@@ -5021,11 +3544,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "adventure",
-            "travel",
-            "headwear",
-            "green",
-            "yellow"
+            "headwear"
         ]
     },
     {
@@ -5034,12 +3553,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "adventure",
-            "travel",
-            "clothing",
-            "footwear",
-            "brown",
-            "orange"
+            "footwear"
         ]
     },
     {
@@ -5048,10 +3562,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "adventure",
-            "travel",
-            "brown",
-            "yellow"
+            "storage"
         ]
     },
     {
@@ -5060,12 +3571,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "adventure",
-            "travel",
-            "furniture",
-            "seating",
-            "brown",
-            "purple"
+            "furniture"
         ]
     },
     {
@@ -5074,10 +3580,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "adventure",
-            "travel",
-            "kitchen",
-            "green"
+            "cookware"
         ]
     },
     {
@@ -5086,10 +3589,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "adventure",
-            "travel",
-            "blue",
-            "brown"
+            "tool"
         ]
     },
     {
@@ -5098,9 +3598,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "adventure",
-            "travel",
-            "brown"
+            "tool"
         ]
     },
     {
@@ -5109,10 +3607,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "adventure",
-            "travel",
-            "yellow",
-            "brown"
+            "tool"
         ]
     },
     {
@@ -5121,11 +3616,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "adventure",
-            "travel",
-            "structure",
-            "brown",
-            "orange"
+            "tool"
         ]
     },
     {
@@ -5134,12 +3625,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "adventure",
-            "travel",
-            "storage",
-            "container",
-            "purple",
-            "brown"
+            "tool"
         ]
     },
     {
@@ -5148,11 +3634,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "armor",
-            "equipment",
-            "animal",
-            "yellow",
-            "brown"
+            "armor"
         ]
     },
     {
@@ -5161,10 +3643,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "armor",
-            "equipment",
-            "yellow",
-            "blue"
+            "armor"
         ]
     },
     {
@@ -5173,10 +3652,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "armor",
-            "equipment",
-            "brown",
-            "blue"
+            "armor"
         ]
     },
     {
@@ -5185,11 +3661,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "armor",
-            "equipment",
-            "aquatic",
-            "yellow",
-            "brown"
+            "armor"
         ]
     },
     {
@@ -5198,8 +3670,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "yellow",
-            "purple"
+            "decor"
         ]
     },
     {
@@ -5208,9 +3679,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "equipment",
-            "yellow",
-            "blue"
+            "armor"
         ]
     },
     {
@@ -5219,10 +3688,8 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "clothing",
             "armor",
-            "headwear",
-            "blue"
+            "headwear"
         ]
     },
     {
@@ -5231,9 +3698,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "armor",
-            "brown",
-            "orange"
+            "sports"
         ]
     },
     {
@@ -5242,10 +3707,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "clothing",
-            "armor",
-            "brown",
-            "blue"
+            "storage"
         ]
     },
     {
@@ -5254,10 +3716,8 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "clothing",
             "armor",
-            "headwear",
-            "blue"
+            "mask"
         ]
     },
     {
@@ -5266,9 +3726,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "award",
-            "yellow",
-            "blue"
+            "award"
         ]
     },
     {
@@ -5277,10 +3735,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "clothing",
-            "armor",
-            "red",
-            "brown"
+            "armor"
         ]
     },
     {
@@ -5289,11 +3744,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "clothing",
-            "armor",
-            "bird",
-            "yellow",
-            "brown"
+            "armor"
         ]
     },
     {
@@ -5302,10 +3753,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "clothing",
-            "armor",
-            "brown",
-            "yellow"
+            "clothing"
         ]
     },
     {
@@ -5314,10 +3762,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "adventure",
-            "equipment",
-            "purple",
-            "white"
+            "toy"
         ]
     },
     {
@@ -5326,10 +3771,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "adventure",
-            "equipment",
-            "blue",
-            "purple"
+            "tool"
         ]
     },
     {
@@ -5338,11 +3780,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "adventure",
-            "equipment",
-            "toy",
-            "red",
-            "orange"
+            "toy"
         ]
     },
     {
@@ -5351,13 +3789,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "adventure",
-            "equipment",
-            "toy",
-            "leaf",
-            "plant",
-            "green",
-            "brown"
+            "toy"
         ]
     },
     {
@@ -5366,11 +3798,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "adventure",
-            "equipment",
-            "craft",
-            "purple",
-            "yellow"
+            "toy"
         ]
     },
     {
@@ -5379,11 +3807,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "adventure",
-            "equipment",
-            "toy",
-            "star",
-            "yellow"
+            "toy"
         ]
     },
     {
@@ -5392,11 +3816,8 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "adventure",
-            "equipment",
             "candy",
-            "red",
-            "pink"
+            "dessert"
         ]
     },
     {
@@ -5405,10 +3826,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "adventure",
-            "equipment",
-            "toy",
-            "blue"
+            "toy"
         ]
     },
     {
@@ -5417,12 +3835,8 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "adventure",
-            "equipment",
             "toy",
-            "plush",
-            "purple",
-            "cream"
+            "plush"
         ]
     },
     {
@@ -5431,10 +3845,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "adventure",
-            "equipment",
-            "yellow",
-            "purple"
+            "armor"
         ]
     },
     {
@@ -5443,11 +3854,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "adventure",
-            "equipment",
-            "toy",
-            "purple",
-            "yellow"
+            "toy"
         ]
     },
     {
@@ -5456,11 +3863,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "adventure",
-            "equipment",
-            "toy",
-            "blue",
-            "yellow"
+            "toy"
         ]
     },
     {
@@ -5469,11 +3872,7 @@
         "size": "small",
         "material": "paper",
         "tags": [
-            "adventure",
-            "equipment",
-            "star",
-            "cream",
-            "pink"
+            "toy"
         ]
     },
     {
@@ -5482,11 +3881,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "flower",
-            "yellow",
-            "brown"
+            "wand"
         ]
     },
     {
@@ -5495,10 +3890,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "brown",
-            "cream"
+            "wand"
         ]
     },
     {
@@ -5507,9 +3899,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "blue"
+            "wand"
         ]
     },
     {
@@ -5518,11 +3908,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "mythical",
-            "pink",
-            "purple"
+            "wand"
         ]
     },
     {
@@ -5531,10 +3917,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "flower",
-            "pink"
+            "wand"
         ]
     },
     {
@@ -5543,12 +3926,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "animal",
-            "mythical",
-            "brown",
-            "yellow"
+            "wand"
         ]
     },
     {
@@ -5557,10 +3935,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "purple",
-            "white"
+            "wand"
         ]
     },
     {
@@ -5569,10 +3944,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "brown",
-            "orange"
+            "wand"
         ]
     },
     {
@@ -5581,10 +3953,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "magic",
-            "wand",
-            "yellow",
-            "brown"
+            "wand"
         ]
     },
     {
@@ -5593,13 +3962,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "magic",
-            "wand",
-            "utensil",
-            "cutlery",
-            "tool",
-            "blue",
-            "purple"
+            "wand"
         ]
     },
     {
@@ -5608,11 +3971,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "mushroom",
-            "pink",
-            "cream"
+            "wand"
         ]
     },
     {
@@ -5621,9 +3980,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "white"
+            "wand"
         ]
     },
     {
@@ -5632,10 +3989,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "purple",
-            "pink"
+            "wand"
         ]
     },
     {
@@ -5644,10 +3998,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "magic",
-            "wand",
-            "brown",
-            "green"
+            "wand"
         ]
     },
     {
@@ -5656,10 +4007,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "magic",
-            "wand",
-            "pink",
-            "yellow"
+            "wand"
         ]
     },
     {
@@ -5668,11 +4016,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "fruit",
-            "brown",
-            "yellow"
+            "instrument"
         ]
     },
     {
@@ -5681,10 +4025,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "music",
-            "instrument",
-            "blue",
-            "purple"
+            "instrument"
         ]
     },
     {
@@ -5693,10 +4034,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "brown",
-            "yellow"
+            "instrument"
         ]
     },
     {
@@ -5705,10 +4043,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "cream",
-            "yellow"
+            "instrument"
         ]
     },
     {
@@ -5717,10 +4052,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "orange",
-            "brown"
+            "instrument"
         ]
     },
     {
@@ -5729,10 +4061,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "music",
-            "instrument",
-            "purple",
-            "brown"
+            "instrument"
         ]
     },
     {
@@ -5741,10 +4070,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "cream",
-            "brown"
+            "instrument"
         ]
     },
     {
@@ -5753,11 +4079,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "music",
-            "instrument",
-            "anatomy",
-            "yellow",
-            "brown"
+            "instrument"
         ]
     },
     {
@@ -5766,10 +4088,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "music",
-            "instrument",
-            "brown",
-            "yellow"
+            "instrument"
         ]
     },
     {
@@ -5778,10 +4097,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "brown",
-            "red"
+            "instrument"
         ]
     },
     {
@@ -5790,11 +4106,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "toy",
-            "orange",
-            "yellow"
+            "instrument"
         ]
     },
     {
@@ -5803,10 +4115,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "brown",
-            "orange"
+            "instrument"
         ]
     },
     {
@@ -5815,9 +4124,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "music",
-            "instrument",
-            "purple"
+            "instrument"
         ]
     },
     {
@@ -5826,9 +4133,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "brown"
+            "instrument"
         ]
     },
     {
@@ -5837,10 +4142,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "music",
-            "instrument",
-            "storage",
-            "brown"
+            "instrument"
         ]
     },
     {
@@ -5849,12 +4151,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "performance",
-            "circus",
-            "toy",
-            "brown",
-            "yellow",
-            "entertainment"
+            "toy"
         ]
     },
     {
@@ -5863,15 +4160,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "performance",
-            "circus",
-            "toy",
-            "doll",
-            "animal",
-            "mythical",
-            "brown",
-            "red",
-            "entertainment"
+            "toy"
         ]
     },
     {
@@ -5880,11 +4169,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "performance",
-            "circus",
-            "yellow",
-            "brown",
-            "entertainment"
+            "instrument"
         ]
     },
     {
@@ -5893,11 +4178,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "performance",
-            "circus",
-            "brown",
-            "yellow",
-            "entertainment"
+            "costume",
+            "mask"
         ]
     },
     {
@@ -5906,10 +4188,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "performance",
-            "circus",
-            "purple",
-            "entertainment"
+            "costume",
+            "mask"
         ]
     },
     {
@@ -5918,11 +4198,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "performance",
-            "circus",
-            "yellow",
-            "brown",
-            "entertainment"
+            "instrument"
         ]
     },
     {
@@ -5931,11 +4207,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "performance",
-            "circus",
-            "pink",
-            "brown",
-            "entertainment"
+            "sports"
         ]
     },
     {
@@ -5944,14 +4216,8 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "performance",
-            "circus",
-            "clothing",
-            "headwear",
-            "toy",
-            "red",
-            "pink",
-            "entertainment"
+            "costume",
+            "headwear"
         ]
     },
     {
@@ -5960,14 +4226,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "performance",
-            "circus",
-            "clothing",
-            "animal",
-            "bird",
-            "white",
-            "cream",
-            "entertainment"
+            "costume"
         ]
     },
     {
@@ -5976,11 +4235,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "performance",
-            "circus",
-            "red",
-            "yellow",
-            "entertainment"
+            "sports"
         ]
     },
     {
@@ -5989,11 +4244,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "performance",
-            "circus",
-            "brown",
-            "red",
-            "entertainment"
+            "vehicle"
         ]
     },
     {
@@ -6002,11 +4253,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "miniature",
-            "fairy",
-            "furniture",
-            "brown",
-            "orange"
+            "furniture"
         ]
     },
     {
@@ -6015,11 +4262,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "furniture",
-            "decor",
-            "bedding",
-            "yellow",
-            "purple"
+            "furniture"
         ]
     },
     {
@@ -6028,12 +4271,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "furniture",
-            "decor",
-            "storage",
-            "magic",
-            "brown",
-            "orange"
+            "furniture"
         ]
     },
     {
@@ -6042,8 +4280,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "decor",
-            "purple"
+            "bathtub"
         ]
     },
     {
@@ -6052,11 +4289,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "furniture",
-            "decor",
-            "seating",
-            "white",
-            "purple"
+            "furniture"
         ]
     },
     {
@@ -6065,11 +4298,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "furniture",
-            "decor",
-            "magic",
-            "purple",
-            "yellow"
+            "furniture"
         ]
     },
     {
@@ -6078,9 +4307,7 @@
         "size": "large",
         "material": "glass",
         "tags": [
-            "decor",
-            "blue",
-            "purple"
+            "furniture"
         ]
     },
     {
@@ -6089,12 +4316,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "furniture",
-            "decor",
-            "tree",
-            "plant",
-            "brown",
-            "orange"
+            "furniture"
         ]
     },
     {
@@ -6103,10 +4325,7 @@
         "size": "large",
         "material": "glass",
         "tags": [
-            "decor",
-            "lighting",
-            "purple",
-            "yellow"
+            "lighting"
         ]
     },
     {
@@ -6115,10 +4334,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "furniture",
-            "decor",
-            "yellow",
-            "green"
+            "furniture"
         ]
     },
     {
@@ -6127,10 +4343,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "decor",
-            "magic",
-            "brown",
-            "purple"
+            "sewing"
         ]
     },
     {
@@ -6139,9 +4352,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "decor",
-            "animal",
-            "purple"
+            "furniture"
         ]
     },
     {
@@ -6150,11 +4361,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "decor",
-            "textile",
-            "star",
-            "purple",
-            "white"
+            "rug"
         ]
     },
     {
@@ -6163,13 +4370,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "furniture",
-            "decor",
-            "seating",
-            "animal",
-            "mythical",
-            "yellow",
-            "red"
+            "furniture"
         ]
     },
     {
@@ -6178,10 +4379,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "furniture",
-            "decor",
-            "purple",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -6190,12 +4388,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "royal",
-            "decor",
-            "furniture",
-            "seating",
-            "red",
-            "yellow"
+            "furniture"
         ]
     },
     {
@@ -6204,11 +4397,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "royal",
-            "decor",
-            "furniture",
-            "brown",
-            "red"
+            "furniture"
         ]
     },
     {
@@ -6217,11 +4406,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "royal",
-            "decor",
-            "lighting",
-            "yellow",
-            "brown"
+            "lighting"
         ]
     },
     {
@@ -6230,10 +4415,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "royal",
-            "decor",
-            "cream",
-            "brown"
+            "decor"
         ]
     },
     {
@@ -6242,11 +4424,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "royal",
-            "decor",
-            "structure",
-            "orange",
-            "brown"
+            "decor"
         ]
     },
     {
@@ -6255,11 +4433,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "royal",
-            "decor",
-            "furniture",
-            "red",
-            "yellow"
+            "furniture"
         ]
     },
     {
@@ -6268,13 +4442,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "royal",
-            "decor",
-            "textile",
-            "bedding",
-            "headwear",
-            "yellow",
-            "purple"
+            "cushion"
         ]
     },
     {
@@ -6283,11 +4451,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "royal",
-            "decor",
-            "art",
-            "yellow",
-            "brown"
+            "decor"
         ]
     },
     {
@@ -6296,11 +4460,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "royal",
-            "decor",
-            "animal",
-            "cream",
-            "brown"
+            "decor"
         ]
     },
     {
@@ -6309,11 +4469,7 @@
         "size": "large",
         "material": "glass",
         "tags": [
-            "royal",
-            "decor",
-            "lighting",
-            "blue",
-            "brown"
+            "lighting"
         ]
     },
     {
@@ -6322,12 +4478,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "royal",
-            "decor",
-            "furniture",
-            "seating",
-            "red",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -6336,10 +4487,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "royal",
-            "decor",
-            "pink",
-            "yellow"
+            "rug"
         ]
     },
     {
@@ -6348,12 +4496,7 @@
         "size": "large",
         "material": "glass",
         "tags": [
-            "royal",
-            "decor",
-            "container",
-            "building",
-            "yellow",
-            "brown"
+            "decor"
         ]
     },
     {
@@ -6362,12 +4505,7 @@
         "size": "large",
         "material": "glass",
         "tags": [
-            "royal",
-            "decor",
-            "structure",
-            "flower",
-            "purple",
-            "yellow"
+            "decor"
         ]
     },
     {
@@ -6376,12 +4514,8 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "feast",
-            "food",
-            "headwear",
-            "dessert",
-            "pink",
-            "cream"
+            "cake",
+            "dessert"
         ]
     },
     {
@@ -6390,11 +4524,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "feast",
-            "food",
-            "building",
-            "dessert",
-            "bakery"
+            "cake",
+            "dessert"
         ]
     },
     {
@@ -6403,13 +4534,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "feast",
-            "food",
-            "container",
-            "tableware",
-            "fruit",
-            "purple",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -6418,10 +4543,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "serving",
-            "tableware",
-            "blue",
-            "yellow"
+            "tableware"
         ]
     },
     {
@@ -6430,11 +4552,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "serving",
-            "tableware",
-            "container",
-            "yellow",
-            "brown"
+            "tableware"
         ]
     },
     {
@@ -6443,11 +4561,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "food",
-            "feast",
-            "cheese",
-            "yellow",
-            "orange"
+            "cheese"
         ]
     },
     {
@@ -6456,11 +4570,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "food",
-            "feast",
-            "bakery",
-            "orange",
-            "yellow"
+            "dessert"
         ]
     },
     {
@@ -6469,11 +4579,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "food",
-            "feast",
-            "meat",
-            "brown",
-            "pink"
+            "meat"
         ]
     },
     {
@@ -6482,13 +4588,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "feast",
-            "bakery",
-            "animal",
-            "mythical",
-            "orange",
-            "brown"
+            "bread"
         ]
     },
     {
@@ -6497,11 +4597,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "feast",
-            "bakery",
-            "bread",
-            "orange"
+            "bread"
         ]
     },
     {
@@ -6510,10 +4606,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "cookware",
-            "serving",
-            "purple",
-            "yellow"
+            "tableware"
         ]
     },
     {
@@ -6522,9 +4615,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "food",
-            "feast",
-            "pink"
+            "dessert"
         ]
     },
     {
@@ -6533,13 +4624,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "food",
-            "feast",
-            "bakery",
-            "animal",
-            "bird",
-            "orange",
-            "cream"
+            "dessert"
         ]
     },
     {
@@ -6548,9 +4633,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "food",
-            "feast",
-            "yellow"
+            "fruit"
         ]
     },
     {
@@ -6559,11 +4642,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tavern",
-            "drinkware",
-            "tableware",
-            "brown",
-            "orange"
+            "drinkware"
         ]
     },
     {
@@ -6572,12 +4651,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "tavern",
-            "drinkware",
-            "storage",
-            "tableware",
-            "brown",
-            "orange"
+            "storage"
         ]
     },
     {
@@ -6586,11 +4660,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "tavern",
-            "equipment",
-            "container",
-            "blue",
-            "brown"
+            "cookware"
         ]
     },
     {
@@ -6599,10 +4669,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "tavern",
-            "equipment",
-            "brown",
-            "orange"
+            "decor"
         ]
     },
     {
@@ -6611,12 +4678,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "tavern",
-            "equipment",
-            "furniture",
-            "seating",
-            "brown",
-            "red"
+            "furniture"
         ]
     },
     {
@@ -6625,12 +4687,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "tavern",
-            "equipment",
-            "drinkware",
-            "tableware",
-            "orange",
-            "brown"
+            "tableware"
         ]
     },
     {
@@ -6639,10 +4696,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "tavern",
-            "equipment",
-            "brown",
-            "orange"
+            "utensil"
         ]
     },
     {
@@ -6651,11 +4705,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "food",
-            "tavern",
-            "meat",
-            "red",
-            "brown"
+            "meat"
         ]
     },
     {
@@ -6664,12 +4714,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "tavern",
-            "utensil",
-            "tool",
-            "red",
-            "brown"
+            "meat"
         ]
     },
     {
@@ -6678,12 +4723,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "tavern",
-            "container",
-            "tableware",
-            "vegetable",
-            "brown"
+            "meal"
         ]
     },
     {
@@ -6692,13 +4732,8 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "tavern",
-            "utensil",
             "cutlery",
-            "cheese",
-            "tool",
-            "blue",
-            "brown"
+            "utensil"
         ]
     },
     {
@@ -6707,10 +4742,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "tavern",
-            "storage",
-            "brown",
-            "orange"
+            "hardware"
         ]
     },
     {
@@ -6719,10 +4751,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "tavern",
-            "container",
-            "cream",
-            "green"
+            "storage"
         ]
     },
     {
@@ -6731,13 +4760,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "food",
-            "bread",
-            "storage",
-            "container",
-            "bakery",
-            "orange",
-            "brown"
+            "bread"
         ]
     },
     {
@@ -6746,10 +4769,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "tavern",
-            "supplies",
-            "brown",
-            "yellow"
+            "tableware"
         ]
     },
     {
@@ -6758,10 +4778,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "tavern",
-            "supplies",
-            "brown",
-            "orange"
+            "fuel"
         ]
     },
     {
@@ -6770,13 +4787,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
-            "hair",
             "candy",
-            "yellow",
-            "purple"
+            "dessert"
         ]
     },
     {
@@ -6785,13 +4797,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
             "candy",
-            "star",
-            "yellow",
-            "purple"
+            "dessert"
         ]
     },
     {
@@ -6800,13 +4807,8 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
-            "mythical",
-            "magic",
-            "pink",
-            "purple"
+            "candy",
+            "dessert"
         ]
     },
     {
@@ -6815,12 +4817,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
             "candy",
-            "blue",
-            "purple"
+            "dessert"
         ]
     },
     {
@@ -6829,10 +4827,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
-            "green"
+            "dessert"
         ]
     },
     {
@@ -6841,12 +4836,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
-            "bakery",
-            "orange",
-            "brown"
+            "cookie",
+            "dessert"
         ]
     },
     {
@@ -6855,10 +4846,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
-            "purple"
+            "cookie",
+            "dessert"
         ]
     },
     {
@@ -6867,13 +4856,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
-            "animal",
-            "mythical",
-            "brown",
-            "pink"
+            "dessert"
         ]
     },
     {
@@ -6882,13 +4865,8 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
             "candy",
-            "chocolate",
-            "red",
-            "brown"
+            "dessert"
         ]
     },
     {
@@ -6897,13 +4875,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
-            "animal",
-            "mythical",
-            "pink",
-            "blue"
+            "dessert"
         ]
     },
     {
@@ -6912,16 +4884,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
-            "clothing",
-            "headwear",
-            "chocolate",
-            "mythical",
-            "magic",
-            "brown",
-            "red"
+            "candy",
+            "dessert"
         ]
     },
     {
@@ -6930,13 +4894,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
-            "headwear",
-            "bakery",
-            "pink",
-            "orange"
+            "dessert"
         ]
     },
     {
@@ -6945,12 +4903,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
-            "aquatic",
-            "mythical",
-            "teal"
+            "cake",
+            "dessert"
         ]
     },
     {
@@ -6959,13 +4913,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
             "candy",
-            "magic",
-            "yellow",
-            "brown"
+            "dessert"
         ]
     },
     {
@@ -6974,13 +4923,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
-            "building",
-            "christmas",
-            "orange",
-            "purple"
+            "gingerbread",
+            "dessert"
         ]
     },
     {
@@ -6989,12 +4933,8 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "sweet",
             "candy",
-            "magic",
-            "pink"
+            "dessert"
         ]
     },
     {
@@ -7003,10 +4943,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "craft",
-            "blacksmith",
-            "blue",
-            "metalwork"
+            "tool"
         ]
     },
     {
@@ -7015,12 +4952,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "craft",
-            "blacksmith",
-            "clothing",
-            "brown",
-            "orange",
-            "metalwork"
+            "clothing"
         ]
     },
     {
@@ -7029,10 +4961,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "craft",
-            "blacksmith",
-            "blue",
-            "metalwork"
+            "metal"
         ]
     },
     {
@@ -7041,11 +4970,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "craft",
-            "blacksmith",
-            "blue",
-            "brown",
-            "metalwork"
+            "tool"
         ]
     },
     {
@@ -7054,11 +4979,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "craft",
-            "blacksmith",
-            "purple",
-            "blue",
-            "metalwork"
+            "storage"
         ]
     },
     {
@@ -7067,10 +4988,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "craft",
-            "blacksmith",
-            "blue",
-            "metalwork"
+            "tool"
         ]
     },
     {
@@ -7079,11 +4997,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "craft",
-            "blacksmith",
-            "blue",
-            "purple",
-            "metalwork"
+            "tool"
         ]
     },
     {
@@ -7092,10 +5006,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "craft",
-            "blacksmith",
-            "blue",
-            "metalwork"
+            "hardware"
         ]
     },
     {
@@ -7104,11 +5015,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "craft",
-            "blacksmith",
-            "blue",
-            "purple",
-            "metalwork"
+            "tool"
         ]
     },
     {
@@ -7117,11 +5024,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "mining",
-            "equipment",
-            "toy",
-            "blue",
-            "brown"
+            "toy"
         ]
     },
     {
@@ -7130,12 +5033,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "mining",
-            "equipment",
-            "utensil",
-            "tool",
-            "brown",
-            "orange"
+            "tool"
         ]
     },
     {
@@ -7144,10 +5042,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "mining",
-            "equipment",
-            "kitchen",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -7156,9 +5051,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "mining",
-            "equipment",
-            "blue"
+            "tool"
         ]
     },
     {
@@ -7167,10 +5060,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "craft",
-            "sewing",
-            "brown",
-            "orange"
+            "sewing"
         ]
     },
     {
@@ -7179,10 +5069,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "craft",
-            "sewing",
-            "brown",
-            "yellow"
+            "sewing"
         ]
     },
     {
@@ -7191,10 +5078,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "craft",
-            "sewing",
-            "white",
-            "brown"
+            "sewing"
         ]
     },
     {
@@ -7203,13 +5087,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "craft",
-            "sewing",
-            "stationery",
-            "leaf",
-            "plant",
-            "green",
-            "yellow"
+            "sewing"
         ]
     },
     {
@@ -7218,10 +5096,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "craft",
-            "sewing",
-            "mushroom",
-            "red"
+            "sewing"
         ]
     },
     {
@@ -7230,10 +5105,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "craft",
-            "sewing",
-            "purple",
-            "yellow"
+            "sewing"
         ]
     },
     {
@@ -7242,10 +5114,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "craft",
-            "sewing",
-            "clothing",
-            "purple"
+            "sewing"
         ]
     },
     {
@@ -7254,10 +5123,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "craft",
-            "sewing",
-            "yellow",
-            "brown"
+            "sewing"
         ]
     },
     {
@@ -7266,9 +5132,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "craft",
-            "sewing",
-            "pink"
+            "sewing"
         ]
     },
     {
@@ -7277,12 +5141,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "craft",
-            "sewing",
-            "textile",
-            "bedding",
-            "pink",
-            "purple"
+            "bedding"
         ]
     },
     {
@@ -7291,10 +5150,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "craft",
-            "sewing",
-            "textile",
-            "brown"
+            "sewing"
         ]
     },
     {
@@ -7303,12 +5159,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "craft",
-            "sewing",
-            "flight",
-            "plant",
-            "brown",
-            "yellow"
+            "sewing"
         ]
     },
     {
@@ -7317,13 +5168,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "craft",
-            "sewing",
-            "storage",
-            "animal",
-            "mythical",
-            "purple",
-            "yellow"
+            "sewing"
         ]
     },
     {
@@ -7332,11 +5177,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "craft",
-            "sewing",
-            "textile",
-            "brown",
-            "white"
+            "sewing"
         ]
     },
     {
@@ -7345,9 +5186,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "craft",
-            "sewing",
-            "pink"
+            "sewing"
         ]
     },
     {
@@ -7356,10 +5195,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "craft",
-            "art",
-            "brown",
-            "orange"
+            "art"
         ]
     },
     {
@@ -7368,10 +5204,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "craft",
-            "art",
-            "orange",
-            "brown"
+            "art"
         ]
     },
     {
@@ -7380,9 +5213,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "craft",
-            "art",
-            "blue"
+            "tableware"
         ]
     },
     {
@@ -7391,11 +5222,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "craft",
-            "art",
-            "container",
-            "animal",
-            "green"
+            "tableware"
         ]
     },
     {
@@ -7404,11 +5231,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "craft",
-            "art",
-            "tableware",
-            "blue",
-            "yellow"
+            "tableware"
         ]
     },
     {
@@ -7417,12 +5240,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "craft",
-            "art",
-            "animal",
-            "mythical",
-            "white",
-            "red"
+            "decor"
         ]
     },
     {
@@ -7431,12 +5249,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "craft",
-            "art",
-            "container",
-            "tableware",
-            "purple",
-            "yellow"
+            "tableware"
         ]
     },
     {
@@ -7445,10 +5258,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "craft",
-            "art",
-            "brown",
-            "white"
+            "art"
         ]
     },
     {
@@ -7457,10 +5267,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "craft",
-            "art",
-            "orange",
-            "brown"
+            "art"
         ]
     },
     {
@@ -7469,9 +5276,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "craft",
-            "art",
-            "cream"
+            "art"
         ]
     },
     {
@@ -7480,10 +5285,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "craft",
-            "art",
-            "white",
-            "cream"
+            "decor"
         ]
     },
     {
@@ -7492,9 +5294,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "craft",
-            "art",
-            "purple"
+            "tool"
         ]
     },
     {
@@ -7503,10 +5303,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "craft",
-            "art",
-            "cream",
-            "green"
+            "mask"
         ]
     },
     {
@@ -7515,11 +5312,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "craft",
-            "art",
-            "storage",
-            "container",
-            "blue"
+            "art"
         ]
     },
     {
@@ -7528,11 +5321,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "animal",
-            "stable",
-            "purple",
-            "brown",
-            "horse"
+            "tack"
         ]
     },
     {
@@ -7541,11 +5330,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "animal",
-            "stable",
-            "hair",
-            "purple",
-            "horse"
+            "tack"
         ]
     },
     {
@@ -7554,13 +5339,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "animal",
-            "stable",
-            "storage",
-            "container",
-            "brown",
-            "orange",
-            "horse"
+            "storage"
         ]
     },
     {
@@ -7569,11 +5348,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "animal",
-            "stable",
-            "purple",
-            "yellow",
-            "horse"
+            "tack"
         ]
     },
     {
@@ -7582,10 +5357,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "travel",
-            "airship",
-            "brown",
-            "red"
+            "measuring"
         ]
     },
     {
@@ -7594,9 +5366,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "travel",
-            "airship",
-            "brown"
+            "eyewear"
         ]
     },
     {
@@ -7605,10 +5375,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "travel",
-            "airship",
-            "clothing",
-            "brown"
+            "clothing"
         ]
     },
     {
@@ -7617,10 +5384,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "travel",
-            "airship",
-            "yellow",
-            "brown"
+            "measuring"
         ]
     },
     {
@@ -7629,10 +5393,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "travel",
-            "airship",
-            "yellow",
-            "white"
+            "measuring"
         ]
     },
     {
@@ -7641,10 +5402,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "pirate",
-            "nautical",
-            "purple",
-            "sea"
+            "headwear"
         ]
     },
     {
@@ -7653,11 +5411,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "pirate",
-            "nautical",
-            "red",
-            "brown",
-            "sea"
+            "costume"
         ]
     },
     {
@@ -7666,13 +5420,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "pirate",
-            "nautical",
-            "vehicle",
-            "boat",
-            "brown",
-            "orange",
-            "sea"
+            "hardware"
         ]
     },
     {
@@ -7681,10 +5429,7 @@
         "size": "medium",
         "material": "paper",
         "tags": [
-            "pirate",
-            "nautical",
-            "cream",
-            "sea"
+            "map"
         ]
     },
     {
@@ -7693,11 +5438,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "pirate",
-            "nautical",
-            "container",
-            "blue",
-            "sea"
+            "stationery"
         ]
     },
     {
@@ -7706,13 +5447,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "pirate",
-            "nautical",
-            "animal",
-            "bird",
-            "brown",
-            "orange",
-            "sea"
+            "animal-care"
         ]
     },
     {
@@ -7721,12 +5456,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "pirate",
-            "nautical",
-            "skeleton",
-            "anatomy",
-            "purple",
-            "sea"
+            "decor"
         ]
     },
     {
@@ -7735,12 +5465,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "pirate",
-            "nautical",
-            "toy",
-            "brown",
-            "orange",
-            "sea"
+            "toy"
         ]
     },
     {
@@ -7749,11 +5474,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "pirate",
-            "nautical",
-            "blue",
-            "brown",
-            "sea"
+            "tool"
         ]
     },
     {
@@ -7762,13 +5483,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "ocean",
-            "mermaid",
-            "furniture",
-            "seating",
-            "aquatic",
-            "pink",
-            "underwater"
+            "furniture"
         ]
     },
     {
@@ -7777,13 +5492,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "ocean",
-            "mermaid",
-            "furniture",
-            "bedding",
-            "aquatic",
-            "white",
-            "underwater"
+            "furniture"
         ]
     },
     {
@@ -7792,12 +5501,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "ocean",
-            "mermaid",
-            "jewelry",
-            "white",
-            "brown",
-            "underwater"
+            "jewelry"
         ]
     },
     {
@@ -7806,11 +5510,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "ocean",
-            "mermaid",
-            "aquatic",
-            "teal",
-            "underwater"
+            "grooming"
         ]
     },
     {
@@ -7819,12 +5519,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "ocean",
-            "mermaid",
-            "aquatic",
-            "pink",
-            "white",
-            "underwater"
+            "accessory"
         ]
     },
     {
@@ -7833,13 +5528,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "ocean",
-            "mermaid",
-            "aquatic",
-            "mythical",
-            "teal",
-            "purple",
-            "underwater"
+            "costume"
         ]
     },
     {
@@ -7848,11 +5537,7 @@
         "size": "medium",
         "material": "glass",
         "tags": [
-            "ocean",
-            "mermaid",
-            "headwear",
-            "yellow",
-            "underwater"
+            "headwear"
         ]
     },
     {
@@ -7861,12 +5546,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "ocean",
-            "mermaid",
-            "bag",
-            "aquatic",
-            "white",
-            "underwater"
+            "bag"
         ]
     },
     {
@@ -7875,13 +5555,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "ocean",
-            "mermaid",
-            "furniture",
-            "seating",
-            "aquatic",
-            "yellow",
-            "underwater"
+            "furniture"
         ]
     },
     {
@@ -7890,13 +5564,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "ocean",
-            "mermaid",
-            "music",
-            "aquatic",
-            "cream",
-            "brown",
-            "underwater"
+            "instrument"
         ]
     },
     {
@@ -7905,12 +5573,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "ocean",
-            "mermaid",
-            "jewelry",
-            "aquatic",
-            "purple",
-            "underwater"
+            "treasure"
         ]
     },
     {
@@ -7919,13 +5582,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "ocean",
-            "mermaid",
-            "lighting",
-            "aquatic",
-            "brown",
-            "cream",
-            "underwater"
+            "lighting"
         ]
     },
     {
@@ -7934,10 +5591,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "ocean",
-            "treasure",
-            "headwear",
-            "brown"
+            "headwear"
         ]
     },
     {
@@ -7946,10 +5600,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "ocean",
-            "treasure",
-            "container",
-            "brown"
+            "treasure"
         ]
     },
     {
@@ -7958,11 +5609,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "ocean",
-            "treasure",
-            "aquatic",
-            "brown",
-            "pink"
+            "hardware"
         ]
     },
     {
@@ -7971,12 +5618,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "ocean",
-            "treasure",
-            "jewelry",
-            "animal",
-            "aquatic",
-            "brown"
+            "jewelry"
         ]
     },
     {
@@ -7985,9 +5627,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "ocean",
-            "treasure",
-            "cream"
+            "shell"
         ]
     },
     {
@@ -7996,11 +5636,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "ocean",
-            "treasure",
-            "seafood",
-            "white",
-            "purple"
+            "shell"
         ]
     },
     {
@@ -8009,11 +5645,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "ocean",
-            "treasure",
-            "animal",
-            "aquatic",
-            "teal"
+            "decor"
         ]
     },
     {
@@ -8022,12 +5654,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "ocean",
-            "treasure",
-            "animal",
-            "aquatic",
-            "orange",
-            "yellow"
+            "specimen"
         ]
     },
     {
@@ -8036,11 +5663,7 @@
         "size": "large",
         "material": "glass",
         "tags": [
-            "ocean",
-            "treasure",
-            "lighting",
-            "aquatic",
-            "purple"
+            "lighting"
         ]
     },
     {
@@ -8049,9 +5672,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "ocean",
-            "treasure",
-            "cream"
+            "treasure"
         ]
     },
     {
@@ -8060,12 +5681,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "desert",
-            "royal",
-            "furniture",
-            "seating",
-            "yellow",
-            "brown"
+            "furniture"
         ]
     },
     {
@@ -8074,10 +5690,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "desert",
-            "royal",
-            "yellow",
-            "brown"
+            "treasure"
         ]
     },
     {
@@ -8086,13 +5699,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "desert",
-            "royal",
-            "animal",
-            "insect",
-            "aquatic",
-            "red",
-            "yellow"
+            "stationery"
         ]
     },
     {
@@ -8101,11 +5708,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "desert",
-            "royal",
-            "container",
-            "blue",
-            "brown"
+            "beauty"
         ]
     },
     {
@@ -8114,10 +5717,7 @@
         "size": "large",
         "material": "glass",
         "tags": [
-            "desert",
-            "royal",
-            "container",
-            "blue"
+            "magic"
         ]
     },
     {
@@ -8126,10 +5726,7 @@
         "size": "medium",
         "material": "metal",
         "tags": [
-            "desert",
-            "royal",
-            "yellow",
-            "brown"
+            "fragrance"
         ]
     },
     {
@@ -8138,10 +5735,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "desert",
-            "royal",
-            "red",
-            "green"
+            "fruit"
         ]
     },
     {
@@ -8150,13 +5744,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "winter",
-            "ice",
-            "animal",
-            "bird",
-            "blue",
-            "teal",
-            "frozen"
+            "decor"
         ]
     },
     {
@@ -8165,12 +5753,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "winter",
-            "ice",
-            "seasonal",
-            "blue",
-            "teal",
-            "frozen"
+            "jewelry"
         ]
     },
     {
@@ -8179,12 +5762,8 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "winter",
-            "ice",
-            "clothing",
             "footwear",
-            "blue",
-            "frozen"
+            "sports"
         ]
     },
     {
@@ -8193,13 +5772,8 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "winter",
-            "ice",
             "flower",
-            "seasonal",
-            "blue",
-            "teal",
-            "frozen"
+            "plant"
         ]
     },
     {
@@ -8208,10 +5782,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "winter",
-            "ice",
-            "blue",
-            "frozen"
+            "decor"
         ]
     },
     {
@@ -8220,10 +5791,6 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "winter",
-            "ice",
-            "blue",
-            "frozen",
             "living-creature"
         ]
     },
@@ -8233,12 +5800,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "fire",
-            "volcano",
-            "heart",
-            "yellow",
-            "orange",
-            "lava"
+            "magic"
         ]
     },
     {
@@ -8247,11 +5809,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "fire",
-            "volcano",
-            "orange",
-            "yellow",
-            "lava"
+            "mineral"
         ]
     },
     {
@@ -8260,12 +5818,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "fire",
-            "volcano",
-            "mythical",
-            "brown",
-            "orange",
-            "lava"
+            "nest"
         ]
     },
     {
@@ -8274,10 +5827,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "fire",
-            "volcano",
-            "purple",
-            "lava"
+            "character"
         ]
     },
     {
@@ -8286,11 +5836,6 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "fire",
-            "volcano",
-            "purple",
-            "pink",
-            "lava",
             "living-creature"
         ]
     },
@@ -8300,12 +5845,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "fire",
-            "volcano",
             "insect",
-            "red",
-            "orange",
-            "lava",
             "living-creature"
         ]
     },
@@ -8315,13 +5855,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "sky",
-            "cloud",
-            "furniture",
-            "seating",
-            "flight",
-            "white",
-            "cream"
+            "furniture"
         ]
     },
     {
@@ -8330,10 +5864,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "sky",
-            "cloud",
-            "furniture",
-            "purple"
+            "furniture"
         ]
     },
     {
@@ -8342,9 +5873,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "sky",
-            "cloud",
-            "blue"
+            "mineral"
         ]
     },
     {
@@ -8353,10 +5882,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "temple",
-            "ancient",
-            "cream",
-            "brown"
+            "calendar"
         ]
     },
     {
@@ -8365,9 +5891,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "temple",
-            "ancient",
-            "brown"
+            "decor"
         ]
     },
     {
@@ -8376,9 +5900,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "temple",
-            "ancient",
-            "brown"
+            "instrument"
         ]
     },
     {
@@ -8387,12 +5909,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "temple",
-            "ancient",
-            "textile",
-            "bedding",
-            "pink",
-            "red"
+            "cushion"
         ]
     },
     {
@@ -8401,10 +5918,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "temple",
-            "ancient",
-            "white",
-            "gray"
+            "furniture"
         ]
     },
     {
@@ -8413,12 +5927,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "temple",
-            "ancient",
-            "container",
-            "tableware",
-            "yellow",
-            "brown"
+            "tableware"
         ]
     },
     {
@@ -8427,10 +5936,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "dungeon",
-            "adventure",
-            "yellow",
-            "brown"
+            "hardware"
         ]
     },
     {
@@ -8439,12 +5945,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "dungeon",
-            "adventure",
-            "lighting",
-            "structure",
-            "brown",
-            "orange"
+            "lighting"
         ]
     },
     {
@@ -8453,12 +5954,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "dungeon",
-            "adventure",
-            "storage",
-            "container",
-            "brown",
-            "orange"
+            "storage"
         ]
     },
     {
@@ -8467,11 +5963,7 @@
         "size": "medium",
         "material": "hard",
         "tags": [
-            "game",
-            "puzzle",
-            "red",
-            "brown",
-            "brain-teaser"
+            "game"
         ]
     },
     {
@@ -8480,11 +5972,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "game",
-            "puzzle",
-            "purple",
-            "yellow",
-            "brain-teaser"
+            "game"
         ]
     },
     {
@@ -8493,13 +5981,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "game",
-            "puzzle",
-            "storage",
-            "container",
-            "brown",
-            "yellow",
-            "brain-teaser"
+            "storage"
         ]
     },
     {
@@ -8508,11 +5990,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "game",
-            "puzzle",
-            "brown",
-            "yellow",
-            "brain-teaser"
+            "game"
         ]
     },
     {
@@ -8521,11 +5999,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "puzzle",
-            "yellow",
-            "purple",
-            "brain-teaser"
+            "game"
         ]
     },
     {
@@ -8534,11 +6008,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "game",
-            "puzzle",
-            "yellow",
-            "brown",
-            "brain-teaser"
+            "toy"
         ]
     },
     {
@@ -8547,11 +6017,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "game",
-            "puzzle",
-            "cream",
-            "brown",
-            "brain-teaser"
+            "game"
         ]
     },
     {
@@ -8560,10 +6026,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "puzzle",
-            "blue",
-            "brain-teaser"
+            "game"
         ]
     },
     {
@@ -8572,12 +6035,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "puzzle",
-            "animal",
-            "aquatic",
-            "green",
-            "brain-teaser"
+            "game"
         ]
     },
     {
@@ -8586,11 +6044,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "puzzle",
-            "purple",
-            "blue",
-            "brain-teaser"
+            "game"
         ]
     },
     {
@@ -8599,13 +6053,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "game",
-            "puzzle",
-            "jewelry",
-            "reading",
-            "yellow",
-            "brown",
-            "brain-teaser"
+            "jewelry"
         ]
     },
     {
@@ -8614,10 +6062,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "brown",
-            "orange"
+            "game"
         ]
     },
     {
@@ -8626,11 +6071,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "cream",
-            "white",
-            "chess"
+            "game"
         ]
     },
     {
@@ -8639,11 +6080,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "brown",
-            "yellow",
-            "chess"
+            "game"
         ]
     },
     {
@@ -8652,11 +6089,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "cream",
-            "brown",
-            "chess"
+            "game"
         ]
     },
     {
@@ -8665,11 +6098,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "cream",
-            "brown",
-            "chess"
+            "game"
         ]
     },
     {
@@ -8678,12 +6107,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "animal",
-            "mythical",
-            "red",
-            "yellow"
+            "game"
         ]
     },
     {
@@ -8692,10 +6116,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "blue",
-            "purple"
+            "game"
         ]
     },
     {
@@ -8704,10 +6125,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "brown",
-            "blue"
+            "game"
         ]
     },
     {
@@ -8716,11 +6134,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "storage",
-            "brown",
-            "orange"
+            "game"
         ]
     },
     {
@@ -8729,9 +6143,7 @@
         "size": "small",
         "material": "paper",
         "tags": [
-            "game",
-            "tabletop",
-            "purple"
+            "game"
         ]
     },
     {
@@ -8740,12 +6152,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "wood",
-            "brown",
-            "yellow",
-            "container"
+            "game"
         ]
     },
     {
@@ -8754,10 +6161,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "orange",
-            "brown"
+            "game"
         ]
     },
     {
@@ -8766,11 +6170,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "building",
-            "brown",
-            "cream"
+            "game"
         ]
     },
     {
@@ -8779,10 +6179,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "brown",
-            "orange"
+            "game"
         ]
     },
     {
@@ -8791,13 +6188,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "game",
-            "tabletop",
-            "storage",
-            "container",
-            "monster",
-            "yellow",
-            "brown"
+            "character"
         ]
     },
     {
@@ -8806,12 +6197,7 @@
         "size": "large",
         "material": "paper",
         "tags": [
-            "toy",
-            "play",
-            "animal",
-            "mythical",
-            "red",
-            "yellow"
+            "toy"
         ]
     },
     {
@@ -8820,11 +6206,7 @@
         "size": "small",
         "material": "paper",
         "tags": [
-            "toy",
-            "play",
-            "building",
-            "purple",
-            "cream"
+            "toy"
         ]
     },
     {
@@ -8833,12 +6215,7 @@
         "size": "medium",
         "material": "soft",
         "tags": [
-            "toy",
-            "play",
-            "animal",
-            "mythical",
-            "white",
-            "purple"
+            "toy"
         ]
     },
     {
@@ -8847,11 +6224,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "toy",
-            "play",
-            "wood",
-            "brown",
-            "orange"
+            "toy"
         ]
     },
     {
@@ -8860,11 +6233,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "toy",
-            "play",
-            "mythical",
-            "brown",
-            "orange"
+            "toy"
         ]
     },
     {
@@ -8874,11 +6243,7 @@
         "material": "soft",
         "tags": [
             "toy",
-            "play",
-            "plush",
-            "mythical",
-            "monster",
-            "green"
+            "plush"
         ]
     },
     {
@@ -8887,13 +6252,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "toy",
-            "play",
-            "storage",
-            "container",
-            "magic",
-            "purple",
-            "brown"
+            "toy"
         ]
     },
     {
@@ -8902,10 +6261,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "toy",
-            "play",
-            "animal",
-            "brown"
+            "toy"
         ]
     },
     {
@@ -8914,12 +6270,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "toy",
-            "play",
-            "animal",
-            "mythical",
-            "red",
-            "brown"
+            "toy"
         ]
     },
     {
@@ -8928,11 +6279,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "toy",
-            "play",
-            "doll",
-            "brown",
-            "orange"
+            "toy"
         ]
     },
     {
@@ -8941,12 +6288,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "toy",
-            "play",
-            "vehicle",
-            "wheeled",
-            "brown",
-            "orange"
+            "toy"
         ]
     },
     {
@@ -8955,11 +6297,7 @@
         "size": "large",
         "material": "paper",
         "tags": [
-            "toy",
-            "play",
-            "animal",
-            "brown",
-            "red"
+            "costume"
         ]
     },
     {
@@ -8968,10 +6306,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "toy",
-            "play",
-            "blue",
-            "purple"
+            "toy"
         ]
     },
     {
@@ -8980,10 +6315,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "toy",
-            "play",
-            "purple",
-            "red"
+            "toy"
         ]
     },
     {
@@ -8992,11 +6324,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "toy",
-            "play",
-            "breakfast",
-            "brown",
-            "yellow"
+            "toy"
         ]
     },
     {
@@ -9005,10 +6333,7 @@
         "size": "small",
         "material": "paper",
         "tags": [
-            "mail",
-            "delivery",
-            "cream",
-            "brown"
+            "stationery"
         ]
     },
     {
@@ -9017,11 +6342,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "mail",
-            "delivery",
-            "storage",
-            "brown",
-            "red"
+            "bag"
         ]
     },
     {
@@ -9030,12 +6351,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "mail",
-            "delivery",
-            "animal",
-            "aquatic",
-            "green",
-            "yellow"
+            "stationery"
         ]
     },
     {
@@ -9044,9 +6360,7 @@
         "size": "small",
         "material": "paper",
         "tags": [
-            "mail",
-            "delivery",
-            "white"
+            "stationery"
         ]
     },
     {
@@ -9055,10 +6369,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "mail",
-            "delivery",
-            "storage",
-            "brown"
+            "storage"
         ]
     },
     {
@@ -9067,11 +6378,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "mail",
-            "delivery",
-            "bag",
-            "purple",
-            "blue",
+            "bird",
             "living-creature"
         ]
     },
@@ -9081,12 +6388,7 @@
         "size": "small",
         "material": "paper",
         "tags": [
-            "mail",
-            "delivery",
-            "stationery",
-            "flight",
-            "white",
-            "blue"
+            "stationery"
         ]
     },
     {
@@ -9095,9 +6397,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "mail",
-            "delivery",
-            "purple"
+            "stationery"
         ]
     },
     {
@@ -9106,12 +6406,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "mail",
-            "delivery",
-            "storage",
-            "bag",
-            "brown",
-            "orange"
+            "bag"
         ]
     },
     {
@@ -9120,10 +6415,7 @@
         "size": "small",
         "material": "paper",
         "tags": [
-            "mail",
-            "delivery",
-            "red",
-            "cream"
+            "gift"
         ]
     },
     {
@@ -9132,11 +6424,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "mail",
-            "delivery",
-            "music",
-            "brown",
-            "red"
+            "instrument"
         ]
     },
     {
@@ -9145,10 +6433,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "mail",
-            "delivery",
-            "yellow",
-            "brown"
+            "instrument"
         ]
     },
     {
@@ -9157,11 +6442,7 @@
         "size": "small",
         "material": "paper",
         "tags": [
-            "mail",
-            "delivery",
-            "animal",
-            "insect",
-            "white"
+            "stationery"
         ]
     },
     {
@@ -9170,10 +6451,7 @@
         "size": "small",
         "material": "metal",
         "tags": [
-            "market",
-            "trade",
-            "brown",
-            "purple"
+            "measuring"
         ]
     },
     {
@@ -9182,10 +6460,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "market",
-            "trade",
-            "brown",
-            "orange"
+            "tool"
         ]
     },
     {
@@ -9194,11 +6469,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "market",
-            "trade",
-            "storage",
-            "orange",
-            "brown"
+            "storage"
         ]
     },
     {
@@ -9207,10 +6478,8 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "market",
-            "trade",
-            "yellow",
-            "brown"
+            "bird",
+            "living-creature"
         ]
     },
     {
@@ -9219,10 +6488,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "market",
-            "trade",
-            "yellow",
-            "brown"
+            "eyewear"
         ]
     },
     {
@@ -9231,14 +6497,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "market",
-            "trade",
-            "storage",
-            "container",
-            "animal",
-            "aquatic",
-            "blue",
-            "brown"
+            "storage"
         ]
     },
     {
@@ -9247,11 +6506,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "market",
-            "trade",
-            "lighting",
-            "brown",
-            "orange"
+            "lighting"
         ]
     },
     {
@@ -9260,11 +6515,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "baby",
-            "nursery",
-            "toy",
-            "breakfast",
-            "infant"
+            "toy"
         ]
     },
     {
@@ -9273,16 +6524,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "baby",
-            "nursery",
-            "storage",
-            "container",
-            "breakfast",
-            "animal",
-            "mythical",
-            "orange",
-            "brown",
-            "infant"
+            "storage"
         ]
     },
     {
@@ -9291,11 +6533,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "baby",
-            "nursery",
-            "purple",
-            "cream",
-            "infant"
+            "tack"
         ]
     },
     {
@@ -9304,10 +6542,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "baby",
-            "nursery",
-            "purple",
-            "infant"
+            "drinkware"
         ]
     },
     {
@@ -9316,14 +6551,8 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "baby",
-            "nursery",
             "toy",
-            "plush",
-            "animal",
-            "mythical",
-            "red",
-            "infant"
+            "plush"
         ]
     },
     {
@@ -9332,12 +6561,7 @@
         "size": "large",
         "material": "metal",
         "tags": [
-            "baby",
-            "nursery",
-            "lighting",
-            "brown",
-            "orange",
-            "infant"
+            "lighting"
         ]
     },
     {
@@ -9346,13 +6570,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "baby",
-            "nursery",
-            "furniture",
-            "seating",
-            "aquatic",
-            "purple",
-            "infant"
+            "furniture"
         ]
     },
     {
@@ -9361,11 +6579,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "baby",
-            "nursery",
-            "red",
-            "brown",
-            "infant"
+            "baby"
         ]
     },
     {
@@ -9374,13 +6588,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "baby",
-            "nursery",
-            "textile",
-            "bedding",
-            "purple",
-            "yellow",
-            "infant"
+            "bedding"
         ]
     },
     {
@@ -9389,13 +6597,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "baby",
-            "nursery",
-            "animal",
-            "mythical",
-            "purple",
-            "yellow",
-            "infant"
+            "bathtub"
         ]
     },
     {
@@ -9404,12 +6606,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "fairy",
-            "home",
-            "furniture",
-            "seating",
-            "mushroom",
-            "red"
+            "furniture"
         ]
     },
     {
@@ -9418,13 +6615,7 @@
         "size": "large",
         "material": "soft",
         "tags": [
-            "fairy",
-            "home",
-            "textile",
-            "bedding",
-            "leaf",
-            "plant",
-            "green"
+            "textile"
         ]
     },
     {
@@ -9433,12 +6624,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "fairy",
-            "home",
-            "tableware",
-            "drinkware",
-            "brown",
-            "orange"
+            "drinkware"
         ]
     },
     {
@@ -9447,12 +6633,8 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "utensil",
-            "fairy",
             "cutlery",
-            "tool",
-            "pink",
-            "green"
+            "utensil"
         ]
     },
     {
@@ -9461,11 +6643,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "tableware",
-            "fairy",
-            "container",
-            "brown",
-            "orange"
+            "tableware"
         ]
     },
     {
@@ -9474,13 +6652,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "pantry",
-            "honey",
-            "container",
-            "animal",
-            "insect",
-            "brown",
-            "yellow"
+            "tableware"
         ]
     },
     {
@@ -9489,11 +6661,7 @@
         "size": "large",
         "material": "glass",
         "tags": [
-            "drink",
-            "tableware",
-            "container",
-            "blue",
-            "green"
+            "tableware"
         ]
     },
     {
@@ -9502,10 +6670,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "cream",
-            "orange"
+            "dessert"
         ]
     },
     {
@@ -9514,11 +6679,8 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "food",
-            "dessert",
-            "bakery",
-            "plant",
-            "pink"
+            "cake",
+            "dessert"
         ]
     },
     {
@@ -9527,13 +6689,7 @@
         "size": "large",
         "material": "hard",
         "tags": [
-            "basket",
-            "storage",
-            "container",
-            "leaf",
-            "plant",
-            "green",
-            "orange"
+            "storage"
         ]
     },
     {
@@ -9542,12 +6698,7 @@
         "size": "small",
         "material": "soft",
         "tags": [
-            "textile",
-            "accessory",
-            "animal",
-            "insect",
-            "purple",
-            "white"
+            "textile"
         ]
     },
     {
@@ -9556,13 +6707,7 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "tableware",
-            "serving",
-            "kitchen",
-            "tea",
-            "fruit",
-            "pink",
-            "green"
+            "tableware"
         ]
     },
     {
@@ -9571,12 +6716,8 @@
         "size": "small",
         "material": "hard",
         "tags": [
-            "food",
-            "dairy",
-            "dessert",
-            "bakery",
-            "yellow",
-            "orange"
+            "cake",
+            "dessert"
         ]
     },
     {
@@ -9585,10 +6726,7 @@
         "size": "small",
         "material": "glass",
         "tags": [
-            "drinkware",
-            "flower",
-            "tableware",
-            "pink"
+            "drinkware"
         ]
     }
 ]
