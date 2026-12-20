@@ -15,8 +15,8 @@ import {getRoomKey, type Progress} from './progress.js';
 /** How many of one creature the player must collect before it helps. */
 const helpCollectCount = 5;
 
-/** How long a creature rests after helping. Every creature of a house style rests together. */
-const restDuration = {
+/** How long a house style rests with one creature unlocked. */
+const baseRestDuration = {
     hours: 1,
 } as const satisfies AnyDuration;
 
@@ -50,6 +50,7 @@ export function getCompanion({
         collects.find((collect) => collect.creatureId === stored?.selectedCreatureId) ||
         collects[0];
     const collectsNeeded = current?.collectsNeeded ?? helpCollectCount;
+    const unlockedCount = collects.filter((collect) => !collect.collectsNeeded).length;
     const restMinutes = stored?.lastHelpedAt
         ? Math.max(
               0,
@@ -57,10 +58,9 @@ export function getCompanion({
                   diffDates(
                       {
                           start: now,
-                          end: calculateRelativeDate(
-                              createUtcFullDate(stored.lastHelpedAt),
-                              restDuration,
-                          ),
+                          end: calculateRelativeDate(createUtcFullDate(stored.lastHelpedAt), {
+                              hours: baseRestDuration.hours / Math.max(1, unlockedCount),
+                          }),
                       },
                       {
                           minutes: true,

@@ -227,7 +227,7 @@ describe(getCompanion.name, () => {
         );
     });
 
-    it('rests every creature of a house style together, and no other house style', () => {
+    it('divides the shared rest by the creatures unlocked in that house style', () => {
         const helped = recordCompanionHelp({
             progress: collect({
                 progress: collect({
@@ -255,14 +255,26 @@ describe(getCompanion.name, () => {
         assert.deepEquals(
             [
                 summarize(switched),
+                summarize(
+                    switched,
+                    calculateRelativeDate(now, {
+                        minutes: 30,
+                    }),
+                ),
                 summarize(switched, now, HouseStyle.Fantasy),
             ],
             [
                 {
                     creatureId: 'scifi/slug',
                     collectsNeeded: 0,
-                    restMinutes: 60,
+                    restMinutes: 30,
                     canHelp: false,
+                },
+                {
+                    creatureId: 'scifi/slug',
+                    collectsNeeded: 0,
+                    restMinutes: 0,
+                    canHelp: true,
                 },
                 {
                     creatureId: 'scifi/whale',
