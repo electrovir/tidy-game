@@ -35,7 +35,7 @@ import {
     getItemCanvasRect,
     getRoomLayout,
 } from './room-layout.js';
-import {createRoomSceneMod, getRoomView, type RoomSceneModState} from './room-scene.mod.js';
+import {createRoomSceneMod, type RoomSceneModState} from './room-scene.mod.js';
 
 const celebrationDuration = {
     milliseconds: 1100,
@@ -829,11 +829,10 @@ export const TidyPlay = defineElement<{
         function locateTap(event: PointerEvent | WheelEvent) {
             const roomElement = assertWrap.instanceOf(event.currentTarget, HTMLElement);
             const roomRect = roomElement.getBoundingClientRect();
-            const scene = assertWrap.isDefined(state.engine.state.roomScene);
             const layout = getRoomLayout({
                 width: roomRect.width,
                 height: roomRect.height,
-                ...getRoomView(scene),
+                camera: state.engine.state.roomScene?.camera,
             });
             const tapped = findItemAtPoint({
                 level: state.level,
@@ -854,7 +853,7 @@ export const TidyPlay = defineElement<{
             const scene = assertWrap.isDefined(state.engine.state.roomScene);
             scene.camera = state.gesture.move({
                 event,
-                ...getRoomView(scene),
+                camera: scene.camera,
                 rect: assertWrap
                     .instanceOf(event.currentTarget, HTMLElement)
                     .getBoundingClientRect(),

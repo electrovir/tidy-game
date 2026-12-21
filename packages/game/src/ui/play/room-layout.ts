@@ -1,7 +1,7 @@
 import {assertWrap} from '@augment-vir/assert';
 import {clamp} from '@augment-vir/common';
-import {roomImageSize} from '../../data/catalog.js';
-import {containsInk, shadowOffset, type ItemRect} from '../../level/item-shape.js';
+import {roomArtHeight, roomImageSize} from '../../data/catalog.js';
+import {containsInk, type ItemRect} from '../../level/item-shape.js';
 import {type Level, type LevelItem} from '../../level/level.js';
 
 /** Where the room image sits on the canvas: canvas px = room px * scale + offset. */
@@ -11,88 +11,36 @@ export type RoomLayout = {
     offsetY: number;
 };
 
-export const shakeDistance = 8;
-
-function fitOffset({
-    offset,
-    canvasSize,
-    imageSize,
-    firstEdge,
-    lastEdge,
-}: Readonly<{
-    offset: number;
-    canvasSize: number;
-    imageSize: number;
-    firstEdge: number;
-    lastEdge: number;
-}>) {
-    const centered = (canvasSize - imageSize) / 2;
-    const roomOffset =
-        centered >= 0
-            ? centered
-            : clamp(offset, {
-                  min: canvasSize - imageSize,
-                  max: 0,
-              });
-    return clamp(roomOffset, {
-        min: -firstEdge,
-        max: canvasSize - lastEdge,
-    });
-}
-
 export function getRoomLayout({
     width,
     height,
     camera,
-    items,
 }: Readonly<{
     camera?: RoomCamera | undefined;
     width: number;
     height: number;
-    items: ReadonlyArray<ItemRect>;
 }>) {
-    const {left, right, top, bottom} = items.reduce(
-        (bounds, item) => {
-            return {
-                left: Math.min(bounds.left, item.x - item.width / 2 - shakeDistance),
-                right: Math.max(
-                    bounds.right,
-                    item.x + item.width / 2 + shakeDistance + shadowOffset.x,
-                ),
-                top: Math.min(bounds.top, item.y - item.height - shadowOffset.y),
-                bottom: Math.max(bounds.bottom, item.y + shadowOffset.y),
-            };
-        },
-        {
-            left: Infinity,
-            right: -Infinity,
-            top: Infinity,
-            bottom: -Infinity,
-        },
-    );
-    const minScale = Math.min(width / roomImageSize.width, height / roomImageSize.height);
-    const maxScale = items.length
-        ? Math.min(minScale * maxZoom, width / (right - left), height / (bottom - top))
-        : minScale * maxZoom;
-    const scale = Math.min(maxScale, minScale * Math.max(1, camera?.zoom ?? 1));
+    const minScale = Math.max(width / roomImageSize.width, height / roomArtHeight);
+    const maxScale = minScale * maxZoom;
+    const scale = clamp(minScale * (camera?.zoom ?? 1), {
+        min: minScale,
+        max: maxScale,
+    });
     return {
         scale,
         minScale,
         maxScale,
-        offsetX: fitOffset({
-            offset: width / 2 - (camera?.x ?? roomImageSize.width / 2) * scale,
-            canvasSize: width,
-            imageSize: roomImageSize.width * scale,
-            firstEdge: left * scale,
-            lastEdge: right * scale,
+        offsetX: clamp(width / 2 - (camera?.x ?? roomImageSize.width / 2) * scale, {
+            min: width - roomImageSize.width * scale,
+            max: 0,
         }),
-        offsetY: fitOffset({
-            offset: height / 2 - (camera?.y ?? roomImageSize.height / 2) * scale,
-            canvasSize: height,
-            imageSize: roomImageSize.height * scale,
-            firstEdge: top * scale,
-            lastEdge: bottom * scale,
-        }),
+        offsetY: clamp(
+            height / 2 - (camera?.y ?? roomImageSize.topInset + roomArtHeight / 2) * scale,
+            {
+                min: height - roomImageSize.height * scale,
+                max: -roomImageSize.topInset * scale,
+            },
+        ),
     };
 }
 
@@ -143,7 +91,7 @@ export function findItemAtPoint({
 }
 
 export type RoomCamera = {
-    /** Relative to the scale that fits the entire room, so 1 is that scale. */
+    /** Relative to the scale that fills the canvas, so 1 is that scale. */
     zoom: number;
     /** The room image pixel shown at the canvas center. */
     x: number;
@@ -239,12 +187,10 @@ export function createRoomGesture() {
         move({
             event,
             rect,
-            items,
             camera,
         }: Readonly<{
             event: PointerEvent | WheelEvent;
             rect: DOMRect;
-            items: ReadonlyArray<ItemRect>;
             camera: RoomCamera | undefined;
         }>) {
             const movement =
@@ -257,7 +203,6 @@ export function createRoomGesture() {
             const current = getRoomLayout({
                 width,
                 height,
-                items,
                 camera,
             });
 

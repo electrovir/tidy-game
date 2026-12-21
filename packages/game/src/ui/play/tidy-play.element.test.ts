@@ -19,7 +19,6 @@ import {
 } from '../../level/play-rules.js';
 import {HouseStyle} from '../../level/room-theme.js';
 import {findItemAtPoint, getItemCanvasRect, getRoomLayout} from './room-layout.js';
-import {getRoomView} from './room-scene.mod.js';
 import {TidyPlay} from './tidy-play.element.js';
 
 const testTags = [
@@ -198,7 +197,7 @@ function getCanvasLayout(play: PlayElement) {
         layout: getRoomLayout({
             width: roomRect.width,
             height: roomRect.height,
-            ...getRoomView(assertWrap.isDefined(play.instanceState.engine.state.roomScene)),
+            camera: play.instanceState.engine.state.roomScene?.camera,
         }),
     };
 }

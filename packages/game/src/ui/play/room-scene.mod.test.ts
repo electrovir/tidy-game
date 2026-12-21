@@ -4,7 +4,7 @@ import {assert, assertWrap, waitUntil} from '@augment-vir/assert';
 import {createArray, wait, type SelectFrom} from '@augment-vir/common';
 import {describe, it, testWeb} from '@augment-vir/test';
 import {defineElement, type HtmlInterpolation} from 'element-vir';
-import {getItemImageUrl, getRoomImageUrl} from '../../data/catalog.js';
+import {getItemImageUrl, getRoomImageUrl, roomImageSize} from '../../data/catalog.js';
 import {BucketTag} from '../../level/bucket-tag.js';
 import {type Level} from '../../level/level.js';
 import {createRoomSceneMod, type RoomSceneInput, type RoomSceneModState} from './room-scene.mod.js';
@@ -237,36 +237,40 @@ describe(createRoomSceneMod.name, () => {
         const {scene, screen, render} = await setupBuilt({
             removedItemIds: [0],
         });
-        const outer = assertWrap.isDefined(scene.itemNodes.find(({item}) => item.id === 2));
-        function rightEdge() {
-            return scene.root.x + (outer.node.x + outer.sprite.width / 2) * scene.root.scale.x;
-        }
         assert.isFalse(
             assertWrap.isDefined(scene.itemNodes.find(({item}) => item.id === 0)).node.visible,
         );
-        const before = rightEdge();
+
         screen.width = 240;
         render();
-        assert.isAbove(before, screen.width);
-        assert.isBelow(rightEdge(), screen.width);
+        assert.strictEquals(
+            scene.root.x + (roomImageSize.width / 2) * scene.root.scale.x,
+            screen.width / 2,
+        );
+        assert.isBelow(scene.root.x, 0);
     });
 
-    it('allows a closer zoom after the outermost item leaves the room', async () => {
+    it('zooms a populated room and holds the zoom when an outer item leaves', async () => {
         stubAssets(whiteTextures);
-        const {engine, scene, render} = await setupBuilt({
+        const {engine, scene, render} = await setupBuilt();
+        const fittedScale = scene.root.scale.x;
+        engine.state.roomScene = {
+            ...assertWrap.isDefined(engine.state.roomScene),
             camera: {
                 zoom: 5,
                 x: 300,
                 y: 500,
             },
-        });
-        const before = scene.root.scale.x;
+        };
+        render();
+        assert.strictEquals(scene.root.scale.x, fittedScale * 5);
+
         engine.state.roomScene = {
-            ...assertWrap.isDefined(engine.state.roomScene),
+            ...engine.state.roomScene,
             removedItemIds: [2],
         };
         render();
-        assert.isAbove(scene.root.scale.x, before);
+        assert.strictEquals(scene.root.scale.x, fittedScale * 5);
     });
 
     it('hides removed items and dims items that are still covered', async () => {

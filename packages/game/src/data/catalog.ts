@@ -59,7 +59,7 @@ export const creatureTag = 'living-creature';
 export const roomImageSize = {
     width: 1536,
     height: 1024,
-    /** The highest surface where items can sit. Room previews crop the rows above it. */
+    /** Rows cropped from the top of each room image. */
     topInset: 192,
 } as const;
 

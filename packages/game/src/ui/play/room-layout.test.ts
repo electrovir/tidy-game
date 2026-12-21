@@ -1,7 +1,7 @@
 import {assert, assertWrap} from '@augment-vir/assert';
 import {createArray, selectFrom} from '@augment-vir/common';
 import {describe, it} from '@augment-vir/test';
-import {roomImageSize} from '../../data/catalog.js';
+import {roomArtHeight, roomImageSize} from '../../data/catalog.js';
 import {BucketTag} from '../../level/bucket-tag.js';
 import {type Level, type LevelItem} from '../../level/level.js';
 import {
@@ -14,8 +14,7 @@ import {
 
 const roomSize = {
     width: roomImageSize.width,
-    height: roomImageSize.height,
-    items: [],
+    height: roomArtHeight,
 };
 
 const rect = new DOMRect(10, 20, roomSize.width, roomSize.height);
@@ -65,22 +64,17 @@ function wheel(init: WheelEventInit) {
 }
 
 describe(getRoomLayout.name, () => {
-    it('fits the canvas and centers the room without a camera', () => {
-        assert.deepEquals(
-            getRoomLayout({
-                ...roomSize,
-            }),
-            {
-                scale: 1,
-                offsetX: 0,
-                offsetY: 0,
-                minScale: 1,
-                maxScale: 5,
-            },
-        );
+    it('crops the backdrop and fills the canvas without a camera', () => {
+        assert.deepEquals(getRoomLayout(roomSize), {
+            scale: 1,
+            offsetX: 0,
+            offsetY: -roomImageSize.topInset,
+            minScale: 1,
+            maxScale: 5,
+        });
     });
 
-    it('zooms toward the camera center and never zooms out past the whole room', () => {
+    it('zooms toward the camera center and keeps the canvas covered when zooming out', () => {
         const camera: RoomCamera = {
             zoom: 2,
             x: roomImageSize.width / 2,
@@ -112,11 +106,11 @@ describe(getRoomLayout.name, () => {
         );
     });
 
-    it('keeps every item on screen above the preview crop and at both camera limits', () => {
+    it('lets players pan to both corners at minimum and maximum zoom', () => {
         const items = [
             createItem({
                 x: 60,
-                y: 176,
+                y: roomImageSize.topInset + 100,
                 height: 92,
             }),
             createItem({
@@ -134,26 +128,24 @@ describe(getRoomLayout.name, () => {
                 height: 390,
             },
         ].forEach(({width, height}) => {
-            [
-                undefined,
-                {
-                    zoom: 5,
-                    x: 0,
-                    y: 0,
-                },
-                {
-                    zoom: 5,
-                    x: roomImageSize.width,
-                    y: roomImageSize.height,
-                },
-            ].forEach((camera) => {
-                const layout = getRoomLayout({
-                    width,
-                    height,
-                    items,
-                    camera,
-                });
-                items.forEach((item) => {
+            items.forEach((item) => {
+                [
+                    1,
+                    5,
+                ].forEach((zoom) => {
+                    const layout = getRoomLayout({
+                        width,
+                        height,
+                        camera: {
+                            zoom,
+                            x: item.x,
+                            y: item.y - item.height / 2,
+                        },
+                    });
+                    assert.strictEquals(
+                        layout.scale,
+                        Math.max(width / roomSize.width, height / roomSize.height) * zoom,
+                    );
                     const box = getItemCanvasRect({
                         item,
                         layout,
@@ -185,7 +177,7 @@ describe(getRoomLayout.name, () => {
             }),
             {
                 offsetX: 0,
-                offsetY: 0,
+                offsetY: -roomImageSize.topInset * 2,
             },
         );
     });
@@ -307,7 +299,6 @@ describe(createRoomGesture.name, () => {
                 clientX: 50,
             }),
             rect,
-            items: [],
             camera: undefined,
         });
         assert.isFalse(
@@ -358,7 +349,6 @@ describe(createRoomGesture.name, () => {
                     clientX: 1,
                 }),
                 rect,
-                items: [],
                 camera,
             }),
             camera,
@@ -371,7 +361,6 @@ describe(createRoomGesture.name, () => {
                     clientX: 100,
                 }),
                 rect,
-                items: [],
                 camera,
             }),
             camera,
@@ -397,7 +386,6 @@ describe(createRoomGesture.name, () => {
                         clientX: 20,
                     }),
                     rect: collapsed,
-                    items: [],
                     camera,
                 }),
                 camera,
@@ -420,7 +408,6 @@ describe(createRoomGesture.name, () => {
                 clientY: 10,
             }),
             rect,
-            items: [],
             camera,
         });
         assert.deepEquals(panned, {
@@ -450,7 +437,6 @@ describe(createRoomGesture.name, () => {
                 clientX: 200,
             }),
             rect,
-            items: [],
             camera: undefined,
         });
         assert.strictEquals(zoomed?.zoom, 2);
@@ -461,7 +447,6 @@ describe(createRoomGesture.name, () => {
                 clientX: 100_000,
             }),
             rect,
-            items: [],
             camera: undefined,
         });
         assert.strictEquals(clamped?.zoom, 5);
@@ -486,7 +471,6 @@ describe(createRoomGesture.name, () => {
                     clientY: rect.top + rect.height / 2,
                 }),
                 rect,
-                items: [],
                 camera: undefined,
             })?.zoom;
         }
@@ -504,7 +488,6 @@ describe(createRoomGesture.name, () => {
             gesture.move({
                 event: idle,
                 rect,
-                items: [],
                 camera: undefined,
             }),
         );

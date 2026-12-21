@@ -13,10 +13,10 @@ import {createArray, removeDuplicates, type SelectFrom} from '@augment-vir/commo
 import {type AnyDuration} from 'date-vir';
 import {css, html, listen} from 'element-vir';
 import {getItemImageUrl, getRoomImageUrl} from '../../data/catalog.js';
-import {shadowOffset} from '../../level/item-shape.js';
+import {shadowOffset, shakeDistance} from '../../level/item-shape.js';
 import {type Level, type LevelItem} from '../../level/level.js';
 import {tidyColors} from '../tidy-styles.js';
-import {getRoomLayout, shakeDistance, type RoomCamera} from './room-layout.js';
+import {getRoomLayout, type RoomCamera} from './room-layout.js';
 
 /** What the play screen tells the scene to draw. */
 export type RoomSceneInput = {
@@ -28,15 +28,6 @@ export type RoomSceneInput = {
     /** The item the companion is pointing at, which glows while it is still in the room. */
     hintedItemId: LevelItem['id'] | undefined;
 };
-
-export function getRoomView({level, removedItemIds, camera}: Readonly<RoomSceneInput>) {
-    const removed = new Set(removedItemIds);
-    return {
-        camera,
-        removed,
-        items: level.items.filter((item) => !removed.has(item.id)),
-    };
-}
 
 type BuiltScene = {
     level: Readonly<Level>;
@@ -212,18 +203,18 @@ function drawRoom(
     input: Readonly<RoomSceneInput>,
     screen: Readonly<{width: number; height: number}>,
 ) {
-    const view = getRoomView(input);
+    const removed = new Set(input.removedItemIds);
     const layout = getRoomLayout({
         width: screen.width,
         height: screen.height,
-        ...view,
+        camera: input.camera,
     });
     scene.root.scale.set(layout.scale);
     scene.root.position.set(layout.offsetX, layout.offsetY);
 
     const now = performance.now();
     const hinted = scene.itemNodes.find(({item}) => {
-        return item.id === input.hintedItemId && !view.removed.has(item.id);
+        return item.id === input.hintedItemId && !removed.has(item.id);
     });
     const glowPulse = (Math.sin((now / glowPulseDuration.milliseconds) * Math.PI * 2) + 1) / 2;
     scene.glow.root.visible = !!hinted;
@@ -241,8 +232,8 @@ function drawRoom(
         scene.glow.outline.alpha = 0.45 + glowPulse * 0.55;
     }
     scene.itemNodes.forEach(({item, node, sprite}) => {
-        sprite.tint = item.coveredBy.some((id) => !view.removed.has(id)) ? 0xdd_d8_d4 : 0xff_ff_ff;
-        node.visible = !view.removed.has(item.id);
+        sprite.tint = item.coveredBy.some((id) => !removed.has(id)) ? 0xdd_d8_d4 : 0xff_ff_ff;
+        node.visible = !removed.has(item.id);
 
         const shakeProgress =
             input.refusal?.itemId === item.id
