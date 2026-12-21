@@ -19,6 +19,7 @@ import {
 } from '../../level/play-rules.js';
 import {HouseStyle} from '../../level/room-theme.js';
 import {findItemAtPoint, getItemCanvasRect, getRoomLayout} from './room-layout.js';
+import {getRoomView} from './room-scene.mod.js';
 import {TidyPlay} from './tidy-play.element.js';
 
 const testTags = [
@@ -197,7 +198,7 @@ function getCanvasLayout(play: PlayElement) {
         layout: getRoomLayout({
             width: roomRect.width,
             height: roomRect.height,
-            camera: play.instanceState.engine.state.roomScene?.camera,
+            ...getRoomView(assertWrap.isDefined(play.instanceState.engine.state.roomScene)),
         }),
     };
 }
@@ -711,7 +712,6 @@ describe(TidyPlay.tagName, () => {
             },
         );
 
-        /** The drag panned the camera, so the item moved on screen. */
         const pannedPoint = pointOnItem(play, itemId);
         await tapRoomPoint(play, pannedPoint, {
             isAwaited: false,

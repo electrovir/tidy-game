@@ -4,25 +4,19 @@ import {
     BlurFilter,
     ColorMatrixFilter,
     Container,
-    Rectangle,
     Sprite,
-    Texture,
     type AnthaGraphics2dModState,
+    type Texture,
 } from '@antha/graphics-2d';
 import {assertWrap} from '@augment-vir/assert';
 import {createArray, removeDuplicates, type SelectFrom} from '@augment-vir/common';
 import {type AnyDuration} from 'date-vir';
 import {css, html, listen} from 'element-vir';
-import {
-    getItemImageUrl,
-    getRoomImageUrl,
-    roomArtHeight,
-    roomImageSize,
-} from '../../data/catalog.js';
+import {getItemImageUrl, getRoomImageUrl} from '../../data/catalog.js';
 import {shadowOffset} from '../../level/item-shape.js';
 import {type Level, type LevelItem} from '../../level/level.js';
 import {tidyColors} from '../tidy-styles.js';
-import {getRoomLayout, type RoomCamera} from './room-layout.js';
+import {getRoomLayout, shakeDistance, type RoomCamera} from './room-layout.js';
 
 /** What the play screen tells the scene to draw. */
 export type RoomSceneInput = {
@@ -34,6 +28,15 @@ export type RoomSceneInput = {
     /** The item the companion is pointing at, which glows while it is still in the room. */
     hintedItemId: LevelItem['id'] | undefined;
 };
+
+export function getRoomView({level, removedItemIds, camera}: Readonly<RoomSceneInput>) {
+    const removed = new Set(removedItemIds);
+    return {
+        camera,
+        removed,
+        items: level.items.filter((item) => !removed.has(item.id)),
+    };
+}
 
 type BuiltScene = {
     level: Readonly<Level>;
@@ -117,15 +120,7 @@ async function buildScene(level: Readonly<Level>): Promise<BuiltScene> {
     );
 
     const root = new Container();
-    const roomTexture = assertWrap.isDefined(textures[roomUrl]);
-    const background = new Sprite(
-        new Texture({
-            source: roomTexture.source,
-            frame: new Rectangle(0, roomImageSize.topInset, roomImageSize.width, roomArtHeight),
-        }),
-    );
-    background.y = roomImageSize.topInset;
-    root.addChild(background);
+    root.addChild(new Sprite(assertWrap.isDefined(textures[roomUrl])));
 
     const itemNodes = level.items
         .toSorted((first, second) => first.z - second.z)
@@ -212,6 +207,55 @@ async function buildScene(level: Readonly<Level>): Promise<BuiltScene> {
     };
 }
 
+function drawRoom(
+    scene: Readonly<BuiltScene>,
+    input: Readonly<RoomSceneInput>,
+    screen: Readonly<{width: number; height: number}>,
+) {
+    const view = getRoomView(input);
+    const layout = getRoomLayout({
+        width: screen.width,
+        height: screen.height,
+        ...view,
+    });
+    scene.root.scale.set(layout.scale);
+    scene.root.position.set(layout.offsetX, layout.offsetY);
+
+    const now = performance.now();
+    const hinted = scene.itemNodes.find(({item}) => {
+        return item.id === input.hintedItemId && !view.removed.has(item.id);
+    });
+    const glowPulse = (Math.sin((now / glowPulseDuration.milliseconds) * Math.PI * 2) + 1) / 2;
+    scene.glow.root.visible = !!hinted;
+    if (hinted) {
+        scene.glow.sprites.forEach((sprite) => {
+            sprite.texture = hinted.sprite.texture;
+            sprite.width = hinted.item.width;
+            sprite.height = hinted.item.height;
+        });
+        scene.glow.halo.width = hinted.item.width * haloScale;
+        scene.glow.halo.height = hinted.item.height * haloScale;
+        scene.glow.halo.y = -hinted.item.height / 2;
+        scene.glow.root.position.set(hinted.item.x, hinted.item.y);
+        scene.glow.halo.alpha = 0.5 + glowPulse * 0.5;
+        scene.glow.outline.alpha = 0.45 + glowPulse * 0.55;
+    }
+    scene.itemNodes.forEach(({item, node, sprite}) => {
+        sprite.tint = item.coveredBy.some((id) => !view.removed.has(id)) ? 0xdd_d8_d4 : 0xff_ff_ff;
+        node.visible = !view.removed.has(item.id);
+
+        const shakeProgress =
+            input.refusal?.itemId === item.id
+                ? (now - input.refusal.atMs) / shakeDuration.milliseconds
+                : 1;
+        node.x =
+            item.x +
+            (shakeProgress < 1
+                ? Math.sin(shakeProgress * Math.PI * 6) * shakeDistance * (1 - shakeProgress)
+                : 0);
+    });
+}
+
 /** Draws the room and the items still in it, and keeps them fitted to the canvas. */
 export function createRoomSceneMod() {
     return defineAnthaMod<RoomSceneModState>({
@@ -221,8 +265,12 @@ export function createRoomSceneMod() {
             const input = state.roomScene;
             if (!pixiApplication || !input) {
                 return SkipExecution;
-            } else if (state.builtRoomScene?.level !== input.level) {
+            } else if (state.builtRoomScene?.level === input.level) {
+                return undefined;
+            } else {
                 if (state.loadingRoomScene?.level !== input.level) {
+                    state.builtRoomScene?.root.destroy();
+                    state.builtRoomScene = undefined;
                     const request = {
                         level: input.level,
                         failed: false,
@@ -234,7 +282,14 @@ export function createRoomSceneMod() {
                                 scene.root.destroy();
                                 return;
                             }
-                            state.builtRoomScene?.root.destroy();
+                            /** Pixi can draw on resize before the engine runs again. */
+                            scene.root.onRender = () => {
+                                drawRoom(
+                                    scene,
+                                    assertWrap.isDefined(state.roomScene),
+                                    pixiApplication.screen,
+                                );
+                            };
                             pixiApplication.stage.addChild(scene.root);
                             state.builtRoomScene = scene;
                             state.loadingRoomScene = undefined;
@@ -280,55 +335,6 @@ export function createRoomSceneMod() {
                     </div>
                 `;
             }
-
-            const scene = state.builtRoomScene;
-            const layout = getRoomLayout({
-                width: pixiApplication.screen.width,
-                height: pixiApplication.screen.height,
-                camera: input.camera,
-            });
-            scene.root.scale.set(layout.scale);
-            scene.root.position.set(layout.offsetX, layout.offsetY);
-
-            const now = performance.now();
-            const removed = new Set(input.removedItemIds);
-            const hinted = scene.itemNodes.find(({item}) => {
-                return item.id === input.hintedItemId && !removed.has(item.id);
-            });
-            const glowPulse =
-                (Math.sin((now / glowPulseDuration.milliseconds) * Math.PI * 2) + 1) / 2;
-            scene.glow.root.visible = !!hinted;
-            if (hinted) {
-                scene.glow.sprites.forEach((sprite) => {
-                    sprite.texture = hinted.sprite.texture;
-                    sprite.width = hinted.item.width;
-                    sprite.height = hinted.item.height;
-                });
-                scene.glow.halo.width = hinted.item.width * haloScale;
-                scene.glow.halo.height = hinted.item.height * haloScale;
-                scene.glow.halo.y = -hinted.item.height / 2;
-                scene.glow.root.position.set(hinted.item.x, hinted.item.y);
-                scene.glow.halo.alpha = 0.5 + glowPulse * 0.5;
-                scene.glow.outline.alpha = 0.45 + glowPulse * 0.55;
-            }
-            scene.itemNodes.forEach(({item, node, sprite}) => {
-                sprite.tint = item.coveredBy.some((id) => !removed.has(id))
-                    ? 0xdd_d8_d4
-                    : 0xff_ff_ff;
-                node.visible = !removed.has(item.id);
-
-                const shakeProgress =
-                    input.refusal?.itemId === item.id
-                        ? (now - input.refusal.atMs) / shakeDuration.milliseconds
-                        : 1;
-                node.x =
-                    item.x +
-                    (shakeProgress < 1
-                        ? Math.sin(shakeProgress * Math.PI * 6) * 8 * (1 - shakeProgress)
-                        : 0);
-            });
-
-            return undefined;
         },
         cleanup({state}) {
             state.loadingRoomScene = undefined;

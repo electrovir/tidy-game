@@ -59,7 +59,7 @@ export const creatureTag = 'living-creature';
 export const roomImageSize = {
     width: 1536,
     height: 1024,
-    /** Rows of empty backdrop above the walls. The game crops them off. */
+    /** The highest surface where items can sit. Room previews crop the rows above it. */
     topInset: 192,
 } as const;
 

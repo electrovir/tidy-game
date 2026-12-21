@@ -150,11 +150,18 @@ async function setupBuilt(inputOverrides: Partial<RoomSceneModState['roomScene']
     const {engine, mod} = setup(inputOverrides);
     await engine.runSingleTick();
     await waitUntil(() => engine.state.builtRoomScene);
-    await engine.runSingleTick();
+    const scene = assertWrap.isDefined(engine.state.builtRoomScene);
+    const application = assertWrap.isDefined(engine.state.pixi?.pixiApplication);
+    function render() {
+        assertWrap.isDefined(scene.root.onRender)(application.renderer);
+    }
+    render();
     return {
         engine,
         mod,
-        scene: assertWrap.isDefined(engine.state.builtRoomScene),
+        scene,
+        render,
+        screen: application.screen,
     };
 }
 
@@ -225,9 +232,46 @@ describe(createRoomSceneMod.name, () => {
         assert.isAbove(scene.root.scale.x, 0);
     });
 
+    it('fits the first draw and resizes before another engine pass', async () => {
+        stubAssets(whiteTextures);
+        const {scene, screen, render} = await setupBuilt({
+            removedItemIds: [0],
+        });
+        const outer = assertWrap.isDefined(scene.itemNodes.find(({item}) => item.id === 2));
+        function rightEdge() {
+            return scene.root.x + (outer.node.x + outer.sprite.width / 2) * scene.root.scale.x;
+        }
+        assert.isFalse(
+            assertWrap.isDefined(scene.itemNodes.find(({item}) => item.id === 0)).node.visible,
+        );
+        const before = rightEdge();
+        screen.width = 240;
+        render();
+        assert.isAbove(before, screen.width);
+        assert.isBelow(rightEdge(), screen.width);
+    });
+
+    it('allows a closer zoom after the outermost item leaves the room', async () => {
+        stubAssets(whiteTextures);
+        const {engine, scene, render} = await setupBuilt({
+            camera: {
+                zoom: 5,
+                x: 300,
+                y: 500,
+            },
+        });
+        const before = scene.root.scale.x;
+        engine.state.roomScene = {
+            ...assertWrap.isDefined(engine.state.roomScene),
+            removedItemIds: [2],
+        };
+        render();
+        assert.isAbove(scene.root.scale.x, before);
+    });
+
     it('hides removed items and dims items that are still covered', async () => {
         stubAssets(whiteTextures);
-        const {engine, scene} = await setupBuilt();
+        const {engine, scene, render} = await setupBuilt();
         function nodeFor(id: number) {
             return assertWrap.isDefined(scene.itemNodes.find(({item}) => item.id === id));
         }
@@ -265,7 +309,7 @@ describe(createRoomSceneMod.name, () => {
             refusal: undefined,
             hintedItemId: undefined,
         };
-        await engine.runSingleTick();
+        render();
 
         assert.deepEquals(
             {
@@ -281,7 +325,7 @@ describe(createRoomSceneMod.name, () => {
 
     it('shakes only the refused item, and only while the shake lasts', async () => {
         stubAssets(whiteTextures);
-        const {engine, scene} = await setupBuilt();
+        const {engine, scene, render} = await setupBuilt();
         function nodeFor(id: number) {
             return assertWrap.isDefined(scene.itemNodes.find(({item}) => item.id === id)).node;
         }
@@ -295,7 +339,7 @@ describe(createRoomSceneMod.name, () => {
             },
             hintedItemId: undefined,
         };
-        await engine.runSingleTick();
+        render();
 
         assert.notStrictEquals(nodeFor(0).x, 300);
         assert.strictEquals(nodeFor(2).x, 900);
@@ -309,16 +353,16 @@ describe(createRoomSceneMod.name, () => {
             },
             hintedItemId: undefined,
         };
-        await engine.runSingleTick();
+        render();
 
         assert.strictEquals(nodeFor(0).x, 300);
     });
 
     it('glows around the hinted item until it leaves the room', async () => {
         stubAssets(whiteTextures);
-        const {engine, scene} = await setupBuilt();
+        const {engine, scene, render} = await setupBuilt();
         const hinted = assertWrap.isDefined(level.items[2]);
-        async function glowFor(
+        function glowFor(
             input: Readonly<SelectFrom<RoomSceneInput, {hintedItemId: true; removedItemIds: true}>>,
         ) {
             engine.state.roomScene = {
@@ -326,7 +370,7 @@ describe(createRoomSceneMod.name, () => {
                 refusal: undefined,
                 ...input,
             };
-            await engine.runSingleTick();
+            render();
             return {
                 isVisible: scene.glow.root.visible,
                 x: scene.glow.root.x,
@@ -337,7 +381,7 @@ describe(createRoomSceneMod.name, () => {
         }
 
         assert.deepEquals(
-            await glowFor({
+            glowFor({
                 hintedItemId: hinted.id,
                 removedItemIds: [],
             }),
@@ -350,20 +394,16 @@ describe(createRoomSceneMod.name, () => {
             },
         );
         assert.isFalse(
-            (
-                await glowFor({
-                    hintedItemId: hinted.id,
-                    removedItemIds: [hinted.id],
-                })
-            ).isVisible,
+            glowFor({
+                hintedItemId: hinted.id,
+                removedItemIds: [hinted.id],
+            }).isVisible,
         );
         assert.isFalse(
-            (
-                await glowFor({
-                    hintedItemId: undefined,
-                    removedItemIds: [],
-                })
-            ).isVisible,
+            glowFor({
+                hintedItemId: undefined,
+                removedItemIds: [],
+            }).isVisible,
         );
     });
 
