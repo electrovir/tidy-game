@@ -1,6 +1,8 @@
 import {createArray, type SelectFrom} from '@augment-vir/common';
 import {type LevelItem} from './level.js';
 
+export const shakeDistance = 8;
+
 export const shadowOffset = {
     x: 2,
     y: 4,

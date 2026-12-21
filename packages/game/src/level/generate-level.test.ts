@@ -1,9 +1,10 @@
 import {assert, assertWrap} from '@augment-vir/assert';
 import {createArray, removeDuplicates} from '@augment-vir/common';
 import {describe, it} from '@augment-vir/test';
-import {ItemSize, type Catalog} from '../data/catalog.js';
+import {ItemSize, roomImageSize, type Catalog} from '../data/catalog.js';
 import {BucketTag} from './bucket-tag.js';
 import {generateLevel, roomPlayArea} from './generate-level.js';
+import {shadowOffset, shakeDistance, type ItemRect} from './item-shape.js';
 import {isCreatureItem, type Level} from './level.js';
 import {createPlayState, PlayEventType, PlayStatus, tapItem} from './play-rules.js';
 
@@ -48,20 +49,20 @@ const testCatalog: Catalog = {
                     name: 'floor',
                     polygon: [
                         [
-                            roomPlayArea.left,
-                            roomPlayArea.top,
+                            70,
+                            192,
                         ],
                         [
-                            roomPlayArea.right,
-                            roomPlayArea.top,
+                            1466,
+                            192,
                         ],
                         [
-                            roomPlayArea.right,
-                            roomPlayArea.bottom,
+                            1466,
+                            1010,
                         ],
                         [
-                            roomPlayArea.left,
-                            roomPlayArea.bottom,
+                            70,
+                            1010,
                         ],
                     ],
                 },
@@ -124,7 +125,48 @@ const levels = testCatalog.houses.map((_house, houseIndex) => {
     });
 });
 
+function isItemInsideRoom(item: Readonly<ItemRect>) {
+    return (
+        item.y - item.height >= roomImageSize.topInset &&
+        item.y + shadowOffset.y <= roomImageSize.height &&
+        item.x - item.width / 2 - shakeDistance >= 0 &&
+        item.x + item.width / 2 + shakeDistance + shadowOffset.x <= roomImageSize.width
+    );
+}
+
 describe(generateLevel.name, () => {
+    it('preserves saved creature ids when tall piles need to move inside the room', () => {
+        const level = generateLevel({
+            catalog: {
+                ...creatureCatalog,
+                rooms: testCatalog.rooms,
+                houses: testCatalog.houses.map((house) => {
+                    return {
+                        ...house,
+                        roomIds: createArray(6, () => 'test/kitchen'),
+                    };
+                }),
+                items: creatureCatalog.items.map((item) => {
+                    return {
+                        ...item,
+                        size: ItemSize.Large,
+                    };
+                }),
+            },
+            houseIndex: 0,
+            roomIndex: 4,
+        });
+        assert.isTrue(level.items.every(isItemInsideRoom));
+        assert.strictEquals(level.items[130]?.catalogItemId, 'garden/creature-1');
+        assert.strictEquals(playIntendedOrder(level).status, PlayStatus.Won);
+    });
+
+    it('keeps entire items inside the cropped room even on high surfaces', () => {
+        levels.forEach(({items}) => {
+            assert.isTrue(items.every(isItemInsideRoom));
+        });
+    });
+
     it('wins in the intended order without duplicate active buckets', () => {
         levels.forEach((level) => {
             assert.isTrue(new Set(level.bucketQueue.map(({tag}) => tag)).size >= 8);

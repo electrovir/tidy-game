@@ -1,5 +1,6 @@
 import {assertWrap, check} from '@augment-vir/assert';
 import {
+    clamp,
     createArray,
     getObjectTypedKeys,
     getObjectTypedValues,
@@ -18,7 +19,13 @@ import {
 import {type BucketTag} from './bucket-tag.js';
 import {selectRoomCreatures} from './creature.js';
 import {getHouseDifficulty, getLevelSettings} from './difficulty.js';
-import {coversItem, getShadowOverlap, type ItemRect} from './item-shape.js';
+import {
+    coversItem,
+    getShadowOverlap,
+    shadowOffset,
+    shakeDistance,
+    type ItemRect,
+} from './item-shape.js';
 import {type Level, type LevelItem} from './level.js';
 import {
     createBucketsState,
@@ -32,23 +39,25 @@ import {randomPick} from './random.js';
 import {measureCarelessLossRate} from './simulate-play.js';
 import {selectTagsAndItems} from './tag-selection.js';
 
-/**
- * The part of every room image that items are placed in, in room image pixels. A margin keeps item
- * edges in view.
- */
-export const roomPlayArea = {
-    left: 60,
-    right: roomImageSize.width - 60,
-    top: roomImageSize.topInset,
-    bottom: roomImageSize.height - 14,
-} as const;
-
 /** An item's longest side, in room image pixels, for each size. */
 const itemLongSide: Record<ItemSize, number> = {
     [ItemSize.Small]: 76,
     [ItemSize.Medium]: 92,
     [ItemSize.Large]: 110,
 };
+
+const roomPadding = {
+    x: 5,
+    y: 10,
+};
+
+/** Where pile bases can sit, in room image pixels. */
+export const roomPlayArea = {
+    left: 60,
+    right: roomImageSize.width - 60,
+    top: roomImageSize.topInset,
+    bottom: roomImageSize.height - shadowOffset.y - roomPadding.y,
+} as const;
 
 /**
  * Words in a surface's name that mark it as too narrow, too wet, or not flat enough to pile things
@@ -575,6 +584,25 @@ function placePiles({
         });
 }
 
+function markCoveredItems(placedItems: ReadonlyArray<Omit<LevelItem, 'coveredBy'>>) {
+    return placedItems.map((item) => {
+        return {
+            ...item,
+            coveredBy: placedItems
+                .filter((other) => {
+                    return (
+                        other.z > item.z &&
+                        coversItem({
+                            upper: other,
+                            lower: item,
+                        })
+                    );
+                })
+                .map((other) => other.id),
+        };
+    });
+}
+
 function buildCandidate({
     catalog,
     room,
@@ -713,27 +741,10 @@ function buildCandidate({
         random,
     }).toSorted((a, b) => a.id - b.id);
 
-    const items = placedItems.map((item) => {
-        return {
-            ...item,
-            coveredBy: placedItems
-                .filter((other) => {
-                    return (
-                        other.z > item.z &&
-                        coversItem({
-                            upper: other,
-                            lower: item,
-                        })
-                    );
-                })
-                .map((other) => other.id),
-        };
-    });
-
     return {
         houseId,
         roomId: room.id,
-        items,
+        items: markCoveredItems(placedItems),
         ...rules,
         intendedOrder: [
             /** A later creature can sit on an earlier one, so the last one goes first. */
@@ -799,7 +810,7 @@ export function generateLevel({
             : undefined;
     }).filter(check.isDefined);
 
-    return assertWrap.isDefined(
+    const level = assertWrap.isDefined(
         candidates.toSorted((a, b) => {
             return (
                 Math.abs(a.carelessLossRate - settings.targetCarelessLossRate) -
@@ -808,4 +819,24 @@ export function generateLevel({
         })[0]?.level,
         `Room '${roomId}' has too few tagged items to build a level.`,
     );
+
+    /**
+     * Moving items before scoring can change which level wins. Saved moves and creature collections
+     * both use the winning level's item ids.
+     */
+    const fitted = level.items.map((item) => {
+        const sideMargin = item.width / 2 + shakeDistance + roomPadding.x;
+        return {
+            ...item,
+            x: clamp(item.x, {
+                min: sideMargin,
+                max: roomImageSize.width - sideMargin - shadowOffset.x,
+            }),
+            y: Math.max(item.y, roomImageSize.topInset + item.height + roomPadding.y),
+        };
+    });
+    return {
+        ...level,
+        items: markCoveredItems(fitted),
+    };
 }
